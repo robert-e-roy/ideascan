@@ -24,6 +24,8 @@ def render(out: dict, cfg: dict) -> str:
         on = "yes" if card[key] else "no"
         return on + (" (model)" if card.get("model_only", {}).get(key) else "")
     lines.append(f"  background:    {flag('needs_background')}    persistent data: {flag('needs_persistent_data')}")
+    if card.get("offpage_data"):
+        lines.append("  off-page data: " + ", ".join(card["offpage_data"]))
     if card.get("desktop_needs"):
         lines.append("  desktop needs: " + "; ".join(f"{d} [{', '.join(t)}]" for d, t in card["desktop_needs"].items()))
     for n in card["notes"]:

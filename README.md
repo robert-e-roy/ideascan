@@ -67,6 +67,12 @@ cannot be combined with `--ask`; one typed at the prompt can.
 
 Exit codes: `2` config or input error, `3` the scan returned nothing usable, `130` cancelled at the prompt.
 
+The Chat test also passes when the idea reads **off-page data**: something a
+chat assistant given the same text or link would not see or check, such as
+hidden schema.org markup, the employer's own careers site, WHOIS or domain age,
+or a cross-check against registries (`[vocab] offpage`). Like stored data it is
+taken from your own words only. It shows on the card as `off-page data:`.
+
 ## Saving, rerunning and refining
 
 Every run is saved as a run file: the full result plus the inputs (the idea,

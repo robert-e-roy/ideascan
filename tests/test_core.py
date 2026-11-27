@@ -495,3 +495,33 @@ class SailboatIdea(unittest.TestCase):
     def test_watch_out_is_not_a_wearable(self):
         c = cardmod.build_card("watch out for cars when I cross the road", CFG, use_llm=False)
         self.assertNotIn("wearable", c["capabilities"])
+
+
+class OffPageData(unittest.TestCase):
+    """Reading what a chat assistant would not see counts toward the Chat test, from the text only."""
+
+    def _gate(self, idea, model=None):
+        if model is not None:
+            with mock.patch.object(cardmod, "llm_json", return_value=(model, None, "fake")):
+                c = cardmod.build_card(idea, CFG)
+        else:
+            c = cardmod.build_card(idea, CFG, use_llm=False)
+        _, gates, _ = rubric.auto_rows(c, {"platforms": ["mac"], "apps": [], "queries": []}, CFG, date(2026, 11, 27))
+        return c, gates["chat_test"]
+
+    def test_hidden_markup_and_employer_site_pass_the_chat_test(self):
+        c, g = self._gate("Take a job listing URL; it reads the hidden schema.org JobPosting data and the "
+                          "employer's own careers site, which a chat assistant does not check")
+        self.assertEqual(c["offpage_data"], ["schema.org", "jobposting", "careers site"])
+        self.assertTrue(g["value"])
+        self.assertIn("data a chat assistant does not see", g["reason"])
+
+    def test_plain_idea_still_fails(self):
+        _, g = self._gate("Take a job listing URL and say how likely it is to be real")
+        self.assertFalse(g["value"])
+
+    def test_model_cannot_add_offpage_data(self):
+        c, g = self._gate("Take a job listing URL and say how likely it is to be real",
+                          model={"keywords": ["job scam"], "offpage_data": ["whois"]})
+        self.assertEqual(c["offpage_data"], [])
+        self.assertFalse(g["value"])

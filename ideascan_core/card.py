@@ -50,6 +50,7 @@ def _vocab_hits(text_norm: str, cfg: dict) -> dict:
         "sensitive": {s: t for s, t in sens.items() if t},
         "background": find_terms(text_norm, cfg["vocab"]["background"]),
         "persistent": find_terms(text_norm, cfg["vocab"]["persistent"]),
+        "offpage": find_terms(text_norm, cfg["vocab"].get("offpage", [])),
     }
 
 
@@ -113,6 +114,7 @@ def _assemble(idea: str, cfg: dict, model_card: dict | None, source: str, notes:
     return {"idea": idea.strip(), "job": job, "category": category, "keywords": keywords,
             "capabilities": caps, "desktop_needs": desk, "sensitive_topics": sens,
             "needs_background": bg, "needs_persistent_data": persistent, "model_only": model_only,
+            "offpage_data": list(hits["offpage"]),
             "pricing_model": pricing, "source": source, "notes": notes}
 
 

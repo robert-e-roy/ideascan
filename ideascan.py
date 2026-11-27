@@ -226,6 +226,8 @@ def summarize_change(before: dict, after: dict) -> list[str]:
     for field, label in (("needs_background", "background"), ("needs_persistent_data", "stored data")):
         if bool(bc.get(field)) != bool(ac.get(field)):
             lines.append(f"  card {label}: {'yes' if bc.get(field) else 'no'} -> {'yes' if ac.get(field) else 'no'}")
+    if bool(bc.get("offpage_data")) != bool(ac.get("offpage_data")):
+        lines.append(f"  card off-page data: {', '.join(ac.get('offpage_data') or []) or 'none'}")
     if bc.get("keywords") != ac.get("keywords"):
         lines.append(f"  search phrases: {', '.join(ac.get('keywords', []))}")
     word = {True: "PASS", False: "FAIL", None: "open"}
@@ -245,7 +247,9 @@ def summarize_change(before: dict, after: dict) -> list[str]:
     b, a = before["result"], after["result"]
     rng = lambda x: f"{x['known']}" + (f" (range {x['low']}-{x['high']})" if x.get("missing_rows") else "")
     if b["decision"] != a["decision"] or b["known"] != a["known"]:
-        lines.append(f"  DECISION  {b['decision']} -> {a['decision']}   score {rng(b)} -> {rng(a)}")
+        dec = (f"{b['decision']} -> {a['decision']}" if b["decision"] != a["decision"] else f"{a['decision']}")
+        score = f"score {rng(b)} -> {rng(a)}" if rng(b) != rng(a) else f"score {rng(a)}"
+        lines.append(f"  DECISION  {dec}   {score}")
     else:
         lines.append(f"  DECISION  unchanged: {a['decision']}   score {rng(a)}")
     if a.get("why"):

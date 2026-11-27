@@ -204,6 +204,14 @@ stopwords = [
   "iphone", "ipad", "ios", "apple", "mac", "phone", "idea", "user", "users", "carrying", "than", "then", "has", "have", "had",
 ]
 
+# Off-page data: what the app reads that a chat assistant given the same text or
+# link would not see or check (hidden page markup, the employer's own site,
+# registries). Text-only (the model cannot add it); counts toward the Chat test.
+offpage = ["hidden data", "hidden markup", "hidden fields", "schema.org", "jobposting", "structured data", "markup",
+           "metadata", "page source", "html", "whois", "domain age", "dns", "verify the domain", "verifies the domain",
+           "employer domain", "careers site", "careers page", "cross-check", "cross-checks", "cross check",
+           "cross-reference", "cross-references", "public records", "registry", "registries"]
+
 [vocab.capabilities]
 camera = ["camera", "photo", "photos", "scan", "scans", "scanning", "ocr", "barcode", "lidar", "vision", "picture", "pictures", "video",
           "lights", "nav lights", "navigation lights", "watch out for", "watchout", "look out for", "lookout", "visual", "visually", "image", "images"]

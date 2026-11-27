@@ -452,6 +452,9 @@ class Sessions(unittest.TestCase):
         text = "\n".join(ideascan.summarize_change(before, after))
         self.assertIn("card stored data: no -> yes", text)
         self.assertIn("PASS (auto) -> PASS (human)", text)
+        after["result"] = dict(before["result"], decision="Something else")
+        line = [l for l in ideascan.summarize_change(before, after) if "DECISION" in l][0]
+        self.assertNotIn(" -> " + str(before["result"]["known"]), line)   # no "score 6 -> 6"
 
     def test_no_prompt_without_a_terminal(self):
         def never(prompt=""):

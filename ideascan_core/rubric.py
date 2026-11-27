@@ -277,6 +277,8 @@ def gate_chat(card, cfg, platforms=frozenset({"ios"})):
             needs.append(words)
         elif u:
             unconfirmed.append(words)
+    if card.get("offpage_data"):
+        needs.append("data a chat assistant does not see (" + ", ".join(card["offpage_data"]) + ")")
     if needs:
         return _gate(cfg, "chat_test", True, "suggested",
                      "needs " + ", ".join(needs) + ", which a chat assistant lacks (from the idea text; confirm)")
@@ -284,7 +286,7 @@ def gate_chat(card, cfg, platforms=frozenset({"ios"})):
     note = (f"; the model suggested {', '.join(unconfirmed)} but the idea text does not say so "
             "(--gate chat_test=pass:why if it is real)") if unconfirmed else ""
     return _gate(cfg, "chat_test", False, "suggested",
-                 f"no {lacking}, background or persistent-data need found in the idea text: "
+                 f"no {lacking}, background, persistent-data or off-page-data need found in the idea text: "
                  "a chat assistant may do it (confirm)" + note)
 
 
