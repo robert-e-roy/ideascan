@@ -9,29 +9,51 @@ def _clip(s, n):
     return s if len(s) <= n else s[: n - 1] + "…"
 
 
-def review_lines(card: dict, scan: dict, cfg: dict) -> list[str]:
-    """App Review rules the model named, with Apple's wording. Reported, never scored."""
-    rv = cfg.get("review", {})
-    rules = rv.get("rules", {})
-    if not rules:
-        return []
-    head = f"APP REVIEW (guidelines updated {rv.get('updated') or '?'}; the model's reading of the idea, check it)"
-    if not str(card.get("source", "")).startswith("model") or "review_rules" not in card:
-        return ["", head, "  not checked: this needs the model (it ran without one, or the run predates the check)"]
+def review_hits(card: dict, scan: dict, cfg: dict) -> list[tuple[dict, str]]:
+    """(rule, source) for each App Review rule that applies. Source is "your text" when the
+    idea's own words trigger it (the backstop), else "model". Filtered to the scanned stores."""
+    from .rubric import _flag, _split  # text-backed facts only, same rule as the scorer
+    rules = cfg.get("review", {}).get("rules", {})
     stores = set(scan.get("platforms") or str(scan.get("platform") or "ios").split("+"))
-    hits = [rules[i] for i in card["review_rules"]
-            if i in rules and (not rules[i].get("platforms") or stores & set(rules[i]["platforms"]))]
+    caps, _ = _split(card.get("capabilities", {}), cfg)
+    desk, _ = _split(card.get("desktop_needs", {}), cfg)
+    sens, _ = _split(card.get("sensitive_topics", {}), cfg)
+    bg, _ = _flag(card, "needs_background", cfg)
+    out = []
+    for rid, r in rules.items():
+        if r.get("platforms") and not stores & set(r["platforms"]):
+            continue
+        text = (set(r.get("capabilities", [])) & set(caps) or set(r.get("desktop", [])) & set(desk)
+                or set(r.get("sensitive", [])) & set(sens) or (r.get("background") and bg))
+        if text:
+            out.append((r, "your text"))
+        elif rid in (card.get("review_rules") or []):
+            out.append((r, "model"))
+    return sorted(out, key=lambda h: h[0]["kind"] != "never")
+
+
+def review_lines(card: dict, scan: dict, cfg: dict) -> list[str]:
+    """App Review rules with Apple's wording. Reported, never scored."""
+    rv = cfg.get("review", {})
+    if not rv.get("rules"):
+        return []
+    modeled = str(card.get("source", "")).startswith("model") and "review_rules" in card
+    head = (f"APP REVIEW (guidelines updated {rv.get('updated') or '?'}; "
+            + ("the model's reading plus your text's sensors and topics, check it)" if modeled
+               else "from your text only: the model did not run)"))
+    hits = review_hits(card, scan, cfg)
     if not hits:
-        return ["", head, "  no rule flagged"]
+        return ["", head, "  no rule flagged" if modeled else
+                "  no rule flagged by your text; the full check needs the model"]
     out = ["", head]
-    for r in sorted(hits, key=lambda r: r["kind"] != "never"):
+    for r, src in hits:
         word = "NEVER" if r["kind"] == "never" else "ALLOWED IF"
-        out.append(f"  {word:<10}  {r['id']:<11} {_clip(r['summary'], 80)}")
+        out.append(f"  {word:<10}  {r['id']:<11} {_clip(r['summary'], 66)}  ({src})")
         if r["kind"] == "conditional":
             out.append(f"  {'':<10}  {'':<11} if: {_clip(r['condition'], 90)}")
         if r.get("quote"):
             out.append(f"  {'':<10}  {'':<11} Apple: \"{_clip(r['quote'], 88)}\"")
-    if any(r["kind"] == "never" for r in hits):
+    if any(r["kind"] == "never" for r, _ in hits):
         out.append("  a NEVER here would block release if it is right; it does not change the score")
     return out
 

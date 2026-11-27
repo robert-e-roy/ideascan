@@ -562,9 +562,10 @@ class AppReview(unittest.TestCase):
         self.assertIn("APP REVIEW (guidelines updated 2026-10-16", text)
         self.assertIn("NEVER", text)
         self.assertIn("ALLOWED IF  5.1.5", text)
+        self.assertIn("(your text)", text)        # location is in the idea text: backstop
         self.assertIn("if: notice and consent first", text)
         self.assertLess(text.index("1.1.6"), text.index("5.1.5"))     # never-allowed listed first
-        self.assertIn("no rule flagged", render(outs[0], CFG))
+        self.assertIn("5.1.5", render(outs[0], CFG))  # the backstop lists it even when the model names nothing
 
     def test_mac_only_rule_hidden_on_an_ios_scan(self):
         from ideascan_core.report import review_lines
@@ -572,10 +573,43 @@ class AppReview(unittest.TestCase):
         self.assertIn("no rule flagged", "\n".join(review_lines(c, {"platform": "ios"}, CFG)))
         self.assertIn("2.4.5", "\n".join(review_lines(c, {"platforms": ["mac"]}, CFG)))
 
-    def test_heuristic_card_says_not_checked(self):
+    def test_heuristic_card_uses_the_text_backstop_only(self):
         from ideascan_core.report import review_lines
         c = cardmod.build_card("a prank call app", CFG, use_llm=False)
-        self.assertIn("not checked", "\n".join(review_lines(c, {"platform": "ios"}, CFG)))
+        self.assertIn("full check needs the model", "\n".join(review_lines(c, {"platform": "ios"}, CFG)))
+        c = cardmod.build_card("record video of the backyard with the camera", CFG, use_llm=False)
+        text = "\n".join(review_lines(c, {"platform": "ios"}, CFG))
+        self.assertIn("2.5.14", text)
+        self.assertIn("model did not run", text)
+
+    def test_sailboat_gets_camera_and_background_rules_from_its_text(self):
+        from ideascan_core.report import review_hits
+        idea = ("I want to mount my iphone on the mast of my sailboat, and compensate for rolling, watch out for "
+                "any nav lights with the camera and warn me via my iWatch of any ROW issues")
+        c, _ = self._card(idea, [])                         # what inkling returned: nothing
+        got = {r["id"]: src for r, src in review_hits(c, {"platform": "ios"}, CFG)}
+        self.assertEqual(got.get("2.5.14"), "your text")
+        self.assertEqual(got.get("2.5.4"), "your text")
+
+    def test_model_only_claims_do_not_trigger_the_backstop(self):
+        from ideascan_core.report import review_hits
+        with mock.patch.object(cardmod, "llm_json", return_value=(
+                {"keywords": ["x y"], "capabilities": ["camera"], "review_rules": []}, None, "fake")):
+            c = cardmod.build_card("check a job listing URL", CFG)
+        self.assertNotIn("2.5.14", [r["id"] for r, _ in review_hits(c, {"platform": "ios"}, CFG)])
+
+    def test_trigger_names_must_exist_in_the_vocabulary(self):
+        root = Path(__file__).resolve().parent.parent
+        with tempfile.TemporaryDirectory() as tmp:
+            cfg_path = Path(tmp) / "config.toml"
+            cfg_path.write_text((root / "config.toml").read_text())          # rules_file = "review_rules.toml"
+            rules = Path(tmp) / "review_rules.toml"
+            rules.write_text('[[rules]]\nid = "x"\nkind = "never"\nsummary = "x"\ncapabilities = ["camera"]\n')
+            self.assertIn("x", load_config(cfg_path)["review"]["rules"])        # a known name loads
+            rules.write_text('[[rules]]\nid = "x"\nkind = "never"\nsummary = "x"\ncapabilities = ["telepathy"]\n')
+            with self.assertRaises(ConfigError) as e:
+                load_config(cfg_path)
+            self.assertIn("telepathy", str(e.exception))
 
     def test_bad_rule_file_is_refused(self):
         from ideascan_core.config import load_review_rules

@@ -83,10 +83,17 @@ and is marked `NEVER` (not allowed for an ordinary developer) or
 that writes the card, so there is no extra wait. Unknown rule ids are
 dropped.
 
-These are the model's reading, so they **never change the score or the
-decision**. A `NEVER` that is really right would block release, so read it
+A few rules also have a **backstop**: they are listed whenever your own text
+names what triggers them, even if the model misses them. Camera or microphone
+brings up 2.5.14 (recording needs consent and an indicator), background work
+2.5.4, location 5.1.5, children 5.1.4, and health 5.1.3. Each listed rule says
+whether it came from "your text" or from the "model". The triggers live in
+`review_rules.toml` and must use names from `[vocab]`.
+
+These are a reading of the idea, not a review, so they **never change the
+score or the decision**. A `NEVER` that is really right would block release, so read it
 and park the idea yourself (`gate …` at the `refine>` prompt) if it applies.
-With `--no-llm` the section says "not checked".
+With `--no-llm` only the backstop runs, and the section says so.
 
 The list records the guidelines date it was made from (currently
 2026-10-16). When Apple updates the guidelines, refetch the page and update

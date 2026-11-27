@@ -40,6 +40,14 @@ def load_config(path: Path) -> dict:
     rf = cfg.get("review", {}).get("rules_file")
     if rf:
         cfg["review"].update(load_review_rules(Path(path).parent / rf))
+        vocab = cfg["vocab"]
+        known = {"capabilities": vocab["capabilities"], "desktop": vocab.get("desktop", {}),
+                 "sensitive": vocab["sensitive"]}
+        for rid, r in cfg["review"]["rules"].items():
+            for field, names in known.items():
+                bad = [n for n in r.get(field, []) if n not in names]
+                if bad:
+                    raise ConfigError(f"review rule {rid}: {field} names unknown to [vocab]: {', '.join(bad)}")
     for name in cfg["models"].get("order", []):
         if name not in cfg["models"].get("backends", {}):
             raise ConfigError(f"[models] order names '{name}' but [models.backends.{name}] is not defined")

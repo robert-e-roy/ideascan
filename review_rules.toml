@@ -16,6 +16,10 @@
 #   platforms             optional: only offered when the scan covers one of these
 #   quote                 Apple's own words (verbatim, short); "" when the fetched
 #                         text was cut off
+#   capabilities / desktop / sensitive / background
+#                         optional backstop: the rule is listed whenever the idea's
+#                         OWN TEXT has one of these (names from [vocab] in
+#                         config.toml), even if the model does not name it
 
 updated = "2026-10-16"
 url = "https://developer.apple.com/app-store/review/guidelines/"
@@ -207,6 +211,7 @@ quote = "must involve local law enforcement, and can only be offered in countrie
 
 [[rules]]
 id = "2.5.4"
+background = true
 kind = "conditional"
 summary = "Running in the background"
 condition = "only for the intended modes (audio, VoIP, location, task completion, local notifications); continuous camera or other work in the background is not one of them"
@@ -221,6 +226,7 @@ quote = "should only block phone numbers that are confirmed spam"
 
 [[rules]]
 id = "2.5.14"
+capabilities = ["camera", "audio"]
 kind = "conditional"
 summary = "Recording with the camera, microphone or screen, or logging activity"
 condition = "explicit consent and a clear visual or audible indicator while recording"
@@ -277,6 +283,7 @@ quote = "should be submitted by a legal entity that provides the services, and n
 
 [[rules]]
 id = "5.1.3"
+sensitive = ["health"]
 kind = "conditional"
 summary = "Health, fitness or medical data"
 condition = "no advertising or data mining with it, not stored in iCloud; research needs consent and an ethics board"
@@ -284,6 +291,7 @@ quote = "may not store personal health information in iCloud"
 
 [[rules]]
 id = "5.1.4"
+sensitive = ["children"]
 kind = "conditional"
 summary = "Collecting children's personal data"
 condition = "COPPA, GDPR and similar laws; a privacy policy; no third-party analytics or ads in apps for kids"
@@ -291,6 +299,8 @@ quote = "Apps intended primarily for kids should not include third-party analyti
 
 [[rules]]
 id = "5.1.5"
+capabilities = ["location"]
+sensitive = ["location"]
 kind = "conditional"
 summary = "Using location, including tracking where a person is"
 condition = "notice and consent first, features directly relevant to location; never for emergency services or autonomous vehicle control"
