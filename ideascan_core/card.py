@@ -1,0 +1,127 @@
+"""Idea text in, structured card out.
+
+The model may propose a card; the idea text itself is ground truth. Vocabulary
+matches in the text are always kept, and anything the model returns is cleaned
+against the vocabularies before use. With no model (or a failed one) a keyword
+heuristic builds the card. `--keywords` on the command line overrides both.
+"""
+from .llm import llm_json
+from .textutil import find_terms, norm, tokens
+
+CARD_SYSTEM = (
+    "You turn a rough app idea into a structured card for App Store research. "
+    "Reply with JSON only: {\"job\": one plain sentence, \"category\": short phrase, "
+    "\"keywords\": [5 to 8 phrases of one to three words that a customer would type into "
+    "the App Store to find this kind of app], \"capabilities\": [names from the given list], "
+    "\"needs_background\": true|false, \"needs_persistent_data\": true|false, "
+    "\"sensitive_topics\": [names from the given list], "
+    "\"pricing_model\": \"one_time|subscription|free|unknown\"}. "
+    "Describe only what the idea says; do not invent facts about the market. "
+    "Keywords name what the product is, not marketing words."
+)
+
+PRICING_MODELS = ("one_time", "subscription", "free", "unknown")
+
+
+def _clean_keywords(raw, cfg) -> list[str]:
+    out, seen = [], set()
+    if not isinstance(raw, list):
+        return out
+    for k in raw:
+        if not isinstance(k, str):
+            continue
+        n = norm(k)
+        if len(n) < 3 or not 1 <= len(n.split()) <= 3 or n in seen:
+            continue
+        seen.add(n)
+        out.append(n)
+    return out[: cfg["scan"]["max_terms"]]
+
+
+def _vocab_hits(text_norm: str, cfg: dict) -> dict:
+    caps = {c: find_terms(text_norm, words) for c, words in cfg["vocab"]["capabilities"].items()}
+    sens = {s: find_terms(text_norm, words) for s, words in cfg["vocab"]["sensitive"].items()}
+    return {
+        "capabilities": {c: t for c, t in caps.items() if t},
+        "sensitive": {s: t for s, t in sens.items() if t},
+        "background": find_terms(text_norm, cfg["vocab"]["background"]),
+        "persistent": find_terms(text_norm, cfg["vocab"]["persistent"]),
+    }
+
+
+def heuristic_keywords(text: str, cfg: dict) -> list[str]:
+    """Vocabulary terms first, then adjacent-word pairs, then long single words."""
+    stop = {w.lower() for w in cfg["vocab"]["stopwords"]}
+    toks = tokens(text)
+    n = norm(text)
+    terms: list[str] = []
+
+    def add(t):
+        if t not in terms:
+            terms.append(t)
+
+    for words in cfg["vocab"]["capabilities"].values():
+        for w in find_terms(n, words):
+            if " " not in w and w not in stop:
+                add(norm(w))
+    for a, b in zip(toks, toks[1:]):
+        if a not in stop and b not in stop and len(a) > 2 and len(b) > 2:
+            add(f"{a} {b}")
+    for w in sorted({t for t in toks if t not in stop and len(t) > 4}, key=lambda t: (-len(t), t)):
+        add(w)
+    return terms[: cfg["scan"]["max_terms"]]
+
+
+def _assemble(idea: str, cfg: dict, model_card: dict | None, source: str, notes: list[str]) -> dict:
+    text_n = norm(idea)
+    hits = _vocab_hits(text_n, cfg)
+    caps = {c: list(t) for c, t in hits["capabilities"].items()}
+    sens = {s: list(t) for s, t in hits["sensitive"].items()}
+    bg = bool(hits["background"])
+    persistent = bool(hits["persistent"])
+    job, category, pricing = "", "", "unknown"
+    keywords: list[str] = []
+    if model_card is not None:
+        job = str(model_card.get("job", ""))[:200]
+        category = str(model_card.get("category", ""))[:60]
+        keywords = _clean_keywords(model_card.get("keywords"), cfg)
+        for c in model_card.get("capabilities") or []:
+            if isinstance(c, str) and c in cfg["vocab"]["capabilities"] and c not in caps:
+                caps[c] = ["(model)"]
+        for s in model_card.get("sensitive_topics") or []:
+            if isinstance(s, str) and s in cfg["vocab"]["sensitive"] and s not in sens:
+                sens[s] = ["(model)"]
+        bg = bg or model_card.get("needs_background") is True
+        persistent = persistent or model_card.get("needs_persistent_data") is True
+        if model_card.get("pricing_model") in PRICING_MODELS:
+            pricing = model_card["pricing_model"]
+        if not keywords:
+            notes.append("model gave no usable keywords; used the keyword heuristic")
+    if not keywords:
+        keywords = heuristic_keywords(idea, cfg)
+    return {"idea": idea.strip(), "job": job, "category": category, "keywords": keywords,
+            "capabilities": caps, "sensitive_topics": sens,
+            "needs_background": bg, "needs_persistent_data": persistent,
+            "pricing_model": pricing, "source": source, "notes": notes}
+
+
+def build_card(idea: str, cfg: dict, *, use_llm: bool = True, keywords=None,
+               order=None, model=None, progress=None) -> dict:
+    notes: list[str] = []
+    model_card, source = None, "heuristic"
+    if use_llm:
+        prompt = (f"IDEA:\n{idea[: cfg['models'].get('max_chars', 6000)]}\n\n"
+                  f"CAPABILITIES (use only these names): {', '.join(cfg['vocab']['capabilities'])}\n"
+                  f"SENSITIVE TOPICS (use only these names): {', '.join(cfg['vocab']['sensitive'])}")
+        data, err, used = llm_json(cfg, CARD_SYSTEM, prompt, order=order, model=model, progress=progress)
+        if err:
+            notes.append(f"model: {err}")
+        if data is not None:
+            model_card, source = data, f"model:{used}"
+        elif not err:
+            notes.append("model returned nothing")
+    card = _assemble(idea, cfg, model_card, source, notes)
+    if keywords:
+        card["keywords"] = _clean_keywords(list(keywords), cfg) or card["keywords"]
+        card["notes"].append("keywords set on the command line")
+    return card

@@ -1,0 +1,369 @@
+"""Unit tests. Stdlib unittest, no network, no model."""
+import json
+import subprocess
+import sys
+import tempfile
+import unittest
+from datetime import date
+from pathlib import Path
+from unittest import mock
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from ideascan_core import ConfigError, load_config, max_score  # noqa: E402
+from ideascan_core import appstore, card as cardmod, llm, rubric  # noqa: E402
+from ideascan_core.scout import finalize, prepare  # noqa: E402
+
+CFG = load_config(ROOT / "config.toml")
+AS_OF = date(2026, 11, 27)
+SCAN = json.loads((ROOT / "fixtures" / "scan_geofence.json").read_text())
+IDEA = "I want an app that tells me when someone carrying an iPhone leaves a geofence"
+KW = ["geofence alert", "geofence"]
+
+
+class ExtractJson(unittest.TestCase):
+    def test_plain_fenced_and_prose(self):
+        self.assertEqual(llm.extract_json_object('{"a": 1}'), {"a": 1})
+        self.assertEqual(llm.extract_json_object('```json\n{"a": {"b": 2}}\n```'), {"a": {"b": 2}})
+        self.assertEqual(llm.extract_json_object('Sure! {"a": "x}y"} hope that helps'), {"a": "x}y"})
+
+    def test_rejects_non_objects_and_junk(self):
+        self.assertIsNone(llm.extract_json_object("[1, 2]"))
+        self.assertIsNone(llm.extract_json_object("no json here"))
+        self.assertIsNone(llm.extract_json_object(None))
+        self.assertIsNone(llm.extract_json_object('{"a": '))
+
+
+class Backends(unittest.TestCase):
+    def cfg(self, **backends):
+        return {"models": {"order": list(backends), "backends": backends, "temperature": 0.1, "timeout_s": 5}}
+
+    def test_chain_falls_through_to_second_backend(self):
+        cfg = self.cfg(first={"kind": "command", "argv": ["definitely-not-a-real-command-xyz"]},
+                       second={"kind": "command", "argv": [sys.executable, "-c", "print('{\"ok\": true}')"]})
+        data, err, used = llm.llm_json(cfg, "sys", "prompt")
+        self.assertEqual(data, {"ok": True})
+        self.assertEqual(used, "second")
+        self.assertIn("first: command not found", err)
+
+    def test_command_reads_stdin_and_substitutes_prompt(self):
+        echo = "import sys,json; print(json.dumps({'got': sys.stdin.read().strip()}))"
+        cfg = self.cfg(a={"kind": "command", "argv": [sys.executable, "-c", echo]})
+        data, _, _ = llm.llm_json(cfg, "SYS", "PROMPT")
+        self.assertEqual(data["got"], "SYS\n\nPROMPT")
+        sub = "import sys,json; print(json.dumps({'arg': sys.argv[1]}))"
+        cfg = self.cfg(a={"kind": "command", "argv": [sys.executable, "-c", sub, "{prompt}"]})
+        data, _, _ = llm.llm_json(cfg, "S", "P")
+        self.assertEqual(data["arg"], "S\n\nP")
+
+    def test_all_fail_reports_every_error(self):
+        cfg = self.cfg(a={"kind": "bogus"}, b={"kind": "command", "argv": [sys.executable, "-c", "print('no json')"]})
+        data, err, used = llm.llm_json(cfg, "s", "p")
+        self.assertIsNone(data)
+        self.assertIsNone(used)
+        self.assertIn("unknown kind", err)
+        self.assertIn("no JSON object", err)
+
+    def test_model_override_applies_to_first_backend_only(self):
+        seen = []
+
+        def fake(b, m, s, p):
+            seen.append(b["model"])
+            return "{}"
+        cfg = self.cfg(a={"kind": "ollama", "model": "m1"}, b={"kind": "ollama", "model": "m2"})
+        with mock.patch.dict(llm.CALLERS, {"ollama": fake}):
+            llm.llm_json(cfg, "s", "p", model="override")
+        self.assertEqual(seen, ["override"])
+
+    def test_ollama_and_openai_and_anthropic_shapes(self):
+        def post(url, body, headers, timeout):
+            if url.endswith("/api/chat"):
+                return {"message": {"content": '{"via": "ollama"}'}}
+            if url.endswith("/v1/chat/completions"):
+                self.assertEqual(body["response_format"], {"type": "json_object"})
+                return {"choices": [{"message": {"content": '{"via": "openai"}'}}]}
+            self.assertEqual(headers["x-api-key"], "sekret")
+            return {"content": [{"type": "text", "text": '{"via": "anthropic"}'}]}
+        cfg = self.cfg(o={"kind": "ollama", "model": "m"}, p={"kind": "openai", "model": "m"},
+                       a={"kind": "anthropic", "model": "m", "api_key_keychain": "svc"})
+        with mock.patch.object(llm, "_post_json", post), mock.patch.object(llm, "_secret", lambda b: "sekret"):
+            for name in ("o", "p", "a"):
+                data, _, used = llm.llm_json(cfg, "s", "p", order=[name])
+                self.assertEqual(data["via"], {"o": "ollama", "p": "openai", "a": "anthropic"}[name])
+
+    def test_keychain_failure_is_a_model_error_not_a_crash(self):
+        with mock.patch.object(llm.subprocess, "run",
+                               return_value=subprocess.CompletedProcess([], 44, "", "not found")):
+            with self.assertRaises(llm.ModelError):
+                llm._secret({"api_key_keychain": "svc"})
+
+
+class CardTests(unittest.TestCase):
+    def test_heuristic_card_from_text(self):
+        c = cardmod.build_card(IDEA, CFG, use_llm=False)
+        self.assertEqual(c["source"], "heuristic")
+        self.assertEqual(c["keywords"][0], "geofence")
+        self.assertIn("location", c["capabilities"])
+        self.assertTrue(c["needs_background"])      # "leaves"
+        self.assertIn("location", c["sensitive_topics"])
+
+    def test_model_output_is_cleaned_not_trusted(self):
+        bad = {"job": "x" * 500, "keywords": ["geofence alert", 5, "", "a", "one two three four", "Geofence Alert"],
+               "capabilities": ["location", "teleportation"], "needs_background": "yes",
+               "sensitive_topics": ["health", "astrology"], "pricing_model": "pay-what-you-like"}
+        with mock.patch.object(cardmod, "llm_json", return_value=(bad, None, "fake")):
+            c = cardmod.build_card("track my sleep", CFG)
+        self.assertEqual(c["source"], "model:fake")
+        self.assertEqual(len(c["job"]), 200)
+        self.assertEqual(c["keywords"], ["geofence alert"])
+        self.assertIn("location", c["capabilities"])
+        self.assertNotIn("teleportation", c["capabilities"])
+        self.assertFalse(c["needs_background"])      # "yes" is not True
+        self.assertIn("health", c["sensitive_topics"])   # also in the text ("sleep")
+        self.assertNotIn("astrology", c["sensitive_topics"])
+        self.assertEqual(c["pricing_model"], "unknown")
+
+    def test_text_hits_cannot_be_removed_by_the_model(self):
+        with mock.patch.object(cardmod, "llm_json", return_value=({"keywords": ["x y"], "capabilities": []}, None, "fake")):
+            c = cardmod.build_card(IDEA, CFG)
+        self.assertIn("location", c["capabilities"])
+
+    def test_model_failure_falls_back_and_says_so(self):
+        with mock.patch.object(cardmod, "llm_json", return_value=(None, "ollama: cannot reach", None)):
+            c = cardmod.build_card(IDEA, CFG)
+        self.assertEqual(c["source"], "heuristic")
+        self.assertTrue(any("cannot reach" in n for n in c["notes"]))
+        self.assertTrue(c["keywords"])
+
+    def test_command_line_keywords_override(self):
+        c = cardmod.build_card(IDEA, CFG, use_llm=False, keywords=["Fence Alert", "geofence"])
+        self.assertEqual(c["keywords"], ["fence alert", "geofence"])
+
+
+class AppStoreClient(unittest.TestCase):
+    RAW = {"resultCount": 2, "results": [
+        {"wrapperType": "software", "trackId": 7, "trackName": "A", "price": 2.99, "averageUserRating": 4.5,
+         "userRatingCount": 10, "releaseDate": "2026-11-01T07:00:00Z", "primaryGenreName": "Utilities",
+         "trackViewUrl": "https://x", "description": "d"},
+        {"wrapperType": "track", "kind": "song", "trackId": 8, "trackName": "not an app"}]}
+
+    def client(self, fetch, tmp, **kw):
+        return appstore.Client(CFG, fetch=fetch, sleep=lambda s: self.slept.append(s),
+                               clock=lambda: self.now[0], cache_dir=tmp, **kw)
+
+    def setUp(self):
+        self.slept, self.now = [], [100.0]
+
+    def test_normalize_keeps_apps_only_and_tolerates_junk(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            apps = self.client(lambda u: self.RAW, tmp).search("x", "us", "ios", 5)
+        self.assertEqual([a["id"] for a in apps], [7])
+        self.assertEqual(apps[0]["released"], "2026-11-01")
+        self.assertIsNone(appstore.normalize({"trackId": None}))
+        self.assertEqual(appstore.normalize({"trackId": 1, "price": "oops"})["price"], 0.0)
+
+    def test_calls_are_spaced_and_cached(self):
+        calls = []
+
+        def fetch(u):
+            calls.append(u)
+            return self.RAW
+        with tempfile.TemporaryDirectory() as tmp:
+            c = self.client(fetch, tmp)
+            c.search("one", "us", "ios", 5)
+            self.now[0] += 1.0                      # only 1s later: must wait the rest of 3.2s
+            c.search("two", "us", "ios", 5)
+            c.search("one", "us", "ios", 5)         # cache hit: no call, no wait
+        self.assertEqual(len(calls), 2)
+        self.assertAlmostEqual(self.slept[0], 2.2, places=1)
+        self.assertEqual(c.cache_hits, 1)
+
+    def test_refresh_ignores_cache(self):
+        calls = []
+        with tempfile.TemporaryDirectory() as tmp:
+            self.client(lambda u: calls.append(u) or self.RAW, tmp).search("a", "us", "ios", 5)
+            self.client(lambda u: calls.append(u) or self.RAW, tmp, refresh=True).search("a", "us", "ios", 5)
+        self.assertEqual(len(calls), 2)
+
+    def test_rate_limit_stops_the_scan_and_keeps_what_it_has(self):
+        n = []
+
+        def fetch(u):
+            n.append(u)
+            if len(n) == 2:
+                raise appstore.ScanError("rate limited by Apple (HTTP 403); retry")
+            return self.RAW
+        card = {"keywords": ["a one", "b two", "c three"]}
+        with tempfile.TemporaryDirectory() as tmp:
+            scan = appstore.run_scan(card, CFG, self.client(fetch, tmp), AS_OF)
+        self.assertEqual(len(n), 2)                  # third term never tried
+        self.assertFalse(scan["complete"])
+        self.assertEqual([a["id"] for a in scan["apps"]], [7])
+        self.assertIsNotNone(scan["queries"][1]["error"])
+
+    def test_unreadable_response_is_a_scan_error(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(appstore.ScanError):
+                self.client(lambda u: {"nope": 1}, tmp).search("a", "us", "ios", 5)
+
+
+def ctx(keywords=KW, scan=SCAN, as_of=AS_OF, idea=IDEA):
+    return prepare(idea, CFG, use_llm=False, keywords=keywords, scan=scan, as_of=as_of)
+
+
+class Scoring(unittest.TestCase):
+    def test_relevance_filters_games_and_unrelated(self):
+        names = {a["name"] for a in ctx()["relevant"]}
+        self.assertIn("FenceWatch Pro", names)
+        self.assertNotIn("Chess Clock Plus", names)
+        self.assertNotIn("Fence Quest", names)       # Games genre is excluded
+
+    def test_exact_match_mode_is_stricter(self):
+        strict = json.loads(json.dumps(CFG))
+        strict["scan"]["match"] = "exact"
+        names = {a["name"] for a in rubric.relevant_apps(SCAN, {"keywords": KW}, strict)}
+        self.assertNotIn("GeoAlert Family", names)      # says "geofence and receive an alert", not the phrase
+        loose = {a["name"] for a in rubric.relevant_apps(SCAN, {"keywords": KW}, CFG)}
+        self.assertIn("GeoAlert Family", loose)
+
+    def test_open_space_counts_paid_and_penalizes_new_entrants(self):
+        r = ctx()["rows"]["open_space"]
+        # 4 relevant paid -> band 1; 2 released within 60 days, below the penalty threshold of 3
+        self.assertEqual(r["score"], 1)
+        self.assertIn("4 relevant paid", r["reason"])
+        scan = json.loads(json.dumps(SCAN))
+        scan["apps"][1]["released"] = "2026-11-10"    # third new entrant
+        self.assertEqual(ctx(scan=scan)["rows"]["open_space"]["score"], 0)
+
+    def test_new_entrants_read_the_injected_clock(self):
+        later = ctx(as_of=date(2027, 6, 1))["rows"]["open_space"]
+        self.assertIn("0 released", later["reason"])
+        self.assertEqual(rubric.days_since("2026-11-27T07:00:00Z", AS_OF), 0)
+        self.assertIsNone(rubric.days_since("garbage", AS_OF))
+
+    def test_pricing_fit_needs_rated_one_time_anchors(self):
+        r = ctx()["rows"]["pricing_fit"]
+        self.assertEqual(r["score"], 3)               # three paid anchors with 5+ ratings (Zone Notify has 3)
+        self.assertIn("in-app subscriptions", r["reason"])
+
+    def test_pricing_all_free_market_scores_zero(self):
+        scan = json.loads(json.dumps(SCAN))
+        scan["apps"] = [{**a, "price": 0.0, "id": 100 + i} for i, a in enumerate(scan["apps"][:4] * 2)]
+        self.assertEqual(ctx(scan=scan)["rows"]["pricing_fit"]["score"], 0)
+
+    def test_free_competitor_gate_fails_on_a_beloved_free_app(self):
+        g = ctx()["gates"]["free_competitor"]
+        self.assertIs(g["value"], False)
+        self.assertIn("Family Locator Free", g["evidence"][0])
+        scan = json.loads(json.dumps(SCAN))
+        scan["apps"] = [a for a in scan["apps"] if a["name"] != "Family Locator Free"]
+        self.assertIs(ctx(scan=scan)["gates"]["free_competitor"]["value"], True)
+
+    def test_no_relevant_apps_is_unknown_not_open(self):
+        c = ctx(keywords=["underwater basket weaving", "kelp"])
+        self.assertIsNone(c["rows"]["open_space"]["score"])
+        self.assertEqual(c["rows"]["open_space"]["source"], "missing")
+
+    def test_incomplete_scan_with_no_paid_apps_is_unknown(self):
+        scan = {"apps": [{**SCAN["apps"][4]}], "complete": False, "queries": []}
+        self.assertIsNone(ctx(scan=scan)["rows"]["open_space"]["score"])
+
+    def test_sensor_privacy_and_chat_gate_suggestions(self):
+        c = ctx()
+        self.assertEqual(c["rows"]["sensor"]["score"], 2)      # location + background
+        self.assertEqual(c["rows"]["privacy"]["score"], 2)     # location topic
+        self.assertIs(c["gates"]["chat_test"]["value"], True)
+        plain = ctx(idea="a calculator for lumber prices", keywords=["lumber price"])
+        self.assertIs(plain["gates"]["chat_test"]["value"], False)
+        self.assertEqual(plain["rows"]["sensor"]["score"], 0)
+
+    def test_no_row_is_zero_by_default(self):
+        c = ctx()
+        for k in ("repeat_use", "typical_user", "build_risk", "leverage"):
+            self.assertIsNone(c["rows"][k]["score"])
+
+
+class Decision(unittest.TestCase):
+    def full(self, scores, gates=None, **extra):
+        human = {"scores": {k: (v, "") for k, v in scores.items()},
+                 "gates": {k: (v, "") for k, v in (gates or {}).items()}, **extra}
+        return finalize(ctx(), CFG, human)
+
+    def test_max_score_matches_the_sheet(self):
+        self.assertEqual(max_score(CFG), 48)
+
+    def test_shed_calibration_row_scores_12_and_parks(self):
+        rows = {k: {"key": k, "label": k, "weight": CFG["rubric"]["rows"][k]["weight"], "score": s,
+                    "source": "human", "reason": "", "evidence": []}
+                for k, s in dict(sensor=0, repeat_use=1, privacy=0, pricing_fit=1, open_space=1,
+                                 typical_user=1, build_risk=1, leverage=2).items()}
+        gates = {k: {"value": True} for k in CFG["rubric"]["gates"]}
+        res = rubric.decide(rows, gates, CFG)
+        self.assertEqual(res["known"], 12)
+        self.assertEqual(res["decision"], "Park")
+
+    def test_failed_gate_parks_whatever_the_score(self):
+        out = self.full(dict(repeat_use=3, typical_user=2, build_risk=3, leverage=3, sensor=3, privacy=3, pricing_fit=3, open_space=3),
+                        gates={"paying_audience": True})
+        self.assertEqual(out["result"]["decision"], "Park (failed gate)")   # free_competitor fails in the fixture
+
+    def test_open_rows_give_a_range_and_incomplete(self):
+        out = ctx()
+        res = finalize(out, CFG, {"gates": {"free_competitor": (True, "override"), "paying_audience": (True, "x")}})["result"]
+        self.assertEqual(res["decision"], "Incomplete")
+        self.assertLess(res["low"], res["high"])
+        self.assertEqual(len(res["missing_rows"]), 4)
+
+    def test_decision_is_settled_when_open_rows_cannot_change_it(self):
+        # best case with the four open rows at 3: known + 3*(3+2+1+1)
+        res = finalize(ctx(), CFG, {"scores": {"repeat_use": (0, ""), "typical_user": (0, "")},
+                                    "gates": {"free_competitor": (True, ""), "paying_audience": (True, "")}})["result"]
+        self.assertEqual(res["decision"], "Park")
+        self.assertIn("settled whatever", res["why"])
+
+    def test_full_score_builds(self):
+        out = self.full(dict(repeat_use=3, typical_user=2, build_risk=3, leverage=3, sensor=3, privacy=3,
+                             pricing_fit=3, open_space=3),
+                        gates={"free_competitor": True, "paying_audience": True})
+        self.assertEqual(out["result"]["known"], 3*3 + 3*3 + 3*2 + 3*2 + 3*2 + 2*2 + 3 + 3)
+        self.assertEqual(out["result"]["decision"], "Build")
+
+    def test_typical_user_three_needs_outsiders(self):
+        out = self.full(dict(typical_user=3))
+        self.assertEqual(out["rows"]["typical_user"]["score"], 2)
+        self.assertIn("capped at 2", out["rows"]["typical_user"]["reason"])
+        out = self.full(dict(typical_user=3), outsiders=3)
+        self.assertEqual(out["rows"]["typical_user"]["score"], 3)
+
+    def test_bad_input_is_a_config_error(self):
+        with self.assertRaises(ConfigError):
+            finalize(ctx(), CFG, {"scores": {"nope": (1, "")}})
+        with self.assertRaises(ConfigError):
+            finalize(ctx(), CFG, {"scores": {"repeat_use": (4, "")}})
+        with self.assertRaises(ConfigError):
+            finalize(ctx(), CFG, {"gates": {"nope": (True, "")}})
+
+    def test_human_values_override_auto_ones(self):
+        out = self.full(dict(open_space=3))
+        self.assertEqual(out["rows"]["open_space"]["score"], 3)
+        self.assertEqual(out["rows"]["open_space"]["source"], "human")
+
+
+class ConfigTests(unittest.TestCase):
+    def test_missing_section_and_bad_order(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "c.toml"
+            p.write_text("[models]\n")
+            with self.assertRaises(ConfigError):
+                load_config(p)
+            text = (ROOT / "config.toml").read_text().replace('order = ["ollama"]', 'order = ["nope"]')
+            p.write_text(text)
+            with self.assertRaises(ConfigError):
+                load_config(p)
+            with self.assertRaises(ConfigError):
+                load_config(Path(tmp) / "absent.toml")
+
+
+if __name__ == "__main__":
+    unittest.main()

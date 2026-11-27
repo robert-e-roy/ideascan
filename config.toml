@@ -1,0 +1,197 @@
+# ideascan -- every tunable value lives here. No thresholds, weights or phrase
+# lists are hard-coded in Python. Rubric weights, gates and bands mirror the
+# "App Idea Scoring Rubric" sheet; change both together.
+
+# --------------------------------------------------------------------------
+# Models. `order` is a fallback chain: each backend is tried in turn and the
+# first one that returns a JSON object wins. Failures are reported, never fatal;
+# with no working backend the card falls back to the keyword heuristic.
+# --------------------------------------------------------------------------
+[models]
+order = ["ollama"]
+temperature = 0.1
+timeout_s = 120
+max_chars = 6000
+
+[models.backends.ollama]
+kind = "ollama"
+host = "http://localhost:11434"
+model = "llama3.1:8b"
+
+# Apple Foundation Models through the `fm` command line tool. The argv below is
+# a PLACEHOLDER: run `fm --help` on the Mac and fix it. The tool must print one
+# JSON object on stdout. If argv contains "{prompt}" the prompt is substituted
+# there, otherwise it goes to stdin. Add "afm" to `order` to use it.
+[models.backends.afm]
+kind = "command"
+argv = ["fm"]
+
+# Any OpenAI-compatible server: LM Studio, llama.cpp server, mlx_lm.server, vLLM.
+[models.backends.lmstudio]
+kind = "openai"
+host = "http://localhost:1234"
+model = "your-model-name"
+json_mode = true
+# api_key_keychain = "ideascan-openai"   # only if the server wants a key
+
+# Anthropic API. The key is read from the macOS Keychain, never from a file:
+#   security add-generic-password -s ideascan-anthropic -a "$USER" -w
+[models.backends.claude]
+kind = "anthropic"
+model = "claude-sonnet-5-5"
+api_key_keychain = "ideascan-anthropic"
+
+# --------------------------------------------------------------------------
+# App Store scan (public iTunes Search API; about 20 calls a minute).
+# --------------------------------------------------------------------------
+[scan]
+country = "us"
+platform = "ios"                # ios | ipad | mac
+max_terms = 6                   # search phrases per idea
+results_per_term = 25
+min_interval_s = 3.2            # spacing between live calls
+cache_ttl_hours = 24
+cache_dir = "~/.cache/ideascan"
+min_term_hits = 2               # distinct keywords an app must mention to count as relevant
+match = "words"                # "words": a keyword hits when all its words appear; "exact": the phrase must appear
+exclude_genres = ["Games"]
+new_entrant_days = 60
+
+[open_space]
+# Relevant PAID apps: up to N of them scores S. More than the last N scores 0.
+bands = [[0, 3], [2, 2], [4, 1]]
+new_entrant_penalty_at = 3      # this many paid apps released within new_entrant_days: minus 1
+
+[pricing]
+sweet_min = 1.99                # one-time prices that count as an anchor
+sweet_max = 49.99
+anchor_min_ratings = 5
+anchors_for_3 = 3
+anchors_for_2 = 1
+free_wall = 5                   # relevant free apps, with no paid ones, means the market expects free
+
+[free_gate]
+min_rating = 4.3                # a relevant free app this good, with this many ratings, fails the gate
+min_ratings = 200
+fail_at = 1
+
+[sensor]
+per_capability = 1
+background_bonus = 1
+max = 3
+
+[privacy]
+max = 3
+[privacy.weights]
+health = 2
+location = 2
+journal = 2
+finance = 2
+children = 2
+identity = 2
+other = 1
+
+# --------------------------------------------------------------------------
+# Rubric (mirrors the sheet).
+# --------------------------------------------------------------------------
+[rubric]
+required_outsiders = 3          # typical_user cannot exceed 2 without this many outsiders
+
+[rubric.bands]
+build = 34
+prototype = 26
+
+[rubric.gates.chat_test]
+label = "Chat test"
+question = "Could a general chat assistant do this from typed or pasted input?"
+pass = "No: it needs a sensor, background operation, or a persistent on-device data store"
+
+[rubric.gates.free_competitor]
+label = "Free-competitor test"
+question = "Is a free app already good enough at the core job?"
+pass = "No free app does the core job well"
+
+[rubric.gates.paying_audience]
+label = "Evidence test"
+question = "Can you name a paying audience beyond yourself?"
+pass = "Yes, and you can say where they gather"
+
+[rubric.rows.sensor]
+label = "Sensor or context need"
+weight = 3
+zero = "None"
+three = "Needs camera, motion, location or background fusion"
+
+[rubric.rows.repeat_use]
+label = "Repeat use"
+weight = 3
+zero = "Used once"
+three = "Daily or weekly"
+
+[rubric.rows.privacy]
+label = "Privacy value"
+weight = 2
+zero = "Data is harmless"
+three = "Health, location, journal or other sensitive data"
+
+[rubric.rows.pricing_fit]
+label = "Pricing fit"
+weight = 2
+zero = "Needs a subscription or ongoing costs"
+three = "One-time purchase fits, with a competitor price anchor"
+
+[rubric.rows.open_space]
+label = "Open space"
+weight = 2
+zero = "5+ paid competitors, new entrants weekly"
+three = "None found"
+
+[rubric.rows.typical_user]
+label = "Typical-user fit"
+weight = 2
+zero = "Only you want it"
+three = "3 outsiders say they would pay"
+
+[rubric.rows.build_risk]
+label = "Build risk"
+weight = 1
+zero = "Background or sensor reliability unproven"
+three = "v1 in weeks, proven APIs"
+
+[rubric.rows.leverage]
+label = "Your leverage"
+weight = 1
+zero = "New domain, no reusable code"
+three = "Uses your domain knowledge and existing code"
+
+# --------------------------------------------------------------------------
+# Vocabulary. Matches in the idea text are ground truth: a model may add to
+# them but can never remove one.
+# --------------------------------------------------------------------------
+[vocab]
+background = ["background", "always on", "in my pocket", "automatically", "passively", "alert", "alerts", "notify", "notification", "notifies", "monitor", "monitors", "leaves", "arrives", "wakes"]
+persistent = ["history", "log", "logs", "journal", "over time", "pattern", "patterns", "trend", "trends", "tracker", "inventory", "record", "records", "archive"]
+stopwords = [
+  "a", "an", "the", "and", "or", "but", "of", "to", "in", "on", "at", "for", "with", "by", "from", "as", "is", "are", "be",
+  "it", "its", "this", "that", "these", "those", "i", "me", "my", "we", "our", "you", "your", "they", "them", "their",
+  "want", "wants", "wanted", "need", "needs", "would", "like", "app", "apps", "application", "build", "make", "create",
+  "something", "that", "which", "who", "whom", "when", "where", "what", "how", "why", "will", "can", "could", "should",
+  "tells", "tell", "lets", "let", "helps", "help", "does", "do", "doing", "someone", "somebody", "anyone", "also", "just",
+  "iphone", "ipad", "ios", "apple", "mac", "phone", "idea", "user", "users", "carrying", "than", "then", "has", "have", "had",
+]
+
+[vocab.capabilities]
+camera = ["camera", "photo", "photos", "scan", "scans", "scanning", "ocr", "barcode", "lidar", "vision", "picture", "pictures", "video"]
+location = ["location", "gps", "geofence", "geofences", "geofencing", "map", "maps", "route", "nearby", "compass", "heading"]
+motion = ["gyro", "gyroscope", "accelerometer", "motion", "steps", "walking", "pedometer", "barometer", "altitude", "vibration", "accelerometer"]
+audio = ["microphone", "audio", "sound", "sounds", "voice", "speech", "noise"]
+radio = ["bluetooth", "ble", "nfc", "uwb", "ultra-wideband", "satellite"]
+wearable = ["apple watch", "watch", "airpods", "heart rate", "workout"]
+
+[vocab.sensitive]
+health = ["health", "medical", "symptom", "symptoms", "medication", "sleep", "heart rate", "diagnosis"]
+location = ["location", "gps", "geofence", "geofences", "where i am", "whereabouts", "tracking a person"]
+journal = ["journal", "diary", "mood", "therapy", "feelings"]
+finance = ["bank", "budget", "income", "debt", "salary", "tax", "taxes"]
+children = ["child", "children", "kid", "kids", "toddler", "baby"]
+identity = ["passport", "license", "ssn", "social security", "id card"]

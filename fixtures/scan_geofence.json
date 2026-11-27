@@ -1,0 +1,133 @@
+{
+  "as_of": "2026-11-27",
+  "country": "us",
+  "platform": "ios",
+  "queries": [
+    {
+      "term": "geofence alert",
+      "count": 7,
+      "error": null
+    },
+    {
+      "term": "geofence",
+      "count": 7,
+      "error": null
+    }
+  ],
+  "apps": [
+    {
+      "id": 1,
+      "name": "FenceWatch Pro",
+      "seller": "Synthetic Studio",
+      "genre": "Utilities",
+      "price": 4.99,
+      "rating": 4.6,
+      "ratings": 320,
+      "released": "2021-03-02",
+      "updated": "2021-03-02",
+      "url": "https://example.invalid/app/1",
+      "description": "Geofence alert for your family. Get a geofence alert when someone leaves a place.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "GeoAlert Family",
+      "seller": "Synthetic Studio",
+      "genre": "Lifestyle",
+      "price": 2.99,
+      "rating": 4.2,
+      "ratings": 55,
+      "released": "2024-05-10",
+      "updated": "2024-05-10",
+      "url": "https://example.invalid/app/2",
+      "description": "Set a geofence and receive an alert when a family member arrives or leaves.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Perimeter Ping",
+      "seller": "Synthetic Studio",
+      "genre": "Utilities",
+      "price": 7.99,
+      "rating": 4.0,
+      "ratings": 12,
+      "released": "2026-10-20",
+      "updated": "2026-10-20",
+      "url": "https://example.invalid/app/3",
+      "description": "A geofence alert tool with push alerts.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Zone Notify",
+      "seller": "Synthetic Studio",
+      "genre": "Utilities",
+      "price": 3.99,
+      "rating": 3.5,
+      "ratings": 3,
+      "released": "2026-10-02",
+      "updated": "2026-10-02",
+      "url": "https://example.invalid/app/4",
+      "description": "Create a geofence alert zone and be notified.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Family Locator Free",
+      "seller": "Synthetic Studio",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.7,
+      "ratings": 52000,
+      "released": "2018-01-15",
+      "updated": "2018-01-15",
+      "url": "https://example.invalid/app/5",
+      "description": "Free family locator with geofence alert, driving reports and more.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Chess Clock Plus",
+      "seller": "Synthetic Studio",
+      "genre": "Utilities",
+      "price": 1.99,
+      "rating": 4.8,
+      "ratings": 900,
+      "released": "2019-06-01",
+      "updated": "2019-06-01",
+      "url": "https://example.invalid/app/6",
+      "description": "A simple chess clock.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Fence Quest",
+      "seller": "Synthetic Studio",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.5,
+      "ratings": 40000,
+      "released": "2020-02-02",
+      "updated": "2020-02-02",
+      "url": "https://example.invalid/app/7",
+      "description": "A game with a geofence alert quest.",
+      "found_by": [
+        "geofence alert"
+      ]
+    }
+  ],
+  "complete": true,
+  "_note": "SYNTHETIC fixture: invented apps, not a real App Store snapshot."
+}

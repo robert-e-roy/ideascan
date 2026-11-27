@@ -1,0 +1,46 @@
+# ideascan: project context
+
+Takes a plain-language app idea and returns a researched decision (Build,
+Prototype risky part, Park) using the App Idea Scoring Rubric. Python prototype
+(stdlib, 3.11+), structured like JobVetter so it can be ported to Swift later.
+`README.md` is the user guide; `docs/adr/0001-*.md` is the design decision.
+
+## Layout
+
+- `ideascan.py`: the CLI and nothing else (arguments, `--ask`, exit codes).
+- `ideascan_core/`: one module per job (map in its `__init__`): `config`,
+  `textutil`, `llm` (backends and fallback chain), `card`, `appstore` (client and
+  scan), `rubric` (gates, rows, decision), `scout` (`prepare` then `finalize`),
+  `report`.
+- `config.toml`: every tunable value. Rubric weights, gates and bands mirror the
+  Ideas/Rubric sheet; change both together.
+- `fixtures/scan_school_geofence_live.json`: REAL capture (2026-11-27); provenance
+  in `fixtures/README.md`. `fixtures/scan_geofence.json`: SYNTHETIC, kept for the
+  branches the real one lacks (paid apps, recent releases).
+- `tests/`: unittest, offline. `make test`.
+
+## Conventions (same as JobVetter)
+
+- All tuning lives in `config.toml`; no thresholds or phrase lists in Python.
+- Unknown is `None`, never 0. A row with no evidence reports "missing" and the
+  decision reports a range.
+- Model output is never trusted: JSON objects only, fields cleaned against the
+  vocabularies, text-derived facts can be added to but not removed.
+- Model failures are reported, never fatal. `--no-llm` is the fast path.
+- Date signals read the injected clock (`--as-of`), never `now()` in scoring.
+- Credentials: Keychain only.
+- Report every row with its weight, source and reason.
+
+## Before changing scoring
+
+1. Run `make test`. 2. Add a test for the new behaviour. 3. If a rubric weight
+or band changes, change the sheet too.
+
+## Open items
+
+1. Live App Store path verified 2026-11-27 (with Ollama `llama3.1:8b`); one real
+   capture so far. Add more (an idea with paid competitors would help).
+2. `afm` backend argv is a placeholder until `fm --help` is checked.
+3. Relevance is keyword overlap; consider matching on category and genre.
+4. Charts, review mining and the App Store Connect outcome loop are not built
+   (ADR 0001, "Not in v1").

@@ -1,0 +1,2038 @@
+{
+  "as_of": "2026-11-27",
+  "country": "us",
+  "platform": "ios",
+  "queries": [
+    {
+      "term": "school monitoring",
+      "count": 20,
+      "error": null
+    },
+    {
+      "term": "kid tracking",
+      "count": 24,
+      "error": null
+    },
+    {
+      "term": "parental alert",
+      "count": 24,
+      "error": null
+    },
+    {
+      "term": "geofence alert",
+      "count": 23,
+      "error": null
+    },
+    {
+      "term": "child safety",
+      "count": 23,
+      "error": null
+    },
+    {
+      "term": "school safety",
+      "count": 24,
+      "error": null
+    }
+  ],
+  "apps": [
+    {
+      "id": 1660404300,
+      "name": "Klacify School Monitor",
+      "seller": "Klacify Infotech Limited",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 1.45455,
+      "ratings": 11,
+      "released": "2023-01-30",
+      "updated": "2026-10-19",
+      "url": "https://apps.apple.com/us/app/klacify-school-monitor/id1660404300?uo=4",
+      "description": "Klacify is an Ai-based human resource management app designed to help proprietors and principals run their schools efficiently, automatically and monitor everything from your phone.\n\nHow will Klacify benefit your school?\n1. Teachers will no longer be able to come late to school\n2. No skipping of classes by teachers\n3. Live classroom status updates\n4. Automatic detection of idle classes and recommendations\n5. Ai-based teacher performance tracking and rating\n6. Automatic class recording - so you can connect and listen anywhere, anytime\n7. You\u2019d never again need to ask teachers \u2013 \u201cWere you in sch",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1522645864,
+      "name": "SchoolPass",
+      "seller": "RAPTOR TECHNOLOGIES, LLC",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.71929,
+      "ratings": 5105,
+      "released": "2020-08-11",
+      "updated": "2026-10-07",
+      "url": "https://apps.apple.com/us/app/schoolpass/id1522645864?uo=4",
+      "description": "SchoolPass is a K-12 platform that helps schools manage campus movement, attendance, and campus wellness, in the cloud. \n\nSchools can consolidate and modernize the arrival, screening, and departure of students, visitors, and staff in one place, while enabling staff to more quickly and accurately account for everyone on campus throughout the school day, especially during an emergency.\n\nPlease note that you must have an SchoolPass account with a participating school in order to use this app.",
+      "found_by": [
+        "school monitoring",
+        "school safety"
+      ]
+    },
+    {
+      "id": 6745006191,
+      "name": "Osee-Monitoring",
+      "seller": "Angelito Pacheco",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2025-04-28",
+      "updated": "2026-11-05",
+      "url": "https://apps.apple.com/us/app/osee-monitoring/id6745006191?uo=4",
+      "description": "Our App has\nReal-time updates. Smarter parenting. Safer schools.\n\nConnect with your child's school experience like never before!\nOur new app is designed to complement our RFID school security system to provide parents with peace of mind and instant access to school information.\n\nReal-Time Attendance Notifications \u2013 Get instant reminders from our app the moment your child arrives at or departs from the school.\nSchool Announcements \u2013 Receive vital updates and reminders directly to your phone.\n\n\nWith our trusted RFID security system powering it, our app is where security meets convenience in a si",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 6814889239,
+      "name": "Noise Monitor: School & Kids",
+      "seller": "Stefan Josef Schmideder",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-10-30",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/noise-monitor-school-kids/id6814889239?uo=4",
+      "description": "Noise Traffic Light \u2013 Make Noise Visible\n\nHow loud is it in the classroom, daycare, or at home right now? Noise Traffic Light shows you at a glance.\n\nThe intuitive traffic light display makes noise levels visible in real time and helps raise awareness of noise. Ideal for teachers, daycare staff, families, and anyone who wants to create a quieter environment.\n\nHOW NOISE TRAFFIC LIGHT WORKS\n\nQuiet\nEverything is in the green.\n\nGetting Louder\nTime to turn the volume down a little.\n\nToo Loud\nThe configured noise threshold has been exceeded.\n\nKEY FEATURES\n\n- Visualize noise levels in real time\n- Tra",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1470168511,
+      "name": "GoGuardian Parent App",
+      "seller": "LIMINEX, INC.",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 1.62887,
+      "ratings": 291,
+      "released": "2019-10-23",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/goguardian-parent-app/id1470168511?uo=4",
+      "description": "Do you wonder about the content your child interacts with on school-issued devices? If your child\u2019s school uses GoGuardian and enables parent reporting, you can use this app to obtain direct access to the data you need to have open and honest conversations with your child. \n\nSee which websites, apps, and extensions your child uses. Gain internet controls for school-issued devices at home. Also, if your child\u2019s school uses GoGuardian Teacher, see how often teachers have issued intervention commands, like locking screens or closing tabs.  \n\nFeatures:\n-View the top 5 websites your student accesse",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1629607185,
+      "name": "Wise Kids School",
+      "seller": "Gascloud Technology Solutions, Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2022-06-15",
+      "updated": "2022-08-04",
+      "url": "https://apps.apple.com/us/app/wise-kids-school/id1629607185?uo=4",
+      "description": "A powerful, simple and cost-effective mobile solution that ensures effective communication between the School, Teachers and Parents. The Parents can receive instant updates from the School regarding the child\u2019s daily activities, attendance, academic performance and statement of account through the use of mobile phones with mobile data or Wi-Fi.\n\nThis app makes it easy for the School to update the Parents with what is happening at their child\u2019s school. The Parents will receive notifications from the School or the teacher of their child regarding announcements, events, important messages and ass",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 778415974,
+      "name": "Compass School Manager",
+      "seller": "Compass Operations Pty Ltd",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.70349,
+      "ratings": 172,
+      "released": "2013-12-29",
+      "updated": "2026-11-19",
+      "url": "https://apps.apple.com/us/app/compass-school-manager/id778415974?uo=4",
+      "description": "Compass School Manager provides access to school news, events, upcoming assignments and more. This application is designed for staff, students and parents.",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 6760868474,
+      "name": "Jolly Monitor",
+      "seller": "Jolly Futures Technologies C.I.C.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-04-16",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/jolly-monitor/id6760868474?uo=4",
+      "description": "Jolly Monitor is a comprehensive school monitoring and mentoring tool designed for education professionals. It enables monitors and mentors to conduct structured lesson observations, perform pupil assessments, and generate detailed reports for teachers, all from a mobile device.\n\nKey Features:\n\n\u2022 Guided Lesson Observations: Follow structured observation frameworks with step-by-step prompts. Evaluate teaching methods including storytelling, action demonstrations, and sound-letter linking with clear rating options.\n\n\u2022 Pupil Assessments: Conduct phonics and reading assessments directly on your de",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 6449255508,
+      "name": "Online School EMIS",
+      "seller": "Education Management Information System, LEPL",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.48855,
+      "ratings": 131,
+      "released": "2024-09-11",
+      "updated": "2026-08-12",
+      "url": "https://apps.apple.com/us/app/online-school-emis/id6449255508?uo=4",
+      "description": "Electronic journal\nonlineschool.emis.ge\n\n\u2022Student attendance and evaluation monitoring;\n\u2022Event notifications;\n\u2022Homework management;\n\u2022Statistical reports;\n\u2022Monitoring school officers\u2019 activities.\n\nWeb and mobile apps of e-Journal have been created.",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 6741768781,
+      "name": "Shaifek School System",
+      "seller": "Muthana AlBayati",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2025-09-26",
+      "updated": "2025-09-26",
+      "url": "https://apps.apple.com/us/app/shaifek-school-system/id6741768781?uo=4",
+      "description": "Today, the school administration needs to take into account the safety of students and invest in applications that ensure their follow-up to and from school, so our company has developed the Shaifek Schools System (SSS) is an easy-to-use application that works on the mobile phone and computer and combines a GPS vehicle tracking system and an RFID face ID system to log in and out of students to the bus and school, and provides many effective features for parents and school management to ensure safe transportation for students.",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1450504527,
+      "name": "SchoolBook - School Management",
+      "seller": "Avtandil rukhadze",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.81081,
+      "ratings": 37,
+      "released": "2019-03-02",
+      "updated": "2026-10-27",
+      "url": "https://apps.apple.com/us/app/schoolbook-school-management/id1450504527?uo=4",
+      "description": "Schoolbook is a cloud-based school management system that enables effective communication between school administration, teachers, parents, and students. It gives educators the tools to strengthen family engagement and improve student outcomes. The system's user-friendly web and mobile app interface design empowers non-tech users with easy-to-use features like daily attendance tracking, assessments and grades, homework, discipline, school calendar, school messages, class information, teacher's information, file sharing, academic and non-academic reports, payment information, school clubs, time",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1423433669,
+      "name": "School Cross",
+      "seller": "JSoftUSA LLC",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 3.51515,
+      "ratings": 66,
+      "released": "2018-09-23",
+      "updated": "2023-10-19",
+      "url": "https://apps.apple.com/us/app/school-cross/id1423433669?uo=4",
+      "description": "JSoftIraq \u2013 School Cross App\nwww.SchoolCross.com\nwww.JSoftIraq.com\nwww.JSoftUsa.com\n\u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0644\u062c\u0644\u064a\u0644 \u0644\u0647\u0646\u062f\u0633\u0629 \u0627\u0644\u0628\u0631\u0627\u0645\u062c\u064a\u0627\u062a\n\u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u062a\u0639\u0644\u064a\u0645 \u0627\u0644\u0630\u0643\u064a \"\u0633\u0643\u0648\u0644-\u0643\u0631\u0648\u0633\"\n\u0645\u0642\u062f\u0645 \u0636\u0645\u0646 \u062d\u0632\u0645\u0629 \u0628\u0631\u0627\u0645\u062c\u064a\u0627\u062a \u0627\u0644\u0627\u062f\u0627\u0631\u0629 \u0627\u0644\u0645\u062f\u0631\u0633\u064a\u0629 \u0644\u0644\u062a\u0639\u0644\u064a\u0645 \u0627\u0644\u0630\u0643\u064a\n\n\u062d\u0632\u0645\u0629 \u0628\u0631\u0627\u0645\u062c\u064a\u0627\u062a \u0643\u0627\u0645\u0644\u0629 \u0644\u0627\u062f\u0627\u0631\u0629 \u0645\u0631\u0643\u0632\u0643 \u0627\u0644\u062a\u0639\u0644\u064a\u0645\u064a \u0648\u062a\u0633\u0647\u064a\u0644 \u0627\u0644\u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0630\u0643\u064a \u0628\u064a\u0646 \u0627\u0644\u0637\u0644\u0628\u0647 \u0648\u0627\u0648\u0644\u064a\u0627\u0621 \u0627\u0644\u0627\u0645\u0648\u0631 \u0627\u0644\u0647\u0626\u064a\u0629 \u0627\u0644\u062a\u062f\u0631\u064a\u0633\u064a\u0629.. \n\u062d\u0632\u0645\u0629 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u0627\u0644\u0647\u0627\u062a\u0641 \u0627\u0644\u0630\u0643\u064a \u0644\u0644\u0643\u0627\u062f\u0631 \u0627\u0644\u062a\u062f\u0631\u064a\u0633\u064a \u062a\u0645\u0643\u0646 \u0643\u0644 \u0645\u062d\u0627\u0636\u0631 \u0636\u0645\u0646 \u0645\u0624\u0633\u0633\u062a\u0643 \u0627\u0644\u062a\u0639\u0644\u064a\u0645\u064a\u0629 \u0645\u0646 \u0627\u0644\u0648\u0635\u0648\u0644 \u0627\u0644\u0649 \u062d\u0633\u0627\u0628\u0627\u062a \u0627\u0644\u0637\u0644\u0628\u0647 \u0648\u0627\u0644\u0635\u0641\u0648\u0641 \u0627\u0644\u0645\u0633\u0646\u062f\u0629 \u0627\u0644\u064a\u0647 \u0648\u0633\u0631\u0639\u0629 \u0627\u0631\u0633\u0627\u0644 \u0627\u0644\u0627\u0634\u0639\u0627\u0631\u062a \u0648\u0631\u0633\u0627\u0626\u0644 \u0627\u0644\u0628\u0631\u064a\u062f \u0627\u0644\u0627\u0644\u0643\u062a\u0631\u0648\u0646\u064a \u0627\u0644\u0645\u0628\u0627\u0634\u0631\u0629 \u0639\u0628\u0631 \u0627\u062c\u0647\u0632\u0629 \u0627\u0644\u0647\u0627\u062a\u0641 \u0627\u0644\u0645\u062d\u0645\u0648\u0644 \u0627\u0644\u0649 \u0643\u0644 \u0645\u0646 \u0627\u0648\u0644\u064a\u0627\u0621 \u0627\u0644\u0627\u0645\u0648\u0631 \u0648\u0627\u0644\u0637\u0644\u0628\u0647 \u0627\u064a\u0636\u0627 \u0639\u0644\u0649 \u062d\u062f \u0633\u0648\u0627\u0621.\n\u064a\u062f\u0639\u0645 \u0647\u0630\u0627 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0645\u062e\u062a\u0644\u0641 \u0627\u0646\u0648\u0627\u0639 \u0627\u0644\u062d",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 6739309500,
+      "name": "How's School Going",
+      "seller": "Data Insight Partners, LLC",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.75502,
+      "ratings": 298,
+      "released": "2025-01-27",
+      "updated": "2026-08-19",
+      "url": "https://apps.apple.com/us/app/hows-school-going/id6739309500?uo=4",
+      "description": "Stay connected with your student's academic journey through How's School Going, your comprehensive education companion. Access grades, assignments, attendance, and assessment results - all in one convenient place with easy-to-understand, color-coded indicators.\n\nFeatures:\n\n\u00b7 View current grades and assignments\n\u00b7 Track attendance records\n\u00b7 Monitor assessment results\n\u00b7 Access school calendar events\n\u00b7 Receive personalized newsletters with academic updates\n\u00b7 User-friendly interface designed for students, parents, and educators\n\nDownload the free app today to start tracking academic progress. \n\nNot",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1097996698,
+      "name": "Canvas Parent",
+      "seller": "Instructure, Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.35168,
+      "ratings": 111634,
+      "released": "2016-09-04",
+      "updated": "2026-11-02",
+      "url": "https://apps.apple.com/us/app/canvas-parent/id1097996698?uo=4",
+      "description": "Stay connected. Encourage success.\nCanvas Parent helps parents and guardians track student progress, support learning, and communicate with teachers in real time.\n\nWhat you can do\n\u2022 Communicate: Message teachers directly to ask questions or follow up on school updates or particular grade & page\n\u2022 Check progress: View grades, assignments, due dates, and homework across all courses\n\u2022 Get alerts: Receive real-time notifications for missing work, low scores, or new announcements\n\u2022 Encourage: See teacher feedback, celebrate milestones, and help your student stay organized\n\u2022 Plan ahead: Use the cale",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 515192146,
+      "name": "SchoolCues",
+      "seller": "VidaLinks, LLC.",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2012-04-11",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/schoolcues/id515192146?uo=4",
+      "description": "SchoolCues brings everything your school juggles into one app, for families and school staff.\n\nFOR FAMILIES\n\u2022 Today: each child\u2019s day at a glance, with what\u2019s due and what\u2019s coming up\n\u2022 News and Inbox: school posts, class updates and messages from teachers in one place\n\u2022 Chat: message your child\u2019s teachers and the school office\n\u2022 Calendar: events, field trips and conferences, with RSVPs and sign-ups\n\u2022 Payments: see what\u2019s due and pay tuition, trips and fees by card or bank account, or set up autopay\n\u2022 Report an absence, a late arrival or a pickup in seconds\n\u2022 Fill in forms and permission slips",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1171077392,
+      "name": "School Bright",
+      "seller": "JABJAI CORPORATION COMPANY LIMITED",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.73913,
+      "ratings": 46,
+      "released": "2019-09-20",
+      "updated": "2026-07-25",
+      "url": "https://apps.apple.com/us/app/school-bright/id1171077392?uo=4",
+      "description": "School Bright : Digital School Management System\nA digital school management system designed to make schools safer, provide peace of mind for parents, and reduce the workload of teachers and staff with advanced technology.\n\n- Attendance System : Tracks and reports absences, leaves, and tardiness to parents, keeping them informed of every movement.\n\n- News/Homework Notification System : Ensures parents stay updated on all school news and their children's homework assignments.\n\n- Grade Reporting System : Allows parents to view their children's grades for each term from anywhere, at any time.\n\n- ",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1592814332,
+      "name": "ComMon-School",
+      "seller": "Integrity Watch Afghanistan",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2021-11-10",
+      "updated": "2026-02-27",
+      "url": "https://apps.apple.com/us/app/common-school/id1592814332?uo=4",
+      "description": "ComMonSchool empowers parents, students, teachers, and community members to take an active role in improving their schools. Through simple, predefined indicators such as security, hygiene, administration, and the learning environment, users can rate their local school and report challenges in real time.\nThe data collected is instantly shared with decision-makers, service providers, donors, and communities, ensuring that problems are visible and action can be taken quickly. With just a smartphone and internet connection, anyone can become an agent of change to help create safer, cleaner, and mo",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 6478138797,
+      "name": "SSB Monitor",
+      "seller": "Khang Bui",
+      "genre": "Reference",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2024-02-21",
+      "updated": "2026-08-28",
+      "url": "https://apps.apple.com/us/app/ssb-monitor/id6478138797?uo=4",
+      "description": "- Elevate your school bus service with the SSB Monitor App. This innovative app is designed exclusively for bus monitor , providing a comprehensive toolkit for delivering safe, efficient, and high-quality transportation services.",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1638803828,
+      "name": "Bark for Schools",
+      "seller": "Bark Technologies Inc",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.33333,
+      "ratings": 3,
+      "released": "2022-09-20",
+      "updated": "2025-02-10",
+      "url": "https://apps.apple.com/us/app/bark-for-schools/id1638803828?uo=4",
+      "description": "Download the Bark for Schools app to manage settings and access alerts from your mobile device. \n\n** What is Bark for Schools?\n\nBark for Schools is a free student and school safety product that detects potential issues across Google Workspace, Microsoft 365, and Chrome to help protect students online and in real life. Our award-winning monitoring tool scans emails, chats, and saved files for issues like bullying, online predators, sexual content, suicidal ideation, and more. \n\nBark for Schools was launched in response to the Parkland school shooting tragedy in 2018, and this community giveback",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 1473927149,
+      "name": "SIS TRACKO",
+      "seller": "Entwine Mobisoft Technologies Private Limited",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2019-07-28",
+      "updated": "2025-10-03",
+      "url": "https://apps.apple.com/us/app/sis-tracko/id1473927149?uo=4",
+      "description": "SIS TRACKO - School Bus monitor for Staff and Parents, allows to track real time location of their bus, and Stops. \nThis is visible during Active Trips for the Child. \n\nParents/Staff, can easily track buses/routes, if they have multiple Children with different Bus timing. \n\nIt also allows Parents to disable bus ETA Alerts for desired duration and alter those alert settings.",
+      "found_by": [
+        "school monitoring"
+      ]
+    },
+    {
+      "id": 994098803,
+      "name": "Findmykids: GPS Phone Tracker",
+      "seller": "LETEM LTD",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.73923,
+      "ratings": 23953,
+      "released": "2015-12-14",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/findmykids-gps-phone-tracker/id994098803?uo=4",
+      "description": "Findmykids is a family tracker and parental control app for iPhone that helps you stay connected with your child throughout the day. With the help of the app, you can track your child\u2019s phone location, set screen time limits, block distracting apps and use other helpful parental tools to support your family\u2019s daily routine.\n\nInstall the Findmykids GPS locator on your phone, create a family circle, and get an invitation code. Then install Findmykids on your kid\u2019s phone and enter the invitation code. Your devices will be connected in one family circle, and you will be able to see your kid\u2019s loca",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 384830320,
+      "name": "Life360: Family Safety & GPS",
+      "seller": "Life360",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.79026,
+      "ratings": 3176115,
+      "released": "2010-08-10",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/life360-family-safety-gps/id384830320?uo=4",
+      "description": "Whether at home, online, or on the move, our comprehensive family safety features bring peace of mind to your loved ones AND help safeguard your personal belongings. Experience location safety features that surpass ordinary GPS tracking apps. More than just a GPS location tracker, with Life360, finding friends and family has never been easier.\n\nIn addition to focusing on safety, Life360 allows you to effortlessly keep tabs on your pets, keys, wallet, phone, and other essentials using Tile Bluetooth trackers and the NEW Life360 Pet GPS. These trackers integrate with your Life360 map, ensuring y",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 6505104006,
+      "name": "Location Tracker: kids & GPS",
+      "seller": "STOLITOMSON COMPANY DOO",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.65517,
+      "ratings": 29,
+      "released": "2025-11-20",
+      "updated": "2026-09-09",
+      "url": "https://apps.apple.com/us/app/location-tracker-kids-gps/id6505104006?uo=4",
+      "description": "Stay connected with transparency and consent \u2014 helping your loved ones stay informed and secure with the Location Tracker: Kids & GPS app. This family safety app for voluntary location sharing is designed to provide parents with peace of mind by allowing group members to voluntarily share and view real-time locations within their family group \u2014 of course, always with mutual consent and full transparency for all the members. All members must explicitly accept group invites and the app shows a persistent notification when location sharing is active, it simply won\u2019t work otherwise. Real-time GPS ",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 6748079074,
+      "name": "Kids Monitoring Phone Tracker",
+      "seller": "Avenya Tomeras",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 1,
+      "released": "2025-07-17",
+      "updated": "2025-07-17",
+      "url": "https://apps.apple.com/us/app/kids-monitoring-phone-tracker/id6748079074?uo=4",
+      "description": "Keeping your kids safe while giving them the freedom to explore is a delicate balance. This smart tracker app helps parents stay informed about their children\u2019s whereabouts without constant check-ins or awkward questions. Simply enter a verified phone number to find the location of their device instantly and securely.\n\nDesigned with privacy and control in mind, you can create private location-sharing links, allowing your kids to share their location only when necessary. Use parental control features to set limits and notifications, ensuring they stay safe during school commutes, extracurricula",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1372841733,
+      "name": "Pingo by Findmykids",
+      "seller": "LETEM LTD",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.66934,
+      "ratings": 13446,
+      "released": "2018-05-16",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/pingo-by-findmykids/id1372841733?uo=4",
+      "description": "Install Pingo on your kid's phone to see their location on the map and ease your worries. Pingo works together with the parent app, Findmykids.\n\nIt\u2019s easy to set up! First, install Findmykids on your phone. Then, install Pingo on your kid\u2019s phone and enter the code from Findmykids.\n\nStop worrying about where your kid is!\n\nKEY FEATURES:\n\n\u2022 Kid\u2019s location and route  \nView your kid\u2019s current location and a list of places they visited throughout the day.\n\n\u2022 Movement alerts  \nAdd Places (school, home, park, etc.) and receive notifications when your kid arrives or leaves.\n\n\u2022 SOS signal  \nIn an emerg",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1596059191,
+      "name": "Parental Control App Kids360",
+      "seller": "MINDCARE LAB LTD",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.60626,
+      "ratings": 8973,
+      "released": "2022-01-21",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/parental-control-app-kids360/id1596059191?uo=4",
+      "description": "Kids360 is a parental control app that builds healthier screen time habits. Looking for the best parental control app for iPhone? Kids360 brings together phone limits, app blocking, GPS location, and educational tasks that reward good rou\u0430tines. As a family safety app, it helps parents set rules and kids manage their time online.\n\nCreate healthy screen time habits\n\nNeed an app to limit screen time? Set daily phone time limits and schedules for school, homework, and bedtime. Kids can see how much time remains. For parents comparing apps to manage screen time, Kids360 is a screen time app with r",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1537446782,
+      "name": "Family Nest - Family Locator",
+      "seller": "CoreVision Technologies L.L.C-FZ",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.66484,
+      "ratings": 38605,
+      "released": "2020-10-30",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/family-nest-family-locator/id1537446782?uo=4",
+      "description": "The family locator that tells you they got there safe: school, practice, work and home, without the \"where are you?\" texts.\n\nSee your family on one private, live GPS map. Get an alert the moment someone arrives or leaves, be told if they're running late, look back through 365 days of location history, and know how every driver in the family really drives.\n\nLIVE LOCATION SHARING\n\u2022 Real-time location of everyone in your Nest, with battery level and when they last checked in\n\u2022 Live tracking with the route and ETA while someone is on the way (Premium)\n\u2022 Share your live location by link with anyone",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 954029412,
+      "name": "Parental Control App - OurPact",
+      "seller": "Eturi Corp.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.39303,
+      "ratings": 36730,
+      "released": "2015-02-05",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/parental-control-app-ourpact/id954029412?uo=4",
+      "description": "OurPact is the parental control app and family locator that helps your family build healthy screen time habits, for families of any size.\n\nUse OurPact to:\n\n\u2022 Requests (new) \u2013 Your child can ask for more time on a blocked app right from their iPhone or iPad. You get a notification and approve or deny it in a tap (Premium+)\n\u2022 App Blocker \u2013 Block internet, texting and apps with a single tap\n\u2022 App Rules \u2013 Block or allow specific apps\n\u2022 Block Schedules \u2013 Automate your family\u2019s daily routine\n\u2022 App Permissions \u2013 Keep chosen apps available during any schedule\n\u2022 Screen Time Allowance \u2013 Set daily screen",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 6763031412,
+      "name": "KidsFinder: Family GPS Tracker",
+      "seller": "GLOBAL MARKETING UKRAINE LLC",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-06-13",
+      "updated": "2026-10-24",
+      "url": "https://apps.apple.com/us/app/kidsfinder-family-gps-tracker/id6763031412?uo=4",
+      "description": "KidsFinder is a family safety and GPS location app designed to help parents stay connected with their children throughout the day. Check your child\u2019s location, receive important safety alerts, and access helpful parental monitoring tools from one easy-to-use app.\n\nConnect the parent app to your child\u2019s device using the companion app and get the information you need whether your child is at school, on the way home, or spending time outdoors.\n\nKey Features\n\nReal-Time Child Location\n\u2022 View your child\u2019s current GPS location on the map.\n\u2022 Check movement history and understand the routes taken durin",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1348097043,
+      "name": "T-Mobile FamilyMode",
+      "seller": "T-Mobile USA, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.52131,
+      "ratings": 16236,
+      "released": "2018-07-06",
+      "updated": "2026-08-11",
+      "url": "https://apps.apple.com/us/app/t-mobile-familymode/id1348097043?uo=4",
+      "description": "FamilyMode is the all-in-one family safety solution that can help you locate your family in real-time and improve online habits for your kids across devices. From pausing Internet access for dinner, to rewarding good grades with more screen time, FamilyMode helps make digital parenting easier. \n\n \n\nFamilyMode features to love: \n\nBUILD HEALTHY SCREEN TIME ROUTINES \n\nSet time limits for your kids, pause Internet access, or give screen time as a reward \n\n \n\nCONTROL WHAT YOUR KIDS CAN SEE ONLINE \n\nUse pre-set or custom filters to help ensure your kids only see age-appropriate content \n\n \n\nSHARE YO",
+      "found_by": [
+        "kid tracking",
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 416436167,
+      "name": "iSharing: GPS Location Tracker",
+      "seller": "ISHARINGSOFT, INC.",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.81834,
+      "ratings": 36691,
+      "released": "2011-01-29",
+      "updated": "2026-11-24",
+      "url": "https://apps.apple.com/us/app/isharing-gps-location-tracker/id416436167?uo=4",
+      "description": "iSharing is the comprehensive family locator and GPS tracker app that keeps your loved ones safe and connected in real-time across iPhone, iPad, web, and other popular platforms.\nNo more texting \"where are you?\"\nDownload iSharing, trusted by over 70 million users worldwide.\n\niSharing includes complete safety features like:\n\u2022 Real-Time Tracker & Location Tracking: See exactly where your family and friends are with live GPS updates on interactive maps - perfect for teen monitoring and elderly care\n\u2022 Find My Phone/Device/Family: Locate lost or stolen devices with real-time tracking and last known",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 588364107,
+      "name": "Find my Phone - Family Locator",
+      "seller": "GEO TRACK LABS LTD",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.45005,
+      "ratings": 67777,
+      "released": "2013-01-08",
+      "updated": "2026-11-24",
+      "url": "https://apps.apple.com/us/app/find-my-phone-family-locator/id588364107?uo=4",
+      "description": "Family Locator lets you stay connected with your family members during the day. Family Locator ensures family safety, even when they're far away! \n\nIMPORTANT: GPS location sharing is only possible upon mutual consent of all members. Share your location only with people you trust.\n\nWith Family Locator you can also:\n\u2022 See the location history of family members during the past 7 days\n\u2022 Locate a stolen or find a lost phone if the app has been installed before \n\u2022 Get notified when tracked family members reach destination points\n\u2022 Setup GPS-based safe zones such as school, or home on the family map\n",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1500629600,
+      "name": "Bark Kids",
+      "seller": "Bark Technologies Inc",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 1.31399,
+      "ratings": 9650,
+      "released": "2020-03-15",
+      "updated": "2026-09-15",
+      "url": "https://apps.apple.com/us/app/bark-kids/id1500629600?uo=4",
+      "description": "Bark Kids is the free child companion app for both Bark and Bark Jr. To use it, you\u2019ll need to have an established Bark account and install Bark Kids on your child\u2019s device. Here are the features this app enables:\n\nSCREEN TIME MANAGEMENT\n\nFamilies can set healthy time limits and create schedules for when their children\u2019s devices can connect to the internet (through both cell service and Wi-Fi).\n\nWEB FILTERING\n\nOur web filter lets you select which websites your child can access on their devices. You can allow or block specific sites \u2014 or even whole categories like streaming services, online gam",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 353334746,
+      "name": "AT&T Secure Family\u00ae Parent",
+      "seller": "AT&T Services, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.60023,
+      "ratings": 22913,
+      "released": "2010-02-05",
+      "updated": "2026-10-26",
+      "url": "https://apps.apple.com/us/app/at-t-secure-family-parent/id353334746?uo=4",
+      "description": "AT&T Secure Family\u00ae is a device locator & parental controls app to help parents or guardians stay connected to their family members by offering real-time device location tracking with safety alerts, insights into driving activity, screen time control, manage content access, and website & app usage tracking, all in one place.  Secure Family is for every family, regardless of your mobile provider.\n\nKEEP TRACK OF YOUR FAMILY\u2019S DEVICES\n* Locate devices in real-time on the family map and view location history\n* Get notifications when your family member\u2019s device arrives at or leaves important places",
+      "found_by": [
+        "kid tracking",
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 6741145225,
+      "name": "Find My Location: Tracker",
+      "seller": "17 DIGITS LTD",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.19895,
+      "ratings": 2503,
+      "released": "2025-01-31",
+      "updated": "2026-10-16",
+      "url": "https://apps.apple.com/us/app/find-my-location-tracker/id6741145225?uo=4",
+      "description": "Stay Connected, Stay Safe! \n_____\nKnow where your loved ones are and feel at ease, no matter the distance. Stay in touch with real-time location sharing, get instant notifications when family or friends arrive safely, and react quickly in case of an emergency. See real-time locations on an interactive map, set up alerts for arrivals and departures, and check location history when needed. The SOS button lets you send an instant distress signal to selected contacts. Privacy settings give you full control over who can see your location and when.\n_____\nHow to Use\nSet up your profile with a name an",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1395979668,
+      "name": "BeCloser I GPS Phone Tracker",
+      "seller": "SUPERSSTAR LABS, SOCIEDAD LIMITADA",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.27604,
+      "ratings": 21595,
+      "released": "2018-12-06",
+      "updated": "2026-11-19",
+      "url": "https://apps.apple.com/us/app/becloser-i-gps-phone-tracker/id1395979668?uo=4",
+      "description": "Stay connected with the people who matter most with BeCloser, the GPS family tracker and family locator app designed to make everyday location sharing simple, secure and convenient.\n\nWhether you want to check your kids' location, stay connected with your parents or find a missing phone, BeCloser helps you see your loved ones' real-time GPS location on a private family map.\n\nShare your live location with trusted family members, reduce unnecessary calls and messages, and enjoy greater peace of mind knowing where your loved ones are.\n\n \u25ba FAMILY TRACKER FOR KIDS, PARENTS & LOVED ONES\nBeCloser is a",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1621698038,
+      "name": "AlertBird - Kids Tracker",
+      "seller": "PPG TECH LIMITED",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 3.33333,
+      "ratings": 3,
+      "released": "2022-05-03",
+      "updated": "2025-11-01",
+      "url": "https://apps.apple.com/us/app/alertbird-kids-tracker/id1621698038?uo=4",
+      "description": "AlertBird is a parental control app for parents to keep track of the input activities of their kids.\n\nGet instant notifications when children use dangerous words in their search terms and chat messages.\n\n*** Features ***\n\n- Create or join Family Groups\n\n- Keep track of the activities of multiple devices\n\n- Built-in keywords by category\n\n- Instant push notifications to multiple family members\n\n*** How does it work? ***\n\n1. On Parent's device: Parent installs AlertBird and Logs in as Admin.\n\n2. On Kid's device: Parent installs AlertBird and scans the QR code to join the Family.\n\n3. On Kid's devi",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 6740704360,
+      "name": "Family Tracker - GPS Locator m",
+      "seller": "Mason La Rich",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.65101,
+      "ratings": 149,
+      "released": "2025-02-07",
+      "updated": "2026-05-04",
+      "url": "https://apps.apple.com/us/app/family-tracker-gps-locator-m/id6740704360?uo=4",
+      "description": "In today's fast-paced world, families often find themselves juggling multiple responsibilities and commitments, leaving little time to keep track of each other\u2019s whereabouts. This is where technology steps in to provide peace of mind for busy families. With modern tracking tools, parents can effortlessly monitor their family members' locations and movements, ensuring everyone's safety and security.\n\nKey Features:\n\nReal-Time Location Tracking \u2013 Track the location of your loved ones easily. Users can share their geolocation with trusted contacts for enhanced convenience and safety. (Some feature",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1579066471,
+      "name": "Where is my kid?",
+      "seller": "Bytecurve holdings llc",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.14953,
+      "ratings": 107,
+      "released": "2021-08-10",
+      "updated": "2026-02-17",
+      "url": "https://apps.apple.com/us/app/where-is-my-kid/id1579066471?uo=4",
+      "description": "Where is My Kid is a peace-of-mind GPS bus tracker designed to keep you updated on your child\u2019s progress traveling to and from school.\u00a0 Any delays or changes to schedules will trigger a notification sent directly to your phone, instantly updating you with any new information.\u00a0 Notifications of arrival at school and arrival back home can also be set up to ensure you always know your child\u2019s location.",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 917089298,
+      "name": "Spy Phone \u00ae Phone Tracker",
+      "seller": "Spy Phone Labs LLC",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 3.95071,
+      "ratings": 5924,
+      "released": "2014-12-09",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/spy-phone-phone-tracker/id917089298?uo=4",
+      "description": "Spy Phone \u00ae Phone Tracker is a powerful monitoring tool to help you keep track of your loved ones online. Spy Phone Labs is a World Leader in providing phone tracking\nsoftware that enables parents to monitor their child\u2019s activities and usage on their smartphones. Users from all over the world have downloaded our Phone Tracking apps.\n\nThis Family Locator and Contacts tracker will have you keep tabs on your loved ones all the time. Highlights of Spy Phone \u00ae Phone Tracker include:\n-Being able to see your loved ones' real-time GPS location at any time\n-GPS location data of your family being sent ",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 6755299519,
+      "name": "Find My Location: MoodMap",
+      "seller": "B&R C.R.E.A.T.E., LLC",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 3.27976,
+      "ratings": 168,
+      "released": "2025-11-23",
+      "updated": "2026-10-27",
+      "url": "https://apps.apple.com/us/app/find-my-location-moodmap/id6755299519?uo=4",
+      "description": "Location Tracker - Stay Connected with Your Family\nAlways know where your loved ones are without needing to call and ask.\n\nLocation Tracker turns your iPhone into a reliable family safety hub. Create a private circle of relatives and friends and receive real-time location updates.\n\nThe app is perfect for parents who want to know their child has arrived at school, as well as for caring for elderly relatives.\n\nKey Features\n Live Tracking - See your family members' movements on an interactive map in real time.\n\n Geofences (Smart Notifications) - Get push notifications when your child arrives at s",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 6740904053,
+      "name": "Location Tracker: Find Family",
+      "seller": "DMT DIRECT LIMITED",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.375,
+      "ratings": 16,
+      "released": "2025-02-12",
+      "updated": "2026-11-24",
+      "url": "https://apps.apple.com/us/app/location-tracker-find-family/id6740904053?uo=4",
+      "description": "Designed to help you keep track of your loved ones, this app offers a reliable way to monitor real-time locations, view detailed location history, and share your own whereabouts securely. Whether it\u2019s your family or close friends, this app makes it easy to stay informed and ensure their safety. Get notifications about their activities, such as when they leave home, arrive at a specific place, or visit new locations.\n\nThe app features an intuitive design that allows you to customize your experience. You can add members scanning a QR code, or sharing a digital code for joining. Keep track of imp",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1482225056,
+      "name": "Joon: Kids ADHD Chore Tracker",
+      "seller": "Joon App, Inc",
+      "genre": "Health & Fitness",
+      "price": 0.0,
+      "rating": 4.67554,
+      "ratings": 6571,
+      "released": "2020-06-23",
+      "updated": "2026-09-15",
+      "url": "https://apps.apple.com/us/app/joon-kids-adhd-chore-tracker/id1482225056?uo=4",
+      "description": "1) Constantly nagging and arguing with your child?\n2) Is your child not motivated to complete their daily tasks?\n3) Does your child struggle to remember and stick to their daily routine?\n\nIf you answered \"YES\" to at least one of these, then Joon is exactly what you are looking for!\n\nRecommended by Child Psychologists, Occupational Therapists, Pediatricians, and Special Education Teachers, Joon is the future of motivating neurodivergent children. Using a child-friendly video game (for ages 6-12), Joon helps motivate your child to focus and stay on top of their daily routine, tasks, & habits.\n\n\n",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 1578524280,
+      "name": "Find\u00a0My\u00a0Phone, Friends\u00a0Tracker",
+      "seller": "Wuhan Dianyu Commerce Technology Co., Ltd.",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.51782,
+      "ratings": 4349,
+      "released": "2021-07-30",
+      "updated": "2022-12-05",
+      "url": "https://apps.apple.com/us/app/find-my-phone-friends-tracker/id1578524280?uo=4",
+      "description": "Our app is designed to give you peace of mind. Help you stay digitally connected with your loved ones no matter where they are.\n\nThe powerful features of our app at your fingertips:\n- Quickly connect your family members\n- Share the location with your family through our app.\n- Unlimited\u00a0place\u00a0alerts\u00a0for\u00a0you\u00a0when\u00a0your\u00a0family\u00a0arrive\u00a0and\u00a0leave\n- If phone battery of your family members is low, you'll receive a notification so you can understand why they're not answering\n\nInformation about subscription auto-renewal:\n\n-Subscription will automatically renew unless auto-renew is turned off prior to the",
+      "found_by": [
+        "kid tracking"
+      ]
+    },
+    {
+      "id": 981066103,
+      "name": "FamilyTime: Parental Control",
+      "seller": "AZIZOLIOUS LLC",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 1.0,
+      "ratings": 4,
+      "released": "2015-05-20",
+      "updated": "2026-11-13",
+      "url": "https://apps.apple.com/us/app/familytime-parental-control/id981066103?uo=4",
+      "description": "Trusted by 4 million parents since 2015, FamilyTime gives you the tools to keep your child safe online and offline \u2014 without the stress. Set limits, track location, block content, and get instant alerts from one simple app.\n\nSCREEN TIME MANAGEMENT\nSet daily limits and schedules that fit your family's routine. One tap pauses all devices instantly \u2014 perfect for dinner, homework, or bedtime.\n\u2192 Bedtime, Dinner Time and Homework Time schedules\n\u2192 Custom daily limits per child\n\u2192 FamilyPause \u2014 instant device lock from anywhere\n\u2192 TimeBank \u2014 let kids save unused screen time as a reward\n\nAPP AND CONTENT ",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1477619146,
+      "name": "Bark - Parental Controls",
+      "seller": "Bark Technologies Inc",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 4.25185,
+      "ratings": 36447,
+      "released": "2019-09-25",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/bark-parental-controls/id1477619146?uo=4",
+      "description": "Bark provides families with all the tools they need to raise kids in the digital age. Our comprehensive service lets you monitor content, manage screen time, and filter websites so you can get peace of mind while your child is online.\n\nCONTENT MONITORING\n\nBark monitors your child\u2019s texts, email, YouTube, and 30+ apps and social media platforms for issues like cyberbullying, adult content, sexual predators, profanity, suicidal ideation, threats of violence, and more. Parents receive alerts only when something potentially problematic occurs online. You won\u2019t have full access to everything on you",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1525339567,
+      "name": "Parental Control App: AirDroid",
+      "seller": "SAND STUDIO CORPORATION LIMITED",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.69502,
+      "ratings": 2492,
+      "released": "2022-06-07",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/parental-control-app-airdroid/id1525339567?uo=4",
+      "description": "AirDroid Parental Control App is designed for your child's safety as a priority. With the high safety features provided by AirDroid Parental Control, you can easily contact your child when they are not around you or they can't respond to you on time. Find your child in a tap, extremely easy!\n\nNew Driving Detection helps parents stay informed about their child\u2019s driving safety. Track driving activity, view trip details, and understand driving habits to encourage safer choices on the road. AirDroid keeps families connected and provides peace of mind while teens build driving independence.\n\nThe l",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 875252906,
+      "name": "SecureTeen Parental Control",
+      "seller": "Infoweise Pty. Ltd.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.21227,
+      "ratings": 815,
+      "released": "2014-05-17",
+      "updated": "2024-12-17",
+      "url": "https://apps.apple.com/us/app/secureteen-parental-control/id875252906?uo=4",
+      "description": "Is it your child\u2019 internet safety that keeps you on your toes? Are you looking for a parental control app to limit the screen time of your child? Then SecureTeen is your all-in-one solution to protect your kids from dangers of the digital age. With SecureTeen Parental Control app, you can keep an eye on your child\u2019s online activities, manage their screen time through device schedules and stay one step ahead of them through location alerts.\nAdolescence is a time when kids first become obsessed with the virtual world and absorb almost all the things that they learn there instantaneously. If they",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1440668949,
+      "name": "Circle Parental Controls App",
+      "seller": "Circle Media Incorporated",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.19613,
+      "ratings": 13435,
+      "released": "2019-04-10",
+      "updated": "2026-07-30",
+      "url": "https://apps.apple.com/us/app/circle-parental-controls-app/id1440668949?uo=4",
+      "description": "Block and limit screen time.\n\nKeep kids safe and focused with the most comprehensive and easy to use parental control app for devices in home and on the go.\n\nCircle Parental Controls App gives parents screen time control whether kids are playing their favorite online game, connecting with friends or doing schoolwork. Circle goes beyond setting Screen Time Limits and Filters with additional parental control features like Pause, History, Rewards and Bedtime. Parents can customize screen time and WiFi control based on their kids\u2019 ages and their own family preferences, and even limit or block soci",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1143802529,
+      "name": "SaferKid Text Monitoring App",
+      "seller": "SaferKid, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 3.86887,
+      "ratings": 3546,
+      "released": "2016-09-26",
+      "updated": "2022-09-06",
+      "url": "https://apps.apple.com/us/app/saferkid-text-monitoring-app/id1143802529?uo=4",
+      "description": "SaferKid is way beyond parental controls! It grows and changes as your children do, from first device through adulthood.\n\nEnter your child's age, and we'll help you:\n\n- Block adult content,\n- Monitor text message history,\n- See phone contacts,\n- See phone call history (on other platforms),\n- See web browsing history,\n- Give them more privacy as they get older,\n- Limit screen time,\n- Get alerts if your children get dangerous apps,\n- Get reviews on 200,000 apps with parenting tips,\n- Get expert guides on how to talk to kids about sexting, bullying, adult content, and more!\n\nSaferKid was develope",
+      "found_by": [
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 1190074407,
+      "name": "Nintendo Switch Parental Cont\u2026",
+      "seller": "Nintendo Co., Ltd.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.72407,
+      "ratings": 165927,
+      "released": "2017-03-02",
+      "updated": "2026-11-19",
+      "url": "https://apps.apple.com/us/app/nintendo-switch-parental-cont/id1190074407?uo=4",
+      "description": "Nintendo Switch Parental Controls\u2122 is a free app that allows you to easily monitor your child's use of the Nintendo Switch 2 or Nintendo Switch system.\nTogether, two parents or guardians can monitor a child's play activity, set daily play-time limits, and more.\n\u25c6 A Nintendo Switch 2 or Nintendo Switch system is required to use this app.\n\n\u25a0 Set a daily play-time limit\nYou can set a timer for how long your child can play for each day. You can select different settings for each day of the week, and even set it so that the game is suspended on the system as soon as the play-time limit is reached.\n",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1671930660,
+      "name": "FlashGet Kids\uff1aparental control",
+      "seller": "HONGKONG FLASHGET NETWORK TECHNOLOGY  CO., LIMITED",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.76297,
+      "ratings": 1291,
+      "released": "2023-06-24",
+      "updated": "2026-11-18",
+      "url": "https://apps.apple.com/us/app/flashget-kids-parental-control/id1671930660?uo=4",
+      "description": "FlashGet Kids: Parental Control is a comprehensive child safety management application for parents. With just one account, you can stay aware of a child's current whereabouts and understand their online engagement through an iPhone or iPad. This helps ensure a child's safety and promotes good handheld gadget routines.\n\nHow does FlashGet Kids protect a child?\n* Camera Snapshot / One-Way Audio - Helps parents identify and understand emergency events happening around a child in real-time, enabling parents to reach out to a child anytime and stay informed.\n* Screen Mirroring - allowing you to see ",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1501720596,
+      "name": "Qustodio Parental Control App",
+      "seller": "Qustodio Technologies SL",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.22682,
+      "ratings": 9734,
+      "released": "2020-05-13",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/qustodio-parental-control-app/id1501720596?uo=4",
+      "description": "Awarded PC Mag\u2019s Editors\u2019 Choice, Qustodio Parental Control App makes parenting easier with daily screen time limits, app blocking, kid tracking, AI powered search and message alerts, social media monitoring, porn blocking and more.\n \nStart by downloading this Qustodio Parental Control App onto your device. Then download the Kids App Qustodio companion app onto your child\u2019s device or devices. Our two monitoring apps work together to give parents all the tools they need to protect their kids online and encourage a healthy, balanced digital presence. \n\nParents, with Qustodio Parental Control App",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 6748802569,
+      "name": "boundrees: Parental Control",
+      "seller": "E-2 Unlimited Technologies, Inc",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.85714,
+      "ratings": 7,
+      "released": "2025-10-06",
+      "updated": "2026-11-12",
+      "url": "https://apps.apple.com/us/app/boundrees-parental-control/id6748802569?uo=4",
+      "description": "boundrees is a powerful parental control app designed to help parents protect kids online, monitor phone activity, and detect potential risks early.\n\nWith boundrees, you can:\n\n\u2022 Monitor your child\u2019s phone activity in real time\n\u2022 Receive alerts for harmful or risky behavior\n\u2022 Detect concerning language and interactions\n\u2022 Stay informed about your child\u2019s digital safety\n\u2022 Help guide healthier online habits\n\nboundrees alerts on serious risks like:\n\u2022\tCyberbullying\n\u2022\tSelf-harm and mental health issues\n\u2022\tGrooming or contact with adult strangers\n\u2022\tInappropriate content\n\u2022\tViolence, including dating vio",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 565859420,
+      "name": "Everbridge",
+      "seller": "Everbridge, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 2.01698,
+      "ratings": 1295,
+      "released": "2012-10-08",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/everbridge/id565859420?uo=4",
+      "description": "In partnership with thousands of public safety agencies, Everbridge offers the most trusted information available at a neighborhood level to keep residents informed - all delivered directly to your mobile device. Messages range from emergencies and crime advisories to important announcements, reminders and community updates.\n \nYou can also connect with your employer or university to receive vital information during critical events or while managing your response to an incident. Your workplace, school, or similar organization may also allow you to view your schedule or create your own alert to ",
+      "found_by": [
+        "parental alert",
+        "geofence alert",
+        "school safety"
+      ]
+    },
+    {
+      "id": 6471528064,
+      "name": "Amazon Kids Parent Dashboard",
+      "seller": "AMZN Mobile LLC",
+      "genre": "Entertainment",
+      "price": 0.0,
+      "rating": 4.50044,
+      "ratings": 46093,
+      "released": "2024-06-24",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/amazon-kids-parent-dashboard/id6471528064?uo=4",
+      "description": "Easy-to-use Parental Controls \nThe Amazon Kids Parent Dashboard app is specifically designed to help parents and guardians build safe, healthy digital behaviors with their family across Amazon devices and the Amazon Kids+ subscription. Manage and customize your kids\u2019 experiences with easy-to-use parental controls for up to 4 child profiles. Configure age-appropriate settings, set time limits, keep track of child activity, manage content, and more. The Amazon Kids+ Parent Dashboard App works with Fire tablets, Amazon Echo speakers, Kindle e-readers, Fire TV, and other mobile devices. An Amazon ",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1634119476,
+      "name": "Parental Control BrightCanary",
+      "seller": "Tacita, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.41652,
+      "ratings": 1707,
+      "released": "2022-12-21",
+      "updated": "2026-11-04",
+      "url": "https://apps.apple.com/us/app/parental-control-brightcanary/id1634119476?uo=4",
+      "description": "Parental control and child monitoring app BrightCanary monitors Roblox, text message, YouTube, Google, SnapChat, and any app your child uses. Advanced technology scans what your child types and messages, and alerts you if they encounter something concerning, giving you access and insights into their well-being and what they\u2019re experiencing.\n\n\nWith BrightCanary, you can: \n\n- Monitor every app they use, including Roblox, Snapchat, Discord, text messages, and more\n- Get alerts about bullying, explicit messages, or drug references\n- Connect your child\u2019s Google account to supervise YouTube and sear",
+      "found_by": [
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 1385417904,
+      "name": "FamiSafe: Parental Control App",
+      "seller": "Shenzhen Wondershare Software Co., Ltd",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.05588,
+      "ratings": 4402,
+      "released": "2018-08-05",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/famisafe-parental-control-app/id1385417904?uo=4",
+      "description": "Keep your child safe online with FamiSafe, an all-in-one parental control app powered by AI.\nBuild healthier device habits while protecting them with AI-driven social media monitoring, real-time GPS tracking, app limits, and screen time management.\n\nWhat\u2019s New in FamiSafe\n1. Smarter AI Detection  \u2013 Go beyond keywords to detect hidden meanings, coded language, and potential risks.\n2. Social Risk Trends  \u2013 Get a clear overview of total alerts, top alert apps, AI risk tags, and frequently detected keywords.\n3. Alert Guidance  \u2013 Understand detected risks and get helpful suggestions on what to do n",
+      "found_by": [
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 6799722441,
+      "name": "Blackwhip - Parental Control",
+      "seller": "Abhishek Paul Thotakura",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-10-06",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/blackwhip-parental-control/id6799722441?uo=4",
+      "description": "Parental control that respects everyone.\n\nBlackwhip pairs your iPhone with your child's device over a private, end-to-end encrypted link. No data brokers. Just a parent, a kid, and one calm dashboard.\n\nKNOW THEY GOT THERE\n\u2022 Live location on a real map, updated as they move\n\u2022 Location history and route playback for the whole day\n\u2022 Geofences for home, school and practice \u2014 a notification on arrival and departure\n\u2022 Turn-by-turn directions to your child, right from the map\n\nSCREEN TIME THAT ACTUALLY WORKS\n\u2022 See exactly which apps ate the day, hour by hour\n\u2022 Daily limits per app or per category \u2014 g",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1450358983,
+      "name": "Parental Control: Kids Locator",
+      "seller": "KIDS SECURITY, TOO",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.56637,
+      "ratings": 339,
+      "released": "2019-02-04",
+      "updated": "2026-10-28",
+      "url": "https://apps.apple.com/us/app/parental-control-kids-locator/id1450358983?uo=4",
+      "description": "Kid Security is a powerful parental control app that allows you to track your child's phone using advanced GPS technology and a real-time locator system.\n\nStart using Kid Security by downloading the \u201cTigro Chat!\u201d for iOS or \u201cTigrow\u201d on your kid\u2019s phone and be sure that your family is protected with smart parental monitoring tools.\n\nApplication features:\n\nFAMILY GPS LOCATOR\nFamily link, GPS tracker & real-time locator \u2014 Know your child\u2019s exact location anytime. The app helps you track your kid\u2019s phone location on the map without bothering them with calls.\n\nCHILD MONITORING\nSet safe zones like \"",
+      "found_by": [
+        "parental alert",
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1226900784,
+      "name": "MMGuardian Parental Control",
+      "seller": "Pervasive Group Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.32535,
+      "ratings": 1085,
+      "released": "2017-06-12",
+      "updated": "2026-08-05",
+      "url": "https://apps.apple.com/us/app/mmguardian-parental-control/id1226900784?uo=4",
+      "description": "MMGuardian Parental Control helps parents keep their kids safe online. Parents can manage screen time, track location, block apps, and monitor kids phone usage. As a leading parental control app, MMGuardian gives you all the tools to protect your child from digital risks and guide them towards healthy device habits.\n\nThis is the app for the parent's phone. Install this app first, and you will be guided to install the correct app for your child's phone (iPhone or non-iPhones).\n\n\nCOMPREHENSIVE MONITORING\n- View your child's location, SMS text messages, app usage, call logs, and web browsing hist",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1257690900,
+      "name": "HotStock - in-stock alerts",
+      "seller": "Litebox Ltd",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 4.69014,
+      "ratings": 15578,
+      "released": "2017-09-21",
+      "updated": "2026-05-12",
+      "url": "https://apps.apple.com/us/app/hotstock-in-stock-alerts/id1257690900?uo=4",
+      "description": "HotStock is the only app that tracks the stock and price of hard-to-get products in real-time!\n\nTrying to get hold of must-have products? Be notified when they're back in stock. Products range from the new Pokemon, Playstation 5 (PS5), Nintendo Switch, Xbox Series X console bundles, Meta Quest, NVIDIA Geforce RTX 4080 / 4090 graphics cards, Ninja air fryer, LEGO, Magic Mixies, Gabby's Dollhouse, Barbie dolls, CoCoMelon through to other hard-to-get tech and toys. \n\nJust find the product you're interested in, then click the ALERT ME button and we'll instantly send you a notification when it's ba",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1349691905,
+      "name": "Securly Home",
+      "seller": "Securly, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.54392,
+      "ratings": 1537,
+      "released": "2018-03-06",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/securly-home/id1349691905?uo=4",
+      "description": "Bring the one online safety solution trusted by over 15,000 schools into your home.\n\nWave goodbye to the stress that comes with sending school devices home. Securly Home is a free feature included with your school\u2019s Filter purchase, giving parents control over their child\u2019s school device when it goes home, including web filtering, site restrictions, and monitored screen time. \n\nSecurly Home lets parents stay informed with what their child is doing online, whether at school or at home. This comprehensive, easy to use app lets parents block inappropriate content, view a real-time activity feed, ",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 1447157106,
+      "name": "Norton Family Parental Control",
+      "seller": "Gen Digital Inc.",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 3.88811,
+      "ratings": 1287,
+      "released": "2019-01-08",
+      "updated": "2026-10-01",
+      "url": "https://apps.apple.com/us/app/norton-family-parental-control/id1447157106?uo=4",
+      "description": "Norton Family provides tools that teach safe, smart, and healthy online habits. It also provides insights that help you foster a healthy online/offline balance for your children and their devices.\n\nAt home, attending school, or on the go, Norton Family helps keep children focused on what\u2019s most important. \n\nNorton Family empowers parents to keep track of their child\u2019s online behavior.\n\n\u2022 Monitor the sites and content your child views\nMake the Web safer for your kids to explore \u2014 by keeping you informed of which sites your kids are visiting, and letting you block potentially harmful and inappro",
+      "found_by": [
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 1246519972,
+      "name": "T-Mobile Safe & Found",
+      "seller": "Sprint Nextel Corporation",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.09744,
+      "ratings": 3243,
+      "released": "2017-10-05",
+      "updated": "2024-11-19",
+      "url": "https://apps.apple.com/us/app/t-mobile-safe-found/id1246519972?uo=4",
+      "description": "New subscriptions are no longer supported. If you are a T-Mobile customer, you can get FamilyMode. Current subscribers can still add profiles & devices to their account.\n\n\nSafe & Found is the all-in-one family safety solution that can help you locate your family in real-time and manage your child\u2019s online habits across devices. From sharing your location with your family or sending an SOS alert when in trouble, to pausing the Internet during dinner, or rewarding good grades with more screen time, Safe & Found helps make digital parenting easier.\n\n\n\nSome awesome features included:\n\n\n\nKEEP TRACK",
+      "found_by": [
+        "parental alert",
+        "child safety"
+      ]
+    },
+    {
+      "id": 1613169688,
+      "name": "Parental Controls by Ohana",
+      "seller": "Ohana Software GmbH",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.12577,
+      "ratings": 326,
+      "released": "2022-05-04",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/parental-controls-by-ohana/id1613169688?uo=4",
+      "description": "A parental control app designed for parents!\n\nWe all secretly know it. Studies show that too much screen time for children can have many negative effects. We help parents and families get a grip on the issue of kids and phones.\n\nAUTOMATIC TIME LIMITS\nNow your child is shown the \u201c5 more minutes please\u201d beforehand. With a suggested or custom daily time limit, you can teach your child time management while maintaining a healthy screen time balance.\n\nAUTOMATICALLY A SAFE INTERNET\nOver 5 million websites are automatically filtered for you. As soon as your child tries to access an inappropriate site",
+      "found_by": [
+        "parental alert"
+      ]
+    },
+    {
+      "id": 6829903464,
+      "name": "Radius: Geofence Alerts",
+      "seller": "Ryan Hudgeons",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-11-06",
+      "updated": "2026-11-18",
+      "url": "https://apps.apple.com/us/app/radius-geofence-alerts/id6829903464?uo=4",
+      "description": "Radius warns you before you cross a line you've drawn around a place.\n\nPick an address or drop a pin, choose a radius in yards or miles, and Radius watches your distance to it. A warning ring gives you a heads-up first; an alarm sounds at the line. Use keep-out zones for places you want to stay away from, or keep-in zones for areas you want to stay inside.\n\nWHAT IT DOES\n\u2022 Warning ring before the line, then a full-screen alarm and a time-sensitive notification at it\n\u2022 Keeps watching with the screen off and the app closed\n\u2022 Spoken alerts through your car's Bluetooth, like a navigation app\n\u2022 Comp",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1104619504,
+      "name": "Geofence Alerts",
+      "seller": "katuri dinesh",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 3.0,
+      "ratings": 2,
+      "released": "2016-04-22",
+      "updated": "2025-07-08",
+      "url": "https://apps.apple.com/us/app/geofence-alerts/id1104619504?uo=4",
+      "description": "Geofence is the best app that you can use get notified while entering or leaving a region.\n\nWhere can we use the app?? \n 1) While travelling in train or a car, listening to songs or sleeping, this app will alert you that you are about to reach your destination and you can be conscious.\n 2) While searching a new unknown place, this app will let you know that you are in track and searching the location properly.\n 3) You can get intimated when you are leaving a location, so that you can double check you took keys, ID card and access card.\n\nHow to use the app to start tracking location?\n1) Accept ",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 6808643131,
+      "name": "Lociro - Location Tracker",
+      "seller": "Ashlee Heiston",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 3.5847,
+      "ratings": 183,
+      "released": "2026-09-28",
+      "updated": "2026-11-06",
+      "url": "https://apps.apple.com/us/app/lociro-location-tracker/id6808643131?uo=4",
+      "description": "Lociro - Real-Time Friend Location, Geofence Alerts, and Movement History, So You Always Know Where Everyone Is\nSay goodbye to endless \"Where are you?\" texts and guessing games. Lociro keeps you connected to the people who matter through real-time location sharing\u2014see friends on a live map, set geofences to get arrival and departure alerts, and review past movement trails whenever you need context. Stay in sync today, worry less tomorrow, and never lose track of the people you care about.\nSmart Geofence Alerts for the Places That Matter\nEvery circle has its own rhythm\u2014home, school, office, gym",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1578707621,
+      "name": "Geofence Event",
+      "seller": "Gopi Gadhiya",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 3.33333,
+      "ratings": 3,
+      "released": "2021-12-01",
+      "updated": "2021-12-22",
+      "url": "https://apps.apple.com/us/app/geofence-event/id1578707621?uo=4",
+      "description": "Geofence app notify you whenever you enter/exit from your saved location.\nIts not a matter whether the application open or close its run automatically.\n\nFeatures: \n- Once, you enter or exit a specific location, GeoFence Event app will gives you a reminder notification.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 6756478131,
+      "name": "Geo Alert - Location reminders",
+      "seller": "Skwad Link LLC",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 6,
+      "released": "2026-01-01",
+      "updated": "2026-10-26",
+      "url": "https://apps.apple.com/us/app/geo-alert-location-reminders/id6756478131?uo=4",
+      "description": "GeoAlert \u2013 Smart Location-Based Alerts & Geofencing Reminders\n\nGeoAlert is a powerful and easy-to-use location-based alert app that helps you remember important tasks and places by using smart geofencing technology. Instead of relying only on time-based reminders, GeoAlert notifies you exactly when you reach or enter the surrounding area of a saved location. This makes your daily routine more efficient, organized, and stress-free.\n\nWith GeoAlert, you can save places that matter to you\u2014such as home, office, shops, schools, gyms, hospitals, or any custom location\u2014and receive instant notification",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1413223852,
+      "name": "Smart911",
+      "seller": "Rave Wireless, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.74566,
+      "ratings": 6912,
+      "released": "2018-08-24",
+      "updated": "2026-06-29",
+      "url": "https://apps.apple.com/us/app/smart911/id1413223852?uo=4",
+      "description": "Be better prepared for any emergency with Smart911. By signing up, you can share lifesaving information about your household with 9-1-1 and receive targeted emergency alerts.\n\nWhen you call 9-1-1, your Smart911 Safety Profile displays on the 9-1-1 screen. The 9-1-1 call takers can view your addresses, medical information, home information, pets and vehicles, and emergency contacts. You can provide as much or as little information as you like. This additional information enables 9-1-1 and first responders to send help fast.\n\nSmart911 can also keep you informed of weather, traffic, and other eme",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 873642097,
+      "name": "Red Alert : Israel",
+      "seller": "Kobi Snir",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 3.98563,
+      "ratings": 1253,
+      "released": "2014-06-29",
+      "updated": "2024-08-13",
+      "url": "https://apps.apple.com/us/app/red-alert-israel/id873642097?uo=4",
+      "description": "Red Alert provides real time alerts every time a terrorist fires rockets, mortars or missiles into the State of Israel.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 432169383,
+      "name": "WALB First Alert Weather",
+      "seller": "Gray Television Group, Inc.",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.7304,
+      "ratings": 10219,
+      "released": "2011-04-26",
+      "updated": "2026-10-21",
+      "url": "https://apps.apple.com/us/app/walb-first-alert-weather/id432169383?uo=4",
+      "description": "The WALB Mobile Weather App includes:\n\n   * Access to station content specifically for our mobile users\n   * 250 meter radar, the highest resolution available\n   * Future radar to see where severe weather is headed\n   * High resolution satellite cloud imagery\n   * Current weather updated multiple times per hour\n   * Daily and Hourly forecasts updated hourly from our computer models\n   * Ability to add and save your favorite locations\n   * A fully integrated GPS for current location awareness\n   * Severe weather alerts from the National Weather Service\n   * Opt-in push alerts to keep you safe i",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 474807486,
+      "name": "FEMA",
+      "seller": "Federal Emergency Management Agency (FEMA)",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 3.68552,
+      "ratings": 1043,
+      "released": "2011-10-25",
+      "updated": "2026-08-17",
+      "url": "https://apps.apple.com/us/app/fema/id474807486?uo=4",
+      "description": "The official FEMA mobile app provides essential tools and information to help you prepare for, stay safe during, and recover from disasters. Empower yourself and your loved ones with critical resources at your fingertips.\n\nKey Features:\n\n- Timely and Relevant Alerts: Receive real-time weather and emergency alerts from the National Weather Service (NWS) and Integrated Public Alert and Warning System (IPAWS), tailored to your specified locations (up to five), utilizing zip code precision. Stay informed about potential hazards affecting the areas you care about.\n- Comprehensive Preparedness Guida",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 395928613,
+      "name": "Earthquake+ Alerts & Tracker",
+      "seller": "Slava Barouline",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.69571,
+      "ratings": 22742,
+      "released": "2010-10-08",
+      "updated": "2026-11-08",
+      "url": "https://apps.apple.com/us/app/earthquake-alerts-tracker/id395928613?uo=4",
+      "description": "Earthquake+ keeps you informed when seismic and volcanic activity occurs.\n\nSee what\u2019s happening around you and worldwide with fast, reliable data from over 30 trusted sources, including USGS, EMSC, and the Smithsonian Institution. Track earthquakes, tsunamis, and volcanic activity with powerful maps, alerts, and real-time updates.\n\n===================================\nFREE VERSION:\n===================================\n\n- Receive real-time earthquake alerts for up to 20 locations.\n- See the latest earthquakes and volcanic activity worldwide and near you.\n- View recent events, seismic time-lapses,",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1480129320,
+      "name": "Tzofar - Red Alert",
+      "seller": "Hoshen Kadosh",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 4.47107,
+      "ratings": 121,
+      "released": "2019-10-03",
+      "updated": "2026-09-20",
+      "url": "https://apps.apple.com/us/app/tzofar-red-alert/id1480129320?uo=4",
+      "description": "'Tzofar' is an app that provides alerts about sirens in Israel.\n\nBy using the app you can receive alerts based on city selection, entire areas, current location, and relevant threats.\n\nTzofar provides alerts on all HFC's threats such as Red Alerts (Rockets and missiles fire), Earthquake, Hostile aircraft intrusion, and more.\nThere are other options such as selecting alert sound, bypassing silent mode, alerts history, a map showing the areas where an alert was activated, and more.\n\nThe system is connected to the Home Front Command servers, and the information comes in real-time.\nThe app is not ",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 381289235,
+      "name": "Disaster Alert (PDC Global)",
+      "seller": "Disaster Alert Network LLC",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 4.16408,
+      "ratings": 451,
+      "released": "2010-07-15",
+      "updated": "2026-08-26",
+      "url": "https://apps.apple.com/us/app/disaster-alert-pdc-global/id381289235?uo=4",
+      "description": "Disaster Alert is a free mobile app for public use that provides the global community with critical hazard alerts and information needed to stay safe anywhere in the world. Built on PDC\u2019s DisasterAWARE platform, Disaster Alert offers near real-time updates about 18 different types of natural hazards as they are unfolding around the globe.\n\nWith Disaster Alert, you can customize early warning alerts, view estimated impact reports, and access visualized modeled hazard data. Disaster Alert\u2019s continuous stream of new information is automatically generated from the most reliable, scientifically ver",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 725198453,
+      "name": "Locative: Geofence and Beacon",
+      "seller": "Bearologics GmbH",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.44295,
+      "ratings": 149,
+      "released": "2013-11-06",
+      "updated": "2026-10-07",
+      "url": "https://apps.apple.com/us/app/locative-geofence-and-beacon/id725198453?uo=4",
+      "description": "Locative is your privacy-aware location tracking app.\n\nSet up locations using Geofences or Beacons and send webhooks (HTTP requests) whenever you enter or leave a location.\n\nWhenever a location event is triggered, you\u2019ll receive a notification about it\u2019s success or failure. You can then inspect the requests result, such as HTTP response / status code and manually retry the request.\n\nIf you need to customize the payload sent to your server, you can use the Request Designer and change the payload by adding custom properties or using the built-in values. You can also share Request Designs with ot",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 981856216,
+      "name": "GeoZilla Phone Location Finder",
+      "seller": "GZ TECH LTD",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.51441,
+      "ratings": 51498,
+      "released": "2015-07-17",
+      "updated": "2026-11-18",
+      "url": "https://apps.apple.com/us/app/geozilla-phone-location-finder/id981856216?uo=4",
+      "description": "Geozilla will help you keep loved ones safe, knowing where they are and coming to their rescue if they need you.\n\nGeozilla allows you to:\n- Easily locate family using the phone's GPS\n- Know when they leave or arrive at a place\n- See where they've been during the day\n- Know if they are speeding or using their phone while driving\n- Check in to assure family you are safe\n- Text and share images throughout the day\nAnd much, much more!\n\n\nIMPORTANT DISCLAIMER: Location tracking requires explicit consent from all circle members. You must obtain permission before adding anyone to your tracking circle.",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1301602902,
+      "name": "Voyent Alert!",
+      "seller": "ICEsoft Technologies Inc.",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 4.61728,
+      "ratings": 81,
+      "released": "2018-06-11",
+      "updated": "2026-10-22",
+      "url": "https://apps.apple.com/us/app/voyent-alert/id1301602902?uo=4",
+      "description": "Voyent Alert! is a smart notification service that enables users to receive critical event and general day-to-day communications from participating municipalities, regional governments and organizations.\n\nThe Voyent Alert! communications are customized for each user\u2019s followed locations (e.g. \"Home\", \"Work\", \"Kid's School\", \"Mobile Phone\"). Users can be provided with notifications containing greater situational context, such as direction and distance to a critical event based on their location as well as enriched media such as images, PDFs and hyperlinks to more information.\n\nVoyent Alert! pro",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 576505181,
+      "name": "Ingress",
+      "seller": "Niantic Spatial, Inc.",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.51687,
+      "ratings": 5483,
+      "released": "2014-07-14",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/ingress/id576505181?uo=4",
+      "description": "ENTER THE INGRESS UNIVERSE\n\nWelcome, Agent. A mysterious energy source known as Exotic Matter (XM) has been discovered. Its origin is unknown, and its power is seemingly unlimited. Two Factions are racing to control it, and the future of humanity hangs in the balance. The newly enhanced Ingress Scanner is online, and waiting for you.\n\nTHE WORLD IS YOUR GAME\n\nStep outside and turn the real world into your battlefield. Explore landmarks, monuments, and hidden corners of your city. Every public artwork and point of interest becomes a Portal: a gateway to gather XM and uncover the secrets that are",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 6780722710,
+      "name": "World Monitor: GlobeAlert",
+      "seller": "APPRICOTT DIJITAL TEKNOLOJI VE YAZILIM ANONIM SIRKETI",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 4.63343,
+      "ratings": 341,
+      "released": "2026-06-24",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/world-monitor-globealert/id6780722710?uo=4",
+      "description": "GlobeAlert turns the chaos of global events into one calm, live map.\n\nSee the world as it happens \u2014 armed conflicts, airstrikes, cyber attacks, protests, natural disasters and military movements, plotted in real time and updated around the clock.\n\nWHY GLOBEALERT\n\u2022 Live threat map \u2014 every conflict, cyber attack and disaster on one globe\n\u2022 Breaking alerts \u2014 know the moment something escalates\n\u2022 AI world briefings \u2014 complex events summarized in seconds\n\u2022 Curated newsfeed from hundreds of trusted sources\n\u2022 Track military flights and vessels in real time\n\u2022 Strategic layers \u2014 bases, nuclear sites, p",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 317435796,
+      "name": "Danger Map: Live Crime & Alert",
+      "seller": "Extruder App Inc.",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 4.57034,
+      "ratings": 3945,
+      "released": "2009-06-02",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/danger-map-live-crime-alert/id317435796?uo=4",
+      "description": "Responder.ai puts what is happening around you on one dark map: local crime reports, police and fire dispatch calls, and live weather and earthquake warnings. Pick your radius and get a push notification when something lands inside it.\n\nCRIME NEAR YOU\nSee police reports around your home, work or anywhere you are. Break-ins, assaults, thefts, traffic incidents and fires, each with a distance, a time and an address. Crime reports cover 24 US cities. Some reports are published days after the event, and every report shows when it happened.\n\nLIVE DISPATCH CALLS\nIn San Francisco and Seattle, see pol",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 6803143394,
+      "name": "Warden: Safety Map",
+      "seller": "Asymmetric Labs FZC",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.45963,
+      "ratings": 161,
+      "released": "2026-08-29",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/warden-safety-map/id6803143394?uo=4",
+      "description": "Warden helps you stay informed about safety information in your area.\n\nExplore an interactive map designed to make relevant community safety information easier to access and understand.\n\nHOW WARDEN WORKS\n\n1. Explore. View safety information available for your area on an interactive map.\n2. Check your surroundings. Navigate the map to better understand safety information around locations that matter to you.\n3. Stay informed. Use Warden as an additional resource when learning about your surroundings.\n\nSAFETY MAP\n\nWarden organizes location-based safety information into a simple map experience, he",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 372888894,
+      "name": "Earthquake: Alerts & Map",
+      "seller": "Mobeezio, Inc.",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.69759,
+      "ratings": 3611,
+      "released": "2010-06-04",
+      "updated": "2026-06-29",
+      "url": "https://apps.apple.com/us/app/earthquake-alerts-map/id372888894?uo=4",
+      "description": "The fastest way to know when the earth moves. Get real-time earthquake alerts from 10+ official seismic networks worldwide \u2014 free, focused, and built to respect your privacy.\n\nTrusted by millions since 2010. 4.7 stars from thousands of users who count on us when it matters.\n\n\nWHY EARTHQUAKE:\n\n- Real-time data from 10+ official sources (more than any other app)\n- Fast, focused, and lightweight \u2014 under 50 MB\n- No location tracking required to get global alerts\n- Built for iPhone, iPad, and Mac\n\n\nFREE FEATURES:\n\n- Live worldwide earthquake data delivered in seconds\n- Data from 10+ official agenci",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 1102847004,
+      "name": "myAlerts",
+      "seller": "Konexus, Inc",
+      "genre": "News",
+      "price": 0.0,
+      "rating": 2.43636,
+      "ratings": 55,
+      "released": "2016-05-10",
+      "updated": "2026-08-25",
+      "url": "https://apps.apple.com/us/app/myalerts/id1102847004?uo=4",
+      "description": "Receive life-saving emergency alerts, severe weather warnings, and important community updates\u2014all in one place with the myAlerts app from Konexus.\n\nMy Locations\nAdd the places that matter most\u2014your home, workplace, child\u2019s school, or a loved one\u2019s residence. Traveling? Enable location monitoring to get alerts wherever you go.\n\nSevere Weather Alerts\nStay ahead of the storm. myAlerts delivers real-time warnings directly from the National Weather Service when your locations are in a storm\u2019s path. Customize your alert preferences by location and severity\u2014choose only critical alerts or receive all",
+      "found_by": [
+        "geofence alert"
+      ]
+    },
+    {
+      "id": 6760238153,
+      "name": "Parento: Child Safety Tracking",
+      "seller": "Softexpoit Pvt. Limited",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-03-23",
+      "updated": "2026-04-18",
+      "url": "https://apps.apple.com/us/app/parento-child-safety-tracking/id6760238153?uo=4",
+      "description": "Protect what matters most with Parento \u2013 the all-in-one AI parental control solution.\n\nIn a digital world, keeping your children safe requires more than just luck. Parento, developed by Softexpoit, provides parents with advanced tools to monitor, protect, and guide their children's digital habits while ensuring their physical safety through real-time tracking.\n\nHow it Works:\n1. Install Parento App on your device.\n2. Install the Child Parento App on your child\u2019s phone.\n3. Pair the devices instantly to start monitoring and protecting.\n\nKey Features:\nReal-Time Location & Geofencing\nLive GPS Track",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1166244098,
+      "name": "NSW Child Safety Handbook",
+      "seller": "Associated Media Group Pty Ltd",
+      "genre": "Magazines & Newspapers",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2016-10-20",
+      "updated": "2018-06-15",
+      "url": "https://apps.apple.com/us/app/nsw-child-safety-handbook/id1166244098?uo=4",
+      "description": "Today, more so than ever, our children face greater risks. The Child Safety Handbook aims to help raise awareness of child safety issues that all families face and what can be done to prevent these risks. \n\nThis Child Safety Handbook includes everything we need as a community to protect our most valuable and vulnerable resource \u2013 our children. \u00a0The Handbook enables people of all ages to develop strategies to help them deal with all forms of difficult situations and covers such issue as: bullying at school, personal safety, safety in the home, first aid, safety online, fire prevention, road saf",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1296310200,
+      "name": "Child Safe Kit",
+      "seller": "TMK Properties L P",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.37775,
+      "ratings": 773,
+      "released": "2018-03-09",
+      "updated": "2025-09-03",
+      "url": "https://apps.apple.com/us/app/child-safe-kit/id1296310200?uo=4",
+      "description": "The Child Safe Kit\u00ae app gives you the ability to store vital information about your child which can be shared instantly with law enforcement authorities and your network of family and friends in the event a child goes missing.\n\nCreate easily updatable profiles for each child including up to 4 photos, vital statistics and unique identifiers, pertinent medical information and fingerprints. Designate a guardian/caregiver and share child profiles with them as well as friends and family members using your contacts list. Contact local law enforcement agencies and share information when a child is mi",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 6778431296,
+      "name": "SafeStop: Child Safety",
+      "seller": "Ravenna Technologies LLC",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 2,
+      "released": "2026-07-03",
+      "updated": "2026-07-03",
+      "url": "https://apps.apple.com/us/app/safestop-child-safety/id6778431296?uo=4",
+      "description": "Did everyone make it inside?\n\nSafeStop helps families stay informed during important trips involving children by combining trip check-ins, checkout verification, and family notifications in one simple experience.\n\nWhether you're heading to school, daycare, camp, activities, appointments, after-school programs, or home, SafeStop helps keep everyone on the same page.\n\nFEATURES\n\n\u2022 Quick Trip Check-In\nStart a trip with a simple check-in before you begin driving.\n\n\u2022 Active Trip Awareness\nView active trips and stay informed throughout the journey.\n\n\u2022 Photo Checkout Verification\nComplete checkout wit",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 6793758238,
+      "name": "KidsShield: Child Safety",
+      "seller": "Sergii Manshylin",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-09-03",
+      "updated": "2026-11-27",
+      "url": "https://apps.apple.com/us/app/kidsshield-child-safety/id6793758238?uo=4",
+      "description": "KidsShield is the next-generation child safety and emergency response app designed to give parents real peace of mind while empowering children with anti-bullying protection and safety education.\n\nTraditional trackers only show a static dot on a map. In critical moments, knowing where your child is isn't enough \u2014 parents need to know WHAT is happening. KidsShield combines a battery-friendly family radar with instant 1-tap emergency SOS video alerts.\n\nWHAT MAKES KIDSSHIELD DIFFERENT?\n\n\u2022 Instant 1-Tap SOS Alert & Live Location\nIf your child feels lost or unsafe, one tap dispatches a high-priorit",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 6670603303,
+      "name": "Child Safety Summit 2024",
+      "seller": "Blank Page Marketing, LLC",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2024-09-06",
+      "updated": "2024-10-15",
+      "url": "https://apps.apple.com/us/app/child-safety-summit-2024/id6670603303?uo=4",
+      "description": "Event Access: The Indiana Child Protection Summit hosted by the Indiana Department of Child Services. Registered users gain access to speaker materials, event resources and important announcements. Download the app and use it to help enhance your experience at the Summit.\n\nFEATURES\n\n- Detailed bios about Summit speakers and presenters, along with session descriptions\n\n- Links to download session presentations and/or access related educational resources or materials\n\n- A detailed event agenda\n\n- Map of event venue\n\n- Surveys\n\nPlease see IndianaChildSafetySummit.com for more information.",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 6756006575,
+      "name": "Helmit - Online Child Safety",
+      "seller": "Helmit GmbH",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-05-06",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/helmit-online-child-safety/id6756006575?uo=4",
+      "description": "Helmit helps parents protect their children online and encourage healthy digital habits.\n\nWhether it\u2019s social media, screen time, apps, websites, or location, Helmit gives families the tools they need to guide their child\u2019s digital life in a safer and calmer way.\n\nHelmit protects children from online risks such as cyberbullying, grooming, inappropriate content, and dangerous contacts on social media. When a potential risk is detected, parents receive an alert with the context they need to step in at the right moment.\n\nAt the same time, Helmit helps families set clear and healthy boundaries for",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 924175299,
+      "name": "TN Child Passenger Safety",
+      "seller": "Cheryl Montgomery",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2014-10-10",
+      "updated": "2026-07-01",
+      "url": "https://apps.apple.com/us/app/tn-child-passenger-safety/id924175299?uo=4",
+      "description": "This app is a useful resource for Parents, Physicians, Teachers, Child Passenger Safety Technicians and many others.  Focusing on best practice recommendations for child passenger safety as presented by the American Academy of Pediatrics, National Highway Traffic Safety Administration, Safe Kids, and other expert resources, this app will help determine the best way to transport children safely and educate users on the Tennessee Law requirements for child passenger safety.\n\nEasy to use:\n\n- Find the right car seat type\n  -- Enter age, height, weight\n- Review car seat installation videos\n- Find a",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 6755181549,
+      "name": "Sheriff Labrador Safety Tips2",
+      "seller": "SINGAPORE BABYBUS PTE. LTD.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.86631,
+      "ratings": 187,
+      "released": "2025-11-25",
+      "updated": "2026-10-19",
+      "url": "https://apps.apple.com/us/app/sheriff-labrador-safety-tips2/id6755181549?uo=4",
+      "description": "Join the popular character Sheriff Labrador to learn safety, stay away from danger, and say no to bullying! \n\nLearn Safety from Sheriff Labrador is an essential app for safety education and self-protection, designed specifically for kids aged 3\u20136. Through fun interactions, animated videos, and detective stories, kids can learn 130+ safety tips while playing, building empathy, confidence, and self-protection awareness.\n\n130+ SAFETY TIPS\nThe app focuses on four common scenarios\u2014home, travel, school, and disasters\u2014turning real-life risks into the tasks kids love, making safety education more vivi",
+      "found_by": [
+        "child safety",
+        "school safety"
+      ]
+    },
+    {
+      "id": 1459859413,
+      "name": "Child Abuse Prevention",
+      "seller": "Mage Media and Entertainment Service Joint Stock Company",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.34783,
+      "ratings": 46,
+      "released": "2019-04-24",
+      "updated": "2019-11-13",
+      "url": "https://apps.apple.com/us/app/child-abuse-prevention/id1459859413?uo=4",
+      "description": "Every day there are many children being abused. The abusers can be anyone, from men to women, old or young, strangers or their family. This leaving serious consequences, long-term psychological damage for those children.\n\nSafety for Kid - Child Abuse was built to help Kid protect themself. This game was design to cover all knowledge that kid needed. This include introduction, examination and 26 interesting stories that help kid apply the knowledge to the real life.\n\nContent\nLesson 1: Teach Kid about PRIVATE PART OF BODY\nLesson 2: Teach Kid about UNSAFE TOUCH\nLesson 3:  Teach Kid how to say NO ",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1562847252,
+      "name": "Masha and the Bear Dentist",
+      "seller": "ANIMACCORD DTC LTD",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.21739,
+      "ratings": 92,
+      "released": "2021-07-12",
+      "updated": "2026-08-11",
+      "url": "https://apps.apple.com/us/app/masha-and-the-bear-dentist/id1562847252?uo=4",
+      "description": "Let's visit dentist together with favourite characters of the cartoon Masha and the Bear! Play and learn a lot of new and interesting things about the profession of a dentist. Get rid of decay, brush teeth and put fillings. Make a collection of dentist's tools and photos of happy clients. Help Masha to make the smiles of every animal shiny and beautiful!\n\nPlease read our Privacy Policy https://dtclab.pro/privacypolicy \nand Terms of Use https://dtclab.pro/termsofuse",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1486661197,
+      "name": "Playground: Child Care App",
+      "seller": "After School Development LLC",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.96865,
+      "ratings": 9251,
+      "released": "2019-12-07",
+      "updated": "2026-08-31",
+      "url": "https://apps.apple.com/us/app/playground-child-care-app/id1486661197?uo=4",
+      "description": "Playground is the leading early childhood management system used by hundreds of thousands of child care providers, teachers, and families. It is an all-in-one platform for child care operations & family connection\n\nFrom classrooms to the front office to families at home, Playground gives everyone the tools they need to stay in sync, reduce administrative overhead, and create better child care experiences. Get real-time access to daily activity updates, billing, enrollment, compliance, messaging, and more. Directors save hours of admin work per week. Families get a window into their child\u2019s day",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1012313331,
+      "name": "Baby Panda Safety at Home",
+      "seller": "BABYBUS CO.,LTD",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.36422,
+      "ratings": 626,
+      "released": "2015-07-24",
+      "updated": "2026-09-24",
+      "url": "https://apps.apple.com/us/app/baby-panda-safety-at-home/id1012313331?uo=4",
+      "description": "Home is a special place. It's a place to explore, to have adventures, and also the most common place for young children to get injured. We never know when an injury will happen. But most injuries are predictable and preventable. Worried that your baby will touch an electric socket? Afraid that your baby will open the door for strangers? Baby Panda Home Safety is here to solve your worries!\u00a0\n\nBaby Panda Home Safety is an interactive toddler game allows young children to learn and play with much fun at the same time. We have included plenty of safety learning activities where toddlers and pre-k ",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 6444557796,
+      "name": "Kids Mode & Child Lock :Suzy",
+      "seller": "Ubuntu Education",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.71084,
+      "ratings": 747,
+      "released": "2023-09-26",
+      "updated": "2025-12-01",
+      "url": "https://apps.apple.com/us/app/kids-mode-child-lock-suzy/id6444557796?uo=4",
+      "description": "Set a kid safe mode with 1 tap while lending your device to your child. Block apps, web browsers and app downloads. Set time limits and device free moments.\n\nWith Suzy, you can also create a kid dedicated launcher and prioritize learning by making the use of educational apps mandatory: From now on, if your child wants to access YouTube for 10 minutes, you can require them to learn a new language on Duolingo for 10 minutes first!\n\nPassive scrolling is replaced by intentional learning sessions leading to long lasting knowledge and significant reduction in children's overall screen time.\n\n\u25b6 GET S",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1619330386,
+      "name": "Evenflo",
+      "seller": "Evenflo Company Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.9118,
+      "ratings": 4592,
+      "released": "2022-12-08",
+      "updated": "2026-11-10",
+      "url": "https://apps.apple.com/us/app/evenflo/id1619330386?uo=4",
+      "description": "SENSORYSOOTHE and SENSORSAFE by Evenflo.\n\nDiscover Evenflo\u2019s innovative technologies that redefine comfort and safety for your family.\n\nSENSORYSOOTHE\nThe first integrated soothing system built directly into the handlebar of your infant car seat, now also available on select Evenflo home gear products. SENSORYSOOTHE provides a safe and seamless way to calm your little one at home or on the go, eliminating the need for portable soothers that could become projectiles in a car crash. Create soothing scenes in the app with lights, sounds, and songs tailored to your child\u2019s preferences, then activat",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1028955406,
+      "name": "Safety for Kids 1",
+      "seller": "Mage Media and Entertainment Service Joint Stock Company",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.25,
+      "ratings": 232,
+      "released": "2016-02-16",
+      "updated": "2019-11-03",
+      "url": "https://apps.apple.com/us/app/safety-for-kids-1/id1028955406?uo=4",
+      "description": "You never know when an emergency will happen. Accidents can happen anytime, anywhere, and the solution to avoiding unpleasant surprises is prevention. Discover an innovative game for kid that teaches kids to improve their safety by preventing accidents and learning the basics of first aid.\n\nSafety for Kids is proud to present 12 safety game for kid including safety tips in case of stranger come, getting lost, robber invasion, fire escape, electric shock, earth quake, tsunami, lift trouble, first aid procedure \u2026 that illustrates how you and your children should react when those emergency situat",
+      "found_by": [
+        "child safety"
+      ]
+    },
+    {
+      "id": 1438777977,
+      "name": "School Safety OT Calculator",
+      "seller": "Education Hive, LLC.",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.7093,
+      "ratings": 172,
+      "released": "2019-04-01",
+      "updated": "2021-07-07",
+      "url": "https://apps.apple.com/us/app/school-safety-ot-calculator/id1438777977?uo=4",
+      "description": "School Safety Overtime Calculator is the most intuitive and polished app of its kind on the market. With a simple yet deceptively powerful interface you can quickly calculate your overtime effortlessly. The beautiful quick-view pie charts help you easily see where you stand against your designated monthly overtime cap. The color-coded calendar allows you to visualize your overtime slips for any given month with ease. List view is excellent for when you want to account for your overtime on your paycheck and ensure that you were properly compensated.\n\nWhat can the School Safety Overtime Calculat",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1239307419,
+      "name": "eSchool Safety",
+      "seller": "eSchool",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.33333,
+      "ratings": 3,
+      "released": "2017-05-26",
+      "updated": "2025-12-03",
+      "url": "https://apps.apple.com/us/app/eschool-safety/id1239307419?uo=4",
+      "description": "Track your children while going or returning from school.",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6736453290,
+      "name": "School SafetyHQ",
+      "seller": "Mayank Jain",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2024-10-14",
+      "updated": "2026-01-30",
+      "url": "https://apps.apple.com/us/app/school-safetyhq/id6736453290?uo=4",
+      "description": "This School Safety Task Management system ensures safety and smooth operations in schools by managing tasks related to fire safety, bus safety, and classroom maintenance. It assigns responsibilities to staff like maintenance workers and tracks task completion. It provides real-time alerts, ensuring that all safety measures and maintenance issues are addressed promptly and efficiently. This system enhances accountability and ensures a safer environment for children. Developed by Mobioffice.",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6745408553,
+      "name": "School Safety App",
+      "seller": "Cloudnotte Limited",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2025-07-21",
+      "updated": "2026-03-22",
+      "url": "https://apps.apple.com/us/app/school-safety-app/id6745408553?uo=4",
+      "description": "Welcome to CloudNotte Safety, the revolutionary app designed to bring unparalleled security and peace of mind to Nigerian schools, parents, and guardians. In an ever-evolving world, your child's safety is our absolute priority, and we've built a comprehensive solution that empowers your entire school community.",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1435966659,
+      "name": "Campus Ready School Safety App",
+      "seller": "Safety Now Solutions LLC",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2018-09-13",
+      "updated": "2025-07-25",
+      "url": "https://apps.apple.com/us/app/campus-ready-school-safety-app/id1435966659?uo=4",
+      "description": "Campus Ready is a school safety App that empowers students to submit tips (bullying, planned attacks, suicide threats, etc) to participating schools.",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6445914685,
+      "name": "Safer Ohio School Tipline",
+      "seller": "Sprigeo, Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2023-05-29",
+      "updated": "2024-03-05",
+      "url": "https://apps.apple.com/us/app/safer-ohio-school-tipline/id6445914685?uo=4",
+      "description": "School safety tip line for the state of Ohio",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6772928386,
+      "name": "Know & Tell School Safety",
+      "seller": "Lake Stevens School District",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-05-28",
+      "updated": "2026-05-28",
+      "url": "https://apps.apple.com/us/app/know-tell-school-safety/id6772928386?uo=4",
+      "description": "The \"Know & Tell\" app is used by Lake Stevens School District students, staff, and others to report safety and security related information.  Those submitting concerns or \"tips\" can remain anonymous.  The information is forwarded to school administrators for action.  The tips can be about safety issues, threats, bullying, drug and alcohol use, theft, well being, mental health concerns, or anything else related to the safety, security, and well being of our education community.  The app allows district administrators to ask the reporter for follow-up information, if needed, while maintaining co",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6766087943,
+      "name": "Mustr \u2014 School Safety Comms",
+      "seller": "Dominic Iocco",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-06-10",
+      "updated": "2026-07-01",
+      "url": "https://apps.apple.com/us/app/mustr-school-safety-comms/id6766087943?uo=4",
+      "description": "Mustr is the K-12 emergency communications platform built on the I Love You Guys Foundation's Standard Response Protocol (SRP) and Standard Reunification Method (SRM). It puts the same five protocol triggers \u2014 HOLD, SECURE, LOCKDOWN, EVACUATE, SHELTER, plus ALL CLEAR \u2014 that your district already trains on into every staff member's pocket, with the safety rails a real K-12 deployment needs.\n\nWHAT MUSTR DOES\n\n\u2022 SRP-native triggers, not generic alerts. The exact protocol your staff trains on, with a 3-second press-and-hold gate so a real LOCKDOWN can't be triggered by an accidental tap. Drills ar",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1471941927,
+      "name": "BusRight",
+      "seller": "BusRight Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.62452,
+      "ratings": 2626,
+      "released": "2019-07-13",
+      "updated": "2026-10-20",
+      "url": "https://apps.apple.com/us/app/busright/id1471941927?uo=4",
+      "description": "BusRight is designed to increase school bus safety and efficiency for the vehicles carrying our nation\u2019s most precious cargo, children. Know exactly when your child gets on or off the bus with real-time location and ETA notifications.\n\nBusRight Love\n\u2022 \u201cNew App Tells You Where The School Bus is and Can Cut Traffic, Costs for Districts\u201d \u2013 Boston25 News\n\u2022 \u201cBusRight - A Better Solution for School Bus Management\u201d \u2013 Lynda Van Kuren\n\u2022 \u201cBig Yellow Bus Meets Big Tech\u201d \u2013 Underscore VC \n\u2022 \u201cNU Student Seeks to Ease Traffic With App\u201d \u2013 Huntington News\n\u2022 \u201cBusRight Seeks to Revolutionize The Transportation I",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1376350263,
+      "name": "Minga",
+      "seller": "Change Gamers Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.98725,
+      "ratings": 7767,
+      "released": "2018-09-29",
+      "updated": "2026-10-27",
+      "url": "https://apps.apple.com/us/app/minga/id1376350263?uo=4",
+      "description": "Schools across the country are embracing Minga for streamlined campus management. Minga is your all-in-one solution for bringing school operations into the digital age. Forget about the old days of paper, spreadsheets, and time-consuming manual tasks. With Minga, things like hall passes, school check in, tardy slips, behavior reports, rewards, and attendance are all a breeze. This means less busy work for staff and more time spent on helping students succeed.\n\nMinga\u2019s seamlessly integrated modules include:\n\u2022 Digital Student ID\n\u2022 Digital Hall Pass\n\u2022 Community & Communication\n\u2022 Check In\n\u2022 Behavi",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1409514604,
+      "name": "SaferWatch",
+      "seller": "SaferWatch LLC",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.79039,
+      "ratings": 749,
+      "released": "2018-08-13",
+      "updated": "2026-06-09",
+      "url": "https://apps.apple.com/us/app/saferwatch/id1409514604?uo=4",
+      "description": "SaferWatch is revolutionizing the way people report crime, suspicious activity and online threats. SaferWatch was built to provide a higher level of safety for individuals and enhance security for organizations including schools, corporations, public venues, neighborhoods and communities. SaferWatch empowers users to easily report incidents as they see it happening or submit a tip at a later time. SaferWatch provides real-time two-way communication during emergency and non-emergency situations. Citizens, students, parents, teachers, administrators, security personnel and law enforcement can no",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 899058806,
+      "name": "Rave Panic Button",
+      "seller": "Rave Wireless, Inc.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.76978,
+      "ratings": 834,
+      "released": "2014-08-08",
+      "updated": "2026-11-17",
+      "url": "https://apps.apple.com/us/app/rave-panic-button/id899058806?uo=4",
+      "description": "Rave Panic Button reduces the time before help reaches you in an emergency.\n\nFor critical emergencies, activate one of the five Rave Panic Buttons to start dialing 9-1-1. When activated at a location configured for your organization, Rave Panic Button also notifies on-site individuals, getting you immediate assistance.\n\nFor lower-severity issues not requiring a 9-1-1 call, you can use the Staff Assist feature to notify on-site individuals only. Using Staff Assist will not dial 9-1-1.\n\nWhen a Rave Panic Button 9-1-1 call is routed to a participating 9-1-1 center, the 9-1-1 call taker automatica",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6821370478,
+      "name": "Lockdown Alert: School Safety",
+      "seller": "INPUT IT LTD",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-10-28",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/lockdown-alert-school-safety/id6821370478?uo=4",
+      "description": "Joining your school or workplace? You do not need an account. Scan the QR code on their Lockdown Alert poster, or open the join link they sent you, and follow the steps: the app joins on its own. Setting up Lockdown Alert for your organisation? Create an account at https://lockdownalert.co.uk, where there is a free trial, and your enrolment keys and QR codes are in the portal.\n\nLockdown Alert tells every member of staff at your site the moment a lockdown starts, and again when it ends with an ALL CLEAR.\n\nIt is built for UK schools, multi-academy trusts, colleges and workplaces that use Lockdow",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1346476645,
+      "name": "Mayday Safety",
+      "seller": "Ryan Cleckner",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.56189,
+      "ratings": 105,
+      "released": "2018-05-29",
+      "updated": "2019-01-21",
+      "url": "https://apps.apple.com/us/app/mayday-safety/id1346476645?uo=4",
+      "description": "The Mayday Safety app allows users to send and receive emergency alerts to and from those nearby and family members world-wide. As long as there is a cell-phone signal or internet connection, the precise location of the alert and contact information can be shared.\n\nMayday Safety was designed by, and with the input of, U.S. Special Operations veterans who recognized that some of today\u2019s emergencies resemble more of what is seen on the battlefield than what civilians are used to encountering. \n\nThis app is an attempt to bring tools and technology used to track events on the battlefield and put i",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1663437236,
+      "name": "Safe+Sound Iowa",
+      "seller": "Iowa Department of Public Safety",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 3.66667,
+      "ratings": 3,
+      "released": "2023-01-06",
+      "updated": "2023-02-01",
+      "url": "https://apps.apple.com/us/app/safe-sound-iowa/id1663437236?uo=4",
+      "description": "Safe+Sound Iowa is an anonymous K-12 school safety reporting system that accepts reports from students, school staff, parents and community members to help identify and provide intervention for at-risk individuals before they hurt themselves or others. \n\n\n\nThe platform allows users to submit safe and secure anonymous school safety concerns via the app, an associated app website and a tip line. The app is intended to help prevent violence, guns, self-harm and other forms of victimization and threatening behavior in Iowa schools. The app also enables school administrators and law enforcement to ",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1296268667,
+      "name": "SITE ASSESS",
+      "seller": "REMS TA Center",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.71429,
+      "ratings": 14,
+      "released": "2017-10-19",
+      "updated": "2025-01-15",
+      "url": "https://apps.apple.com/us/app/site-assess/id1296268667?uo=4",
+      "description": "SITE ASSESS is a free, secure mobile application (app), designed specifically for education agencies, that allows personnel to walk around buildings and grounds and examine their safety, security, accessibility, and emergency preparedness. The app gives users a choice of conducting a site assessment at a K-12 school or an institution of higher education (IHE), and then directs them to the selected section, which is optimized for that setting. This site assessment app generates a customized to-do list that may be used in the short term and long term to address facility improvements, prompts tea",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6759999918,
+      "name": "EZArrival: K12 Transportation",
+      "seller": "Transact Communications, Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.86226,
+      "ratings": 3492,
+      "released": "2026-03-25",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/ezarrival-k12-transportation/id6759999918?uo=4",
+      "description": "Designed specifically for parents and guardians of K-12 students, EZArrival makes it easy to securely access your child\u2019s information, request school bus transportation, and submit requests for service changes. You can also receive real-time notifications on the location of your child\u2019s bus, check-ins/offs the bus, and push alerts regarding route changes or delays.",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 766014676,
+      "name": "Aceable Drivers Ed & More",
+      "seller": "Aceable Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.88798,
+      "ratings": 106638,
+      "released": "2014-04-24",
+      "updated": "2026-11-12",
+      "url": "https://apps.apple.com/us/app/aceable-drivers-ed-more/id766014676?uo=4",
+      "description": "Get Your Driver\u2019s License & Ace Your Permit Test \u2013 Anytime, Anywhere\n\nReady to hit the road? Aceable makes it simple, fun, and affordable to get your driver\u2019s license and ace your permit test.\n\nWith Aceable, you can take state-approved drivers ed courses and practice for your DMV permit test, driver license test, or DMV written test \u2013 all in one app! Our interactive lessons, unlimited DMV practice test questions, and new permit practice courses help you pass with flying colors.\n\nWhy Aceable?\nOver 1 million students have trusted Aceable to earn their driver\u2019s license and permit. Approved in Tex",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1110429738,
+      "name": "Safe School Helpline",
+      "seller": "Security Voice, Inc.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 7,
+      "released": "2016-05-20",
+      "updated": "2021-06-10",
+      "url": "https://apps.apple.com/us/app/safe-school-helpline/id1110429738?uo=4",
+      "description": "The Safe School Helpline\u00ae is a 24/7 communication service that empowers school administrators to make proactive decisions as well as creating reporting responsibilities for students, parents and community members to share in the maintenance of a safe learning environment. We provide children with the opportunity to anonymously report wrongdoing, bullying, and negative issues that would impede the learning process. The Safe School Helpline\u00ae has proven itself to be a effective tool in preventing and deterring negative acts and practices from occurring in over thousands of schools.",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 6748517708,
+      "name": "School Bus Safety Service Kit",
+      "seller": "Buspatrol America LLC",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-08-31",
+      "updated": "2026-11-11",
+      "url": "https://apps.apple.com/us/app/school-bus-safety-service-kit/id6748517708?uo=4",
+      "description": "School Bus Safety Service Kit is a secure field service app for approved users working with BusPatrol video hardware in the field.  \n\nUse Service Kit to:\n- Support setup and installation workflows\n- Run diagnostics and troubleshoot device issues\n- Complete service and maintenance tasks\n- Access local video when authorized\n\nBuilt for teams working directly with BusPatrol hardware, School Bus Safety Service Kit supports practical operational workflows tied to setup, servicing, diagnostics, and video-related tasks. This app is intended for authorized BusPatrol users and approved customer-side per",
+      "found_by": [
+        "school safety"
+      ]
+    },
+    {
+      "id": 1338206526,
+      "name": "Pikmykid Staff",
+      "seller": "Sachi Tech Inc",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.2,
+      "ratings": 10,
+      "released": "2018-01-22",
+      "updated": "2026-07-24",
+      "url": "https://apps.apple.com/us/app/pikmykid-staff/id1338206526?uo=4",
+      "description": "Be prepared for any emergency, big or small, with the Pikmykid Staff App. Designed for school staff, it provides a reliable and easy-to-use emergency alert system. From playground incidents to power outages, handle every situation confidently.\n\nUnlike other safety tools that you \u201chope\u201d will actually work during an emergency, Pikmykid ensures you're ready for emergencies, offering a simple way to report incidents, receive instructions, and get support\n\nThe Pikmykid Staff App gives you a simpler way to report emergencies, receive instructions, and get the support you need!\n\n\nHOW PIKMYKID HELPS\n\n",
+      "found_by": [
+        "school safety"
+      ]
+    }
+  ],
+  "complete": true
+}

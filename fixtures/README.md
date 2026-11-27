@@ -1,0 +1,33 @@
+# Fixtures
+
+## `scan_school_geofence_live.json` (REAL)
+
+A live App Store capture taken with `--save-scan` on 2026-11-27 (country `us`,
+platform `ios`, 6 queries, none failed, 124 distinct apps). The idea was typed
+at the `ideascan.py -` prompt:
+
+    An app that alerts parents when a kid's iPhone leaves the school geofence
+    Parents would pay monthly.
+
+The card came from Ollama `llama3.1:8b`, which chose the search phrases
+`school monitoring, kid tracking, parental alert, geofence alert, child safety,
+school safety`. The regression test replays the scan offline with `--no-llm`
+and those phrases pinned via `--keywords`; that replay matched the live run on
+every row, gate and the decision (Park, failed free-competitor gate on Securly
+Home and BusRight).
+
+Known noise worth keeping in view: keyword-overlap relevance (open item 3)
+counts "School Safety OT Calculator" as a relevant competitor, and BusRight is
+a school-bus tracker rather than a geofence app. The test pins today's
+behaviour; when relevance improves, expect this case's numbers to move, and
+update them deliberately.
+
+The data is public App Store metadata as of the capture date; it will drift
+from the live store, which is the point of keeping a frozen copy.
+
+## `scan_geofence.json` (SYNTHETIC)
+
+Invented apps shaped like normalized App Store search results, built to
+exercise every branch of the scorer. It says nothing about the real market.
+It stays because it covers branches the real capture does not (paid
+competitors, recent releases).

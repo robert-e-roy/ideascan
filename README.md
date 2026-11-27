@@ -1,0 +1,79 @@
+# ideascan
+
+Turn a rough app idea into a researched, scored decision. It implements the
+"App Idea Scoring Rubric" sheet: three gates, eight weighted rows, and the
+Build / Prototype / Park bands.
+
+    python3 ideascan.py "I want an app that tells me when someone leaves a geofence"
+
+Python 3.11+, standard library only.
+
+## What happens
+
+1. **Card.** A model turns the idea into search keywords, capabilities and
+   sensitive topics. The idea text is ground truth: vocabulary matches in it are
+   always kept; the model can add, never remove. No model, or a failed one: a
+   keyword heuristic builds the card. `--keywords "a b, c d"` overrides both.
+2. **Scan.** Each keyword goes to the public iTunes Search API (about 20 calls a
+   minute: calls are spaced 3.2 s apart and cached for 24 h). A rate-limited scan
+   keeps what it has and says so.
+3. **Rows.** Code fills what the data can answer:
+
+   | Row or gate | Source |
+   |---|---|
+   | Open space, Pricing fit, Free-competitor gate | `auto`: from the scan |
+   | Sensor, Privacy, Chat-test gate | `suggested`: from the idea text, confirm them |
+   | Repeat use, Typical-user fit, Build risk, Your leverage, Evidence gate | yours: `--score`, `--gate`, `--audience`, or `--ask` |
+
+4. **Decision.** A failed gate parks the idea. Open rows give a range, and the
+   decision is named anyway when no value of them could change it.
+
+## Running it
+
+    python3 ideascan.py --card-only "..."          # check the parse first, no scan
+    python3 ideascan.py --ask "..."                # prompts for the rows only you can score
+    python3 ideascan.py --ask -                    # type the idea at a prompt; a blank line (or Ctrl-D) finishes
+    python3 ideascan.py --no-llm --keywords "geofence alert, family locator" "..."
+    python3 ideascan.py "..." --score repeat_use=3:weekly --score leverage=2:iOS+location --audience "parents, on forums" --tsv --ledger ledger.jsonl
+    make test                                      # offline; no network, no model
+    make fixture-demo                              # the synthetic fixture end to end
+
+`--save-scan f.json` keeps a scan; `--scan-json f.json` scores it again without
+the network, so you can tune `config.toml` against a real capture.
+`--tsv` prints columns D:O of the Ideas sheet (paste after typing the name in A).
+`--ledger` appends one JSON line per run; the later App Store Connect loop reads it.
+
+Progress (each stage, each model backend tried, each App Store search with
+its app count) goes to stderr, so stdout stays just the report; `--quiet`
+turns it off. A piped idea (`cat idea.txt | ideascan.py -`) is read whole and
+cannot be combined with `--ask`; one typed at the prompt can.
+
+Exit codes: `2` config or input error, `3` the scan returned nothing usable, `130` cancelled at the prompt.
+
+## Models
+
+`[models] order` is a fallback chain; the first backend that returns a JSON
+object wins, and each failure is reported.
+
+| kind | works with |
+|---|---|
+| `ollama` | a local or remote Ollama (default `llama3.1:8b`) |
+| `openai` | any OpenAI-compatible server: LM Studio, llama.cpp, `mlx_lm.server`, vLLM |
+| `anthropic` | the Anthropic API, key read from the Keychain |
+| `command` | any program that prints one JSON object, e.g. Apple Foundation Models via `fm` |
+
+Credentials live in the Keychain only (`security add-generic-password -s NAME -a "$USER" -w`).
+The `afm` backend's `argv` in `config.toml` is a **placeholder**: run `fm --help`,
+fix it, then put `"afm"` first in `order`.
+
+## Limits worth knowing
+
+- The live App Store path has **not been run against the real API** from the
+  development sandbox (its network was blocked); the code is tested against
+  response shapes and a synthetic fixture (`fixtures/README.md`). Run
+  `--save-scan` once on your Mac and check the competitors list by eye.
+- The search API does not show in-app purchases: a free app with a subscription
+  looks free, and the pricing row says so.
+- Relevance is keyword overlap (`[scan] match`). Bad keywords give a wrong
+  competitor list, which is why the card and the competitor list are printed.
+- Weights and thresholds mirror the sheet. Change `config.toml` and the sheet together.
