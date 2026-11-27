@@ -228,6 +228,8 @@ def summarize_change(before: dict, after: dict) -> list[str]:
             lines.append(f"  card {label}: {'yes' if bc.get(field) else 'no'} -> {'yes' if ac.get(field) else 'no'}")
     if bool(bc.get("offpage_data")) != bool(ac.get("offpage_data")):
         lines.append(f"  card off-page data: {', '.join(ac.get('offpage_data') or []) or 'none'}")
+    if bc.get("review_rules") != ac.get("review_rules") and "review_rules" in ac:
+        lines.append(f"  App Review rules: {', '.join(ac['review_rules']) or 'none'}")
     if bc.get("keywords") != ac.get("keywords"):
         lines.append(f"  search phrases: {', '.join(ac.get('keywords', []))}")
     word = {True: "PASS", False: "FAIL", None: "open"}

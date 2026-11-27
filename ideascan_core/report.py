@@ -9,6 +9,33 @@ def _clip(s, n):
     return s if len(s) <= n else s[: n - 1] + "…"
 
 
+def review_lines(card: dict, scan: dict, cfg: dict) -> list[str]:
+    """App Review rules the model named, with Apple's wording. Reported, never scored."""
+    rv = cfg.get("review", {})
+    rules = rv.get("rules", {})
+    if not rules:
+        return []
+    head = f"APP REVIEW (guidelines updated {rv.get('updated') or '?'}; the model's reading of the idea, check it)"
+    if not str(card.get("source", "")).startswith("model") or "review_rules" not in card:
+        return ["", head, "  not checked: this needs the model (it ran without one, or the run predates the check)"]
+    stores = set(scan.get("platforms") or str(scan.get("platform") or "ios").split("+"))
+    hits = [rules[i] for i in card["review_rules"]
+            if i in rules and (not rules[i].get("platforms") or stores & set(rules[i]["platforms"]))]
+    if not hits:
+        return ["", head, "  no rule flagged"]
+    out = ["", head]
+    for r in sorted(hits, key=lambda r: r["kind"] != "never"):
+        word = "NEVER" if r["kind"] == "never" else "ALLOWED IF"
+        out.append(f"  {word:<10}  {r['id']:<11} {_clip(r['summary'], 80)}")
+        if r["kind"] == "conditional":
+            out.append(f"  {'':<10}  {'':<11} if: {_clip(r['condition'], 90)}")
+        if r.get("quote"):
+            out.append(f"  {'':<10}  {'':<11} Apple: \"{_clip(r['quote'], 88)}\"")
+    if any(r["kind"] == "never" for r in hits):
+        out.append("  a NEVER here would block release if it is right; it does not change the score")
+    return out
+
+
 def render(out: dict, cfg: dict) -> str:
     card, scan, rows, gates, res = out["card"], out["scan"], out["rows"], out["gates"], out["result"]
     rel = out["relevant"]
@@ -58,6 +85,7 @@ def render(out: dict, cfg: dict) -> str:
               f"DECISION  {res['decision']}  ({res['why']})"]
     if any(r["source"] == "suggested" for r in rows.values()) or any(g["source"] == "suggested" for g in gates.values()):
         lines.append("  suggested values come from the idea text; override with --score key=N or --gate key=pass|fail")
+    lines += review_lines(card, scan, cfg)
     if rel:
         lines += ["", "COMPETITORS (relevant, most ratings first)"]
         for a in sorted(rel, key=lambda a: -a.get("ratings", 0))[:10]:

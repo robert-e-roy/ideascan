@@ -525,3 +525,65 @@ class OffPageData(unittest.TestCase):
                           model={"keywords": ["job scam"], "offpage_data": ["whois"]})
         self.assertEqual(c["offpage_data"], [])
         self.assertFalse(g["value"])
+
+
+class AppReview(unittest.TestCase):
+    """The model names App Review rules from a short list; they are cleaned, reported, never scored."""
+
+    def _card(self, idea, rules):
+        with mock.patch.object(cardmod, "llm_json", return_value=({"keywords": ["x y"], "review_rules": rules},
+                                                                   None, "fake")) as m:
+            c = cardmod.build_card(idea, CFG)
+        return c, m.call_args
+
+    def test_rule_file_loads(self):
+        rules = CFG["review"]["rules"]
+        self.assertEqual(CFG["review"]["updated"], "2026-10-16")
+        self.assertIn("2.5.14", rules)
+        self.assertEqual(rules["4.2"]["kind"], "never")
+        self.assertTrue(all(r["kind"] == "never" or r.get("condition") for r in rules.values()))
+
+    def test_prompt_lists_the_rules_and_unknown_ids_are_dropped(self):
+        c, call = self._card("a prank call app", ["1.1.6", "9.9.9", 4, "1.1.6", " 2.5.14 "])
+        self.assertIn("1.1.6: Prank or anonymous calls", call.args[2])
+        self.assertEqual(c["review_rules"], ["1.1.6", "2.5.14"])
+
+    def test_report_shows_rules_and_leaves_the_decision_alone(self):
+        from ideascan_core.report import render
+        idea = "A geofence alert for parents when a kid leaves school"
+        scan = {"platform": "ios", "apps": [], "queries": []}
+        base, _ = self._card(idea, [])
+        flagged, _ = self._card(idea, ["5.1.5", "5.5", "1.1.6"])
+        outs = [finalize(prepare(idea, CFG, card=c, scan=scan, as_of=date(2026, 11, 27)), CFG) for c in (base, flagged)]
+        self.assertEqual(outs[0]["result"], outs[1]["result"])
+        self.assertEqual({k: r["score"] for k, r in outs[0]["rows"].items()},
+                         {k: r["score"] for k, r in outs[1]["rows"].items()})
+        text = render(outs[1], CFG)
+        self.assertIn("APP REVIEW (guidelines updated 2026-10-16", text)
+        self.assertIn("NEVER", text)
+        self.assertIn("ALLOWED IF  5.1.5", text)
+        self.assertIn("if: notice and consent first", text)
+        self.assertLess(text.index("1.1.6"), text.index("5.1.5"))     # never-allowed listed first
+        self.assertIn("no rule flagged", render(outs[0], CFG))
+
+    def test_mac_only_rule_hidden_on_an_ios_scan(self):
+        from ideascan_core.report import review_lines
+        c, _ = self._card("a mac app", ["2.4.5"])
+        self.assertIn("no rule flagged", "\n".join(review_lines(c, {"platform": "ios"}, CFG)))
+        self.assertIn("2.4.5", "\n".join(review_lines(c, {"platforms": ["mac"]}, CFG)))
+
+    def test_heuristic_card_says_not_checked(self):
+        from ideascan_core.report import review_lines
+        c = cardmod.build_card("a prank call app", CFG, use_llm=False)
+        self.assertIn("not checked", "\n".join(review_lines(c, {"platform": "ios"}, CFG)))
+
+    def test_bad_rule_file_is_refused(self):
+        from ideascan_core.config import load_review_rules
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "r.toml"
+            f.write_text('[[rules]]\nid = "1"\nkind = "conditional"\nsummary = "x"\n')
+            with self.assertRaises(ConfigError):
+                load_review_rules(f)
+            f.write_text('[[rules]]\nid = "1"\nkind = "never"\nsummary = "x"\n[[rules]]\nid = "1"\nkind = "never"\nsummary = "y"\n')
+            with self.assertRaises(ConfigError):
+                load_review_rules(f)

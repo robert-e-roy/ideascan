@@ -12,6 +12,8 @@ Prototype risky part, Park) using the App Idea Scoring Rubric. Python prototype
   `textutil`, `llm` (backends and fallback chain), `card`, `appstore` (client and
   scan), `rubric` (gates, rows, decision), `scout` (`prepare` then `finalize`),
   `report`, `session` (run files: inputs + result, `--resume`, versioned).
+- `review_rules.toml`: the App Review rule list (idea-level subset of Apple's
+  guidelines, dated). Data, not tuning; the model names ids, the report lists them.
 - `config.toml`: every tunable value. Rubric weights, gates and bands mirror the
   Ideas/Rubric sheet; change both together.
 - `fixtures/scan_school_geofence_live.json`: REAL capture (2026-11-27); provenance
@@ -47,6 +49,10 @@ text-backed capability types. Ideas with no capability keep the old gate.
 Run files (`ideascan_core/session.py`) are a persisted shape: bump `VERSION`
 and migrate on any change. They hold unreleased ideas, so `[runs] dir` stays
 outside the repo; tests point `IDEASCAN_RUNS_DIR` at a temp dir.
+
+App Review rules are model-named and report-only by design (same reason as
+model-only claims). Refresh `review_rules.toml` when Apple's guidelines page
+changes date; keep ids stable so saved runs still resolve.
 
 ## Open items
 

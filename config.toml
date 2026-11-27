@@ -246,3 +246,11 @@ identity = ["passport", "license", "ssn", "social security", "id card"]
 # --------------------------------------------------------------------------
 [runs]
 dir = "~/.ideascan/runs"
+
+# --------------------------------------------------------------------------
+# App Review. The model names the App Store Review Guideline rules an idea may
+# run into, from the short list in this file (path relative to config.toml).
+# Reported with Apple's wording; never scored. Delete the line to turn it off.
+# --------------------------------------------------------------------------
+[review]
+rules_file = "review_rules.toml"

@@ -73,6 +73,26 @@ hidden schema.org markup, the employer's own careers site, WHOIS or domain age,
 or a cross-check against registries (`[vocab] offpage`). Like stored data it is
 taken from your own words only. It shows on the card as `off-page data:`.
 
+## App Review check
+
+The report ends with an **APP REVIEW** section. It lists the App Store Review
+Guideline rules the idea may run into, from a short list of about 40
+idea-level rules in `review_rules.toml`. Each rule has Apple's own wording,
+and is marked `NEVER` (not allowed for an ordinary developer) or
+`ALLOWED IF` (with its condition). The model picks the rules in the same call
+that writes the card, so there is no extra wait. Unknown rule ids are
+dropped.
+
+These are the model's reading, so they **never change the score or the
+decision**. A `NEVER` that is really right would block release, so read it
+and park the idea yourself (`gate …` at the `refine>` prompt) if it applies.
+With `--no-llm` the section says "not checked".
+
+The list records the guidelines date it was made from (currently
+2026-10-16). When Apple updates the guidelines, refetch the page and update
+`review_rules.toml`, keeping the ids stable. Remove `[review] rules_file`
+from `config.toml` to turn the check off.
+
 ## Saving, rerunning and refining
 
 Every run is saved as a run file: the full result plus the inputs (the idea,

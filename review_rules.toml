@@ -1,0 +1,318 @@
+# App Store Review Guidelines: the rules an app IDEA can run into.
+#
+# Source: https://developer.apple.com/app-store/review/guidelines/
+# The page said "Last Updated: October 16, 2026" when this list was made
+# (2026-11-27). When Apple updates it, refetch the page, update `updated` and the
+# rules below, and keep the ids stable.
+#
+# This is a short list, not an encoding of the guidelines: only rules you can
+# judge from a plain-language idea (implementation rules such as privacy-policy
+# links are left out). The model reads the idea and names the ids that apply;
+# unknown ids are dropped. Matches are the model's reading, so they are REPORTED
+# with Apple's wording and never change the score or decision.
+#
+#   kind = "never"        Apple does not allow it for an ordinary developer
+#   kind = "conditional"  allowed only if `condition` holds
+#   platforms             optional: only offered when the scan covers one of these
+#   quote                 Apple's own words (verbatim, short); "" when the fetched
+#                         text was cut off
+
+updated = "2026-10-16"
+url = "https://developer.apple.com/app-store/review/guidelines/"
+
+# ---- never allowed ---------------------------------------------------------
+
+[[rules]]
+id = "1.1.4"
+kind = "never"
+summary = "Sexual or pornographic content, including hookup apps"
+quote = "Overtly sexual or pornographic material"
+
+[[rules]]
+id = "1.1.6"
+kind = "never"
+summary = "Prank or anonymous calls and SMS, fake location trackers, trick features"
+quote = "Apps that enable anonymous or prank phone calls or SMS/MMS messaging will be rejected."
+
+[[rules]]
+id = "1.2 chat"
+kind = "never"
+summary = "Random or anonymous chat with strangers (Chatroulette-style), hot-or-not ratings"
+quote = "Chatroulette-style experiences, random or anonymous chat"
+
+[[rules]]
+id = "1.4.3"
+kind = "never"
+summary = "Encouraging tobacco, vaping, illegal drugs or excess alcohol"
+quote = "Apps that encourage consumption of tobacco and vape products, illegal drugs"
+
+[[rules]]
+id = "2.3.1"
+kind = "never"
+summary = "Claiming features the platform does not allow, e.g. an iOS virus or malware scanner"
+quote = "promoting content or services that it does not actually offer"
+
+[[rules]]
+id = "2.4.2"
+kind = "never"
+summary = "Crypto mining on the device, or unrelated background work that drains battery"
+quote = "may not run unrelated background processes, such as cryptocurrency mining"
+
+[[rules]]
+id = "2.5.1"
+kind = "never"
+summary = "Needs private or non-public system access (reading other apps' data, system internals)"
+quote = "Apps may only use public APIs and must run on the currently shipping OS."
+
+[[rules]]
+id = "2.5.2"
+kind = "never"
+summary = "Downloading or running code that adds or changes features after review"
+quote = "nor may they download, install, or execute code which introduces or changes features"
+
+[[rules]]
+id = "2.5.8"
+kind = "never"
+summary = "Replacing the home screen or creating an alternate desktop environment"
+quote = ""
+
+[[rules]]
+id = "2.5.9"
+kind = "never"
+summary = "Changing or disabling standard switches or system UI behaviour"
+quote = "Apps that alter or disable the functions of standard switches"
+
+[[rules]]
+id = "2.4.5"
+kind = "never"
+platforms = ["mac"]
+summary = "Mac App Store: auto-launching without consent, installing other apps or kexts, needing root"
+quote = "They may not download or install standalone apps, kexts, additional code"
+
+[[rules]]
+id = "3.1.5(v)"
+kind = "never"
+summary = "Paying crypto for completing tasks such as downloading other apps"
+quote = "may not offer currency for completing tasks, such as downloading other apps"
+
+[[rules]]
+id = "3.2.2(i)"
+kind = "never"
+summary = "A storefront or general collection of other apps, like an alternative App Store"
+quote = "similar to the App Store or as a general-interest collection"
+
+[[rules]]
+id = "3.2.2(viii)"
+kind = "never"
+summary = "Binary options trading"
+quote = "Apps that facilitate binary options trading are not permitted on the App Store"
+
+[[rules]]
+id = "4.2"
+kind = "never"
+summary = "A repackaged website, or an app that is mainly marketing, links or web clippings"
+quote = "beyond a repackaged website"
+
+[[rules]]
+id = "4.2.3"
+kind = "never"
+summary = "Only works if another app is installed"
+quote = "Your app should work on its own without requiring installation of another app"
+
+[[rules]]
+id = "4.2.7(e)"
+kind = "never"
+summary = "A thin client for a cloud-based app"
+quote = "Thin clients for cloud-based apps are not appropriate for the App Store."
+
+[[rules]]
+id = "4.10"
+kind = "never"
+summary = "Charging for a built-in capability itself (camera, gyroscope, push, iCloud storage)"
+quote = "You may not monetize built-in capabilities provided by the hardware or operating system"
+
+[[rules]]
+id = "5.1.1(vi)"
+kind = "never"
+summary = "Covertly discovering passwords or other private data"
+quote = "Developers that use their apps to surreptitiously discover passwords or other private data"
+
+[[rules]]
+id = "5.1.1(viii)"
+kind = "never"
+summary = "Compiling personal information about people from sources other than the user (people search)"
+quote = "Apps that compile personal information from any source that is not directly from the user"
+
+[[rules]]
+id = "5.1.2(iv)"
+kind = "never"
+summary = "Building a contacts database, or collecting which other apps are installed"
+quote = "don’t collect information about which other apps are installed on a user’s device"
+
+[[rules]]
+id = "5.2.3"
+kind = "never"
+summary = "Saving or downloading media from YouTube, SoundCloud and the like without authorisation; illegal file sharing"
+quote = "without explicit authorization from those sources"
+
+[[rules]]
+id = "5.3.4 aids"
+kind = "never"
+summary = "Illegal gambling aids such as card counters"
+quote = "Illegal gambling aids, including card counters, are not permitted on the App Store"
+
+# ---- allowed only with a condition -----------------------------------------
+
+[[rules]]
+id = "1.2 ugc"
+kind = "conditional"
+summary = "User-generated content, social features or AI-generated content"
+condition = "filtering of objectionable content, a way to report it with timely responses, blocking abusive users, published contact info"
+quote = "To prevent abuse, such apps must include:"
+
+[[rules]]
+id = "1.3"
+kind = "conditional"
+summary = "An app for kids (Kids Category)"
+condition = "no links out, purchases or distractions except behind a parental gate; no third-party analytics or ads"
+quote = "must not include links out of the app, purchasing opportunities"
+
+[[rules]]
+id = "1.4.1"
+kind = "conditional"
+summary = "Medical or health measurement"
+condition = "disclosed, validated accuracy and a see-a-doctor reminder; claims to measure blood pressure, temperature or x-rays with phone sensors alone are rejected"
+quote = "apps that claim to take x-rays, measure blood pressure, body temperature"
+
+[[rules]]
+id = "1.4.2"
+kind = "conditional"
+summary = "Drug dosage calculator"
+condition = "comes from the drug maker, a hospital, university, insurer or pharmacy, or has FDA-equivalent approval"
+quote = "must come from the drug manufacturer, a hospital, university"
+
+[[rules]]
+id = "1.4.4"
+kind = "conditional"
+summary = "DUI checkpoints, speeding or impaired driving"
+condition = "only checkpoints published by law enforcement; never encourage drunk driving or speeding"
+quote = "Apps may only display DUI checkpoints that are published by law enforcement agencies"
+
+[[rules]]
+id = "1.7"
+kind = "conditional"
+summary = "Reporting crimes"
+condition = "local law enforcement is involved, and only where that is active"
+quote = "must involve local law enforcement, and can only be offered in countries or regions"
+
+[[rules]]
+id = "2.5.4"
+kind = "conditional"
+summary = "Running in the background"
+condition = "only for the intended modes (audio, VoIP, location, task completion, local notifications); continuous camera or other work in the background is not one of them"
+quote = "may only use background services for their intended purposes"
+
+[[rules]]
+id = "2.5.12"
+kind = "conditional"
+summary = "Call, SMS or MMS blocking, or spam identification"
+condition = "block only confirmed spam, disclose it clearly, and use the data for nothing else"
+quote = "should only block phone numbers that are confirmed spam"
+
+[[rules]]
+id = "2.5.14"
+kind = "conditional"
+summary = "Recording with the camera, microphone or screen, or logging activity"
+condition = "explicit consent and a clear visual or audible indicator while recording"
+quote = "must request explicit user consent and provide a clear visual and/or audible indication"
+
+[[rules]]
+id = "3.1.1"
+kind = "conditional"
+summary = "Selling or unlocking digital features or content (licence keys, codes, subscriptions)"
+condition = "use in-app purchase, not your own unlock mechanism"
+quote = "Apps may not use their own mechanisms to unlock content or functionality"
+
+[[rules]]
+id = "3.1.5"
+kind = "conditional"
+summary = "Crypto wallets, exchanges or trading"
+condition = "developer enrolled as an organisation; exchanges licensed in each region; securities from established institutions"
+quote = "provided they are offered by developers enrolled as an organization"
+
+[[rules]]
+id = "3.2.1(viii)"
+kind = "conditional"
+summary = "Banking, trading, investing or money management"
+condition = "submitted by the licensed financial institution providing the service"
+quote = "should be submitted by the financial institution performing such services"
+
+[[rules]]
+id = "3.2.2(ix)"
+kind = "conditional"
+summary = "Personal loans"
+condition = "full terms and APR disclosed, APR at most 36%, repayment not due in 60 days or less"
+quote = "may not charge a maximum APR higher than 36%"
+
+[[rules]]
+id = "4.3(b)"
+kind = "conditional"
+summary = "A crowded category: dating, flashlight, sound effects, wallpaper, simple timers, fortune telling"
+condition = "a meaningfully different or improved experience"
+quote = "we will not accept new submissions unless they offer a meaningfully different or improved experience"
+
+[[rules]]
+id = "4.7"
+kind = "conditional"
+summary = "Mini apps, mini games, game streaming, chatbots, plug-ins or emulators"
+condition = "each piece of software follows the guidelines; no native APIs exposed to downloaded code without Apple's permission"
+quote = "Software that does not comply with one or more guidelines will lead to the rejection of your app."
+
+[[rules]]
+id = "5.1.1(ix)"
+kind = "conditional"
+summary = "A highly regulated field: banking, healthcare, gambling, legal cannabis, air travel, crypto exchange"
+condition = "submitted by a legal entity that provides the service, not an individual developer"
+quote = "should be submitted by a legal entity that provides the services, and not by an individual developer"
+
+[[rules]]
+id = "5.1.3"
+kind = "conditional"
+summary = "Health, fitness or medical data"
+condition = "no advertising or data mining with it, not stored in iCloud; research needs consent and an ethics board"
+quote = "may not store personal health information in iCloud"
+
+[[rules]]
+id = "5.1.4"
+kind = "conditional"
+summary = "Collecting children's personal data"
+condition = "COPPA, GDPR and similar laws; a privacy policy; no third-party analytics or ads in apps for kids"
+quote = "Apps intended primarily for kids should not include third-party analytics or third-party advertising"
+
+[[rules]]
+id = "5.1.5"
+kind = "conditional"
+summary = "Using location, including tracking where a person is"
+condition = "notice and consent first, features directly relevant to location; never for emergency services or autonomous vehicle control"
+quote = "Ensure that you notify and obtain consent before collecting, transmitting, or using location data."
+
+[[rules]]
+id = "5.3.4"
+kind = "conditional"
+summary = "Real-money gambling, betting or lotteries"
+condition = "licensed, geo-restricted to where licensed, and free on the App Store"
+quote = "must be geo-restricted to those locations, and must be free on the App Store"
+
+[[rules]]
+id = "5.4"
+kind = "conditional"
+summary = "A VPN"
+condition = "NEVPNManager API, developer enrolled as an organisation, clear data declaration, never selling user data"
+quote = "may only be offered by developers enrolled as an organization"
+
+[[rules]]
+id = "5.5"
+kind = "conditional"
+summary = "Device management, including parental control of another person's device"
+condition = "Apple-granted capability, offered by a company, school or government agency (limited parental-control cases)"
+quote = "Such apps may only be offered by commercial enterprises, educational institutions, or government agencies"

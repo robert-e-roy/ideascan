@@ -37,10 +37,35 @@ def load_config(path: Path) -> dict:
             raise ConfigError(f"[rubric.mac_rows.{key}] names a row that is not in [rubric.rows]")
         if "weight" in row:
             raise ConfigError(f"[rubric.mac_rows.{key}] may not set a weight: it would change the max and the bands")
+    rf = cfg.get("review", {}).get("rules_file")
+    if rf:
+        cfg["review"].update(load_review_rules(Path(path).parent / rf))
     for name in cfg["models"].get("order", []):
         if name not in cfg["models"].get("backends", {}):
             raise ConfigError(f"[models] order names '{name}' but [models.backends.{name}] is not defined")
     return cfg
+
+
+def load_review_rules(path: Path) -> dict:
+    """The App Review rule list: {"updated", "url", "rules": {id: rule}}. Ids must be unique."""
+    try:
+        with open(path, "rb") as f:
+            data = tomllib.load(f)
+    except FileNotFoundError:
+        raise ConfigError(f"[review] rules_file not found: {path}")
+    except tomllib.TOMLDecodeError as e:
+        raise ConfigError(f"review rules are not valid TOML ({path}): {e}")
+    rules = {}
+    for r in data.get("rules", []):
+        rid = r.get("id")
+        if not rid or rid in rules:
+            raise ConfigError(f"review rule id missing or repeated: {rid!r} ({path})")
+        if r.get("kind") not in ("never", "conditional"):
+            raise ConfigError(f"review rule {rid}: kind must be never or conditional")
+        if r["kind"] == "conditional" and not r.get("condition"):
+            raise ConfigError(f"review rule {rid}: a conditional rule needs a condition")
+        rules[rid] = r
+    return {"updated": str(data.get("updated", "")), "url": str(data.get("url", "")), "rules": rules}
 
 
 def max_score(cfg: dict) -> int:

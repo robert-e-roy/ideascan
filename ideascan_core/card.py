@@ -17,12 +17,24 @@ CARD_SYSTEM = (
     "\"desktop_needs\": [names from the given list, only for Mac-relevant needs], "
     "\"needs_background\": true|false, \"needs_persistent_data\": true|false, "
     "\"sensitive_topics\": [names from the given list], "
-    "\"pricing_model\": \"one_time|subscription|free|unknown\"}. "
+    "\"pricing_model\": \"one_time|subscription|free|unknown\", "
+    "\"review_rules\": [ids from the given App Review list that the idea, as described, would "
+    "plausibly run into; [] if none. Name a rule only for what the idea actually does]}. "
     "Describe only what the idea says; do not invent facts about the market. "
     "Keywords name what the product is, not marketing words."
 )
 
 PRICING_MODELS = ("one_time", "subscription", "free", "unknown")
+
+
+def review_prompt(cfg: dict) -> str:
+    """The App Review list as prompt lines, or "" when [review] is off."""
+    rules = cfg.get("review", {}).get("rules", {})
+    if not rules:
+        return ""
+    lines = [f"  {rid}: {r['summary']}" + (" (never allowed)" if r["kind"] == "never" else "")
+             for rid, r in rules.items()]
+    return "APP REVIEW RULES (for review_rules, use only these ids):\n" + "\n".join(lines) + "\n"
 
 
 def _clean_keywords(raw, cfg) -> list[str]:
@@ -87,6 +99,7 @@ def _assemble(idea: str, cfg: dict, model_card: dict | None, source: str, notes:
     persistent = bool(hits["persistent"])
     job, category, pricing = "", "", "unknown"
     model_only: dict = {}  # booleans the model set with no support in the text
+    review: list[str] = []  # App Review rule ids the model named (cleaned against the list)
     keywords: list[str] = []
     if model_card is not None:
         job = str(model_card.get("job", ""))[:200]
@@ -105,6 +118,10 @@ def _assemble(idea: str, cfg: dict, model_card: dict | None, source: str, notes:
             bg, model_only["needs_background"] = True, True
         if not persistent and model_card.get("needs_persistent_data") is True:
             persistent, model_only["needs_persistent_data"] = True, True
+        known = cfg.get("review", {}).get("rules", {})
+        for rid in model_card.get("review_rules") or []:
+            if isinstance(rid, str) and rid.strip() in known and rid.strip() not in review:
+                review.append(rid.strip())
         if model_card.get("pricing_model") in PRICING_MODELS:
             pricing = model_card["pricing_model"]
         if not keywords:
@@ -115,6 +132,7 @@ def _assemble(idea: str, cfg: dict, model_card: dict | None, source: str, notes:
             "capabilities": caps, "desktop_needs": desk, "sensitive_topics": sens,
             "needs_background": bg, "needs_persistent_data": persistent, "model_only": model_only,
             "offpage_data": list(hits["offpage"]),
+            "review_rules": review,
             "pricing_model": pricing, "source": source, "notes": notes}
 
 
@@ -126,6 +144,7 @@ def build_card(idea: str, cfg: dict, *, use_llm: bool = True, keywords=None,
         prompt = (f"IDEA:\n{idea[: cfg['models'].get('max_chars', 6000)]}\n\n"
                   f"CAPABILITIES (use only these names): {', '.join(cfg['vocab']['capabilities'])}\n"
                   f"DESKTOP NEEDS (use only these names): {', '.join(cfg['vocab'].get('desktop', {}))}\n"
+                  + review_prompt(cfg) +
                   f"SENSITIVE TOPICS (use only these names): {', '.join(cfg['vocab']['sensitive'])}")
         data, err, used = llm_json(cfg, CARD_SYSTEM, prompt, order=order, model=model, progress=progress)
         if err:
