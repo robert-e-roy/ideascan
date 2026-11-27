@@ -187,7 +187,7 @@ three = "Uses your domain knowledge and existing code"
 # them but can never remove one.
 # --------------------------------------------------------------------------
 [vocab]
-background = ["background", "always on", "in my pocket", "automatically", "passively", "alert", "alerts", "notify", "notification", "notifies", "monitor", "monitors", "leaves", "arrives", "wakes"]
+background = ["background", "always on", "warn", "warns", "warning", "warnings", "watches for", "keeps watch", "in my pocket", "automatically", "passively", "alert", "alerts", "notify", "notification", "notifies", "monitor", "monitors", "leaves", "arrives", "wakes"]
 persistent = ["history", "log", "logs", "journal", "over time", "pattern", "patterns", "trend", "trends", "tracker", "inventory", "record", "records", "archive"]
 stopwords = [
   "a", "an", "the", "and", "or", "but", "of", "to", "in", "on", "at", "for", "with", "by", "from", "as", "is", "are", "be",
@@ -199,12 +199,15 @@ stopwords = [
 ]
 
 [vocab.capabilities]
-camera = ["camera", "photo", "photos", "scan", "scans", "scanning", "ocr", "barcode", "lidar", "vision", "picture", "pictures", "video"]
+camera = ["camera", "photo", "photos", "scan", "scans", "scanning", "ocr", "barcode", "lidar", "vision", "picture", "pictures", "video",
+          "lights", "nav lights", "navigation lights", "watch out for", "watchout", "look out for", "lookout", "visual", "visually", "image", "images"]
 location = ["location", "gps", "geofence", "geofences", "geofencing", "map", "maps", "route", "nearby", "compass", "heading"]
-motion = ["gyro", "gyroscope", "accelerometer", "motion", "steps", "walking", "pedometer", "barometer", "altitude", "vibration", "accelerometer"]
+motion = ["gyro", "gyroscope", "accelerometer", "motion", "steps", "walking", "pedometer", "barometer", "altitude", "vibration",
+          "roll", "rolling", "pitch", "pitching", "heel", "heeling", "tilt", "tilting", "sway", "swaying", "stabilize", "stabilise", "waves"]
 audio = ["microphone", "audio", "sound", "sounds", "voice", "speech", "noise"]
 radio = ["bluetooth", "ble", "nfc", "uwb", "ultra-wideband", "satellite"]
-wearable = ["apple watch", "watch", "airpods", "heart rate", "workout"]
+# Not a bare "watch": it would fire on "watch out for".
+wearable = ["apple watch", "iwatch", "watchos", "my watch", "the watch", "watch app", "wrist", "haptic", "airpods", "heart rate", "workout"]
 
 # Mac context needs: used instead of [vocab.capabilities] when the scan includes the Mac store.
 [vocab.desktop]

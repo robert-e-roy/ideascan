@@ -475,3 +475,23 @@ class ModelClaims(unittest.TestCase):
 
     def test_prompt_asks_for_short_phrases(self):
         self.assertIn("one or two words", cardmod.CARD_SYSTEM)
+
+
+class SailboatIdea(unittest.TestCase):
+    """Reported 2026-11-27: the text vocabulary missed camera, gyro and the watch, so with model-only
+    claims not scored the sensor row came out 0. These words must count from the text alone."""
+
+    IDEA = ("I want to mount my iphone on the mast of my sailboat, and compenste for rolling , watchout for any "
+            "nav lights and warn me via my iWatch of any ROW issues")
+
+    def test_text_alone_finds_camera_motion_watch_and_background(self):
+        c = cardmod.build_card(self.IDEA, CFG, use_llm=False)
+        self.assertEqual(set(c["capabilities"]), {"camera", "motion", "wearable"})
+        self.assertTrue(c["needs_background"])                        # "warn"
+        rows, gates, _ = rubric.auto_rows(c, {"platform": "ios", "apps": [], "queries": []}, CFG, date(2026, 11, 27))
+        self.assertEqual(rows["sensor"]["score"], 3)
+        self.assertTrue(gates["chat_test"]["value"])
+
+    def test_watch_out_is_not_a_wearable(self):
+        c = cardmod.build_card("watch out for cars when I cross the road", CFG, use_llm=False)
+        self.assertNotIn("wearable", c["capabilities"])
