@@ -77,3 +77,7 @@ fix it, then put `"afm"` first in `order`.
 - Relevance is keyword overlap (`[scan] match`). Bad keywords give a wrong
   competitor list, which is why the card and the competitor list are printed.
 - Weights and thresholds mirror the sheet. Change `config.toml` and the sheet together.
+
+## License
+
+MIT. See `LICENSE`.
