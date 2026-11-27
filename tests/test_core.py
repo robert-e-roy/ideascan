@@ -367,3 +367,111 @@ class ConfigTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MacRow(unittest.TestCase):
+    """On a Mac-only scan the sensor row becomes 'Desktop context need'; weight, max and bands stay."""
+
+    def setUp(self):
+        from ideascan_core import load_config
+        from ideascan_core.card import build_card
+        self.cfg = load_config(Path(__file__).resolve().parent.parent / "config.toml")
+        self.build = lambda idea: build_card(idea, self.cfg, use_llm=False)
+
+    def test_mac_only_scores_desktop_needs_not_sensors(self):
+        from ideascan_core.rubric import auto_rows
+        card = self.build("A menu bar app that watches my downloads folder and files PDFs automatically")
+        rows, gates, _ = auto_rows(card, {"platforms": ["mac"], "apps": [], "queries": []}, self.cfg, date(2026, 11, 27))
+        r = rows["sensor"]
+        self.assertEqual(r["label"], "Desktop context need")
+        self.assertEqual(r["weight"], self.cfg["rubric"]["rows"]["sensor"]["weight"])
+        self.assertEqual(r["score"], 3)                     # files + always_running + background, capped at 3
+        self.assertIn("always_running", card["desktop_needs"])
+        self.assertTrue(gates["chat_test"]["value"])
+        self.assertIn("desktop access", gates["chat_test"]["reason"])
+
+    def test_sensor_idea_on_mac_does_not_score_sensors(self):
+        from ideascan_core.rubric import auto_rows
+        card = self.build("Tell me when someone leaves a geofence")   # location: an iPhone idea
+        mac, _, _ = auto_rows(card, {"platforms": ["mac"], "apps": [], "queries": []}, self.cfg, date(2026, 11, 27))
+        ios, _, _ = auto_rows(card, {"platform": "ios", "apps": [], "queries": []}, self.cfg, date(2026, 11, 27))
+        self.assertEqual(ios["sensor"]["label"], "Sensor or context need")
+        self.assertGreater(ios["sensor"]["score"], 0)
+        self.assertEqual(mac["sensor"]["label"], "Desktop context need")
+        self.assertNotIn("location", mac["sensor"]["reason"])
+
+    def test_mixed_scan_keeps_ios_row_but_chat_counts_desktop(self):
+        from ideascan_core.rubric import auto_rows
+        card = self.build("A menu bar app for my notes")
+        rows, gates, _ = auto_rows(card, {"platforms": ["ios", "mac"], "apps": [], "queries": []}, self.cfg,
+                                   date(2026, 11, 27))
+        self.assertEqual(rows["sensor"]["label"], "Sensor or context need")
+        self.assertTrue(gates["chat_test"]["value"])
+
+    def test_human_override_keeps_mac_label(self):
+        from ideascan_core.rubric import apply_human, auto_rows
+        card = self.build("A menu bar app")
+        rows, gates, _ = auto_rows(card, {"platforms": ["mac"], "apps": [], "queries": []}, self.cfg, date(2026, 11, 27))
+        apply_human(rows, gates, {"scores": {"sensor": (1, "only the menu bar")}}, self.cfg)
+        self.assertEqual(rows["sensor"]["label"], "Desktop context need")
+        self.assertEqual(rows["sensor"]["score"], 1)
+
+    def test_mac_rows_may_not_change_weight(self):
+        import copy
+        from ideascan_core.config import ConfigError
+        cfg = copy.deepcopy(self.cfg)
+        cfg["rubric"]["mac_rows"]["sensor"]["weight"] = 1
+        import tomllib, tempfile
+        # round-trip through load_config's checks
+        from ideascan_core import config as c
+        with mock.patch.object(c.tomllib, "load", lambda f: cfg):
+            with tempfile.NamedTemporaryFile(suffix=".toml") as t:
+                with self.assertRaises(ConfigError):
+                    c.load_config(Path(t.name))
+
+
+class ModelClaims(unittest.TestCase):
+    """Claims only the model makes are shown but not scored, unless [models] model_claims_score."""
+
+    URL_IDEA = "Take a job listing URL and say how likely it is to be real"
+    OVERCLAIM = {"keywords": ["job scam", "fake job"], "capabilities": ["camera", "location", "motion"],
+                 "desktop_needs": ["files", "always_running"], "sensitive_topics": ["location", "identity"],
+                 "needs_background": True, "needs_persistent_data": True}   # what AFM returned, roughly
+
+    def _rows(self, cfg, platforms):
+        with mock.patch.object(cardmod, "llm_json", return_value=(dict(self.OVERCLAIM), None, "fake")):
+            card = cardmod.build_card(self.URL_IDEA, cfg)
+        rows, gates, _ = rubric.auto_rows(card, {"platforms": platforms, "apps": [], "queries": []}, cfg,
+                                          date(2026, 11, 27))
+        return card, rows, gates
+
+    def test_model_only_claims_score_nothing_and_fail_chat_test(self):
+        for platforms in (["ios"], ["mac"], ["ios", "mac"]):
+            card, rows, gates = self._rows(CFG, platforms)
+            self.assertEqual(card["capabilities"]["camera"], ["(model)"])      # still shown on the card
+            self.assertTrue(card["model_only"]["needs_background"])
+            self.assertEqual(rows["sensor"]["score"], 0, platforms)
+            self.assertEqual(rows["privacy"]["score"], 0, platforms)
+            self.assertIn("not counted", rows["sensor"]["reason"])
+            self.assertFalse(gates["chat_test"]["value"], platforms)
+            self.assertIn("model suggested", gates["chat_test"]["reason"])
+
+    def test_text_backed_claims_still_count_alongside_model_ones(self):
+        with mock.patch.object(cardmod, "llm_json", return_value=(dict(self.OVERCLAIM), None, "fake")):
+            card = cardmod.build_card("Alert me when my kid leaves the school geofence", CFG)
+        rows, gates, _ = rubric.auto_rows(card, {"platform": "ios", "apps": [], "queries": []}, CFG, date(2026, 11, 27))
+        self.assertEqual(rows["sensor"]["score"], 2)          # location (text) + background (text: "leaves", "alert")
+        self.assertIn("camera", rows["sensor"]["reason"])     # mentioned as unconfirmed
+        self.assertTrue(gates["chat_test"]["value"])
+        self.assertFalse(card["model_only"].get("needs_background", False))
+
+    def test_switch_restores_old_behaviour(self):
+        import copy
+        cfg = copy.deepcopy(CFG)
+        cfg["models"]["model_claims_score"] = True
+        _, rows, gates = self._rows(cfg, ["ios"])
+        self.assertEqual(rows["sensor"]["score"], 3)
+        self.assertTrue(gates["chat_test"]["value"])
+
+    def test_prompt_asks_for_short_phrases(self):
+        self.assertIn("one or two words", cardmod.CARD_SYSTEM)

@@ -20,8 +20,12 @@ def render(out: dict, cfg: dict) -> str:
     lines.append(f"  keywords:      {', '.join(card['keywords']) or '(none)'}")
     caps = "; ".join(f"{c} [{', '.join(t)}]" for c, t in card["capabilities"].items()) or "none"
     lines.append(f"  capabilities:  {caps}")
-    lines.append(f"  background:    {'yes' if card['needs_background'] else 'no'}    "
-                 f"persistent data: {'yes' if card['needs_persistent_data'] else 'no'}")
+    def flag(key):
+        on = "yes" if card[key] else "no"
+        return on + (" (model)" if card.get("model_only", {}).get(key) else "")
+    lines.append(f"  background:    {flag('needs_background')}    persistent data: {flag('needs_persistent_data')}")
+    if card.get("desktop_needs"):
+        lines.append("  desktop needs: " + "; ".join(f"{d} [{', '.join(t)}]" for d, t in card["desktop_needs"].items()))
     for n in card["notes"]:
         lines.append(f"  note: {n}")
     failed_q = [q for q in scan.get("queries", []) if q["error"]]

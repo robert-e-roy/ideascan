@@ -17,6 +17,7 @@ from pathlib import Path
 
 from ideascan_core import Client, ConfigError, finalize, load_config, prepare
 from ideascan_core.appstore import parse_platforms
+from ideascan_core.rubric import is_mac_only, row_spec
 from ideascan_core.report import ledger_line, render, to_json, tsv_row
 
 HERE = Path(__file__).resolve().parent
@@ -102,7 +103,7 @@ def _ask(ctx, cfg, human, input_fn, out):
     for key, r in ctx["rows"].items():
         if r["score"] is not None or key in human["scores"]:
             continue
-        spec = rubric["rows"][key]
+        spec = row_spec(cfg, key, is_mac_only(ctx["scan"]))
         print(f"\n{spec['label']} (x{spec['weight']})\n  0 = {spec['zero']}\n  3 = {spec['three']}", file=out)
         ans = input_fn("  score 0-3, or Enter to skip: ").strip()
         if ans in ("0", "1", "2", "3"):

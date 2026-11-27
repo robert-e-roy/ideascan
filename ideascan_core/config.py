@@ -32,6 +32,11 @@ def load_config(path: Path) -> dict:
     for key, row in rub["rows"].items():
         if "weight" not in row:
             raise ConfigError(f"rubric row '{key}' has no weight")
+    for key, row in rub.get("mac_rows", {}).items():
+        if key not in rub["rows"]:
+            raise ConfigError(f"[rubric.mac_rows.{key}] names a row that is not in [rubric.rows]")
+        if "weight" in row:
+            raise ConfigError(f"[rubric.mac_rows.{key}] may not set a weight: it would change the max and the bands")
     for name in cfg["models"].get("order", []):
         if name not in cfg["models"].get("backends", {}):
             raise ConfigError(f"[models] order names '{name}' but [models.backends.{name}] is not defined")

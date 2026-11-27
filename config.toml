@@ -12,19 +12,27 @@ order = ["ollama"]
 temperature = 0.1
 timeout_s = 120
 max_chars = 6000
+# A capability, desktop need, sensitive topic or background/stored-data flag
+# that only the model claims (shown as "(model)") is a suggestion: false means
+# it is shown but scores nothing and cannot pass the Chat test until you
+# confirm it with --score / --gate. Small models over-claim (AFM ticked camera,
+# location and motion for a URL checker), so keep this false.
+model_claims_score = false
 
 [models.backends.ollama]
 kind = "ollama"
 host = "http://localhost:11434"
-model = "llama3.1:8b"
+model = "inkling-2-mini:latest"   # most faithful card in the 2026-11-27 comparison (llama3.1:8b and AFM over-claimed or mis-phrased); ~90 s per card
 
-# Apple Foundation Models through the `fm` command line tool. The argv below is
-# a PLACEHOLDER: run `fm --help` on the Mac and fix it. The tool must print one
-# JSON object on stdout. If argv contains "{prompt}" the prompt is substituted
-# there, otherwise it goes to stdin. Add "afm" to `order` to use it.
+# Apple Foundation Models through the macOS `fm` CLI (checked against
+# `fm respond --help`, 2026-11-27). The prompt goes on stdin. --greedy makes the
+# card repeatable run to run; --no-stream prints the reply once. The on-device
+# `system` model is the default; `pcc` (Private Cloud Compute) would leave the
+# Mac, so it is not used here. Use it with --backend afm, or add "afm" to `order`.
 [models.backends.afm]
 kind = "command"
-argv = ["fm"]
+model = "system"
+argv = ["fm", "respond", "--model", "system", "--no-stream", "--greedy"]
 
 # Any OpenAI-compatible server: LM Studio, llama.cpp server, mlx_lm.server, vLLM.
 [models.backends.lmstudio]
@@ -122,6 +130,16 @@ weight = 3
 zero = "None"
 three = "Needs camera, motion, location or background fusion"
 
+# On a Mac-only scan (--platform mac) the sensor row becomes this: a Mac has no
+# GPS, motion or rear camera, so its edge over a chat assistant is desktop
+# context instead. Same key, weight and sheet column, so max and bands are
+# unchanged and Mac scores compare directly with iOS ones. Scored from
+# [vocab.desktop] with the same [sensor] arithmetic.
+[rubric.mac_rows.sensor]
+label = "Desktop context need"
+zero = "None"
+three = "Watches files, runs from the menu bar, or automates other apps"
+
 [rubric.rows.repeat_use]
 label = "Repeat use"
 weight = 3
@@ -187,6 +205,14 @@ motion = ["gyro", "gyroscope", "accelerometer", "motion", "steps", "walking", "p
 audio = ["microphone", "audio", "sound", "sounds", "voice", "speech", "noise"]
 radio = ["bluetooth", "ble", "nfc", "uwb", "ultra-wideband", "satellite"]
 wearable = ["apple watch", "watch", "airpods", "heart rate", "workout"]
+
+# Mac context needs: used instead of [vocab.capabilities] when the scan includes the Mac store.
+[vocab.desktop]
+files = ["folder", "folders", "finder", "file system", "files", "downloads folder", "desktop files", "drag and drop", "pdfs", "documents"]
+always_running = ["menu bar", "menubar", "status bar", "login item", "launch at login", "always running", "runs in the background", "daemon"]
+automation = ["applescript", "shortcuts", "automate", "automates", "automation", "hotkey", "keyboard shortcut", "clipboard", "shell", "terminal"]
+app_integration = ["other apps", "across apps", "every app", "xcode", "safari", "mail app", "calendar", "notes app", "windows", "screen recording", "screenshot", "screenshots"]
+bulk_data = ["thousands", "bulk", "batch", "large files", "library", "index", "indexes", "archive"]
 
 [vocab.sensitive]
 health = ["health", "medical", "symptom", "symptoms", "medication", "sleep", "heart rate", "diagnosis"]

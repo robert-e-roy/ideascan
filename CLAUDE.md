@@ -36,11 +36,18 @@ Prototype risky part, Park) using the App Idea Scoring Rubric. Python prototype
 1. Run `make test`. 2. Add a test for the new behaviour. 3. If a rubric weight
 or band changes, change the sheet too.
 
+Mac-only scans swap the sensor row's label and anchors for `[rubric.mac_rows.sensor]`
+("Desktop context need", scored from `[vocab.desktop]`). Same key, weight and
+sheet column on purpose; `load_config` refuses a `mac_rows` weight.
+
 ## Open items
 
 1. Live App Store path verified 2026-11-27 (with Ollama `llama3.1:8b`); one real
    capture so far. Add more (an idea with paid competitors would help).
-2. `afm` backend argv is a placeholder until `fm --help` is checked.
+2. `afm` backend works (`fm respond --model system --no-stream --greedy`, checked
+   2026-11-27) but over-claims: on a URL-checking idea it ticked camera, location,
+   motion, files and always-running with no support in the text. Model-only
+   (`(model)`) claims currently score in full.
 3. Relevance is keyword overlap; consider matching on category and genre.
 4. Charts, review mining and the App Store Connect outcome loop are not built
    (ADR 0001, "Not in v1").

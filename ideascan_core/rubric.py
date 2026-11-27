@@ -35,8 +35,25 @@ def gate_keys(cfg):
     return list(cfg["rubric"]["gates"])
 
 
-def _row(cfg, key, score, source, reason, evidence=None):
-    r = cfg["rubric"]["rows"][key]
+def scan_platforms(scan: dict) -> set[str]:
+    """Stores a scan covered. Older scans only carry 'platform' ('ios' or 'ios+mac')."""
+    return set(scan.get("platforms") or str(scan.get("platform") or "ios").split("+"))
+
+
+def is_mac_only(scan: dict) -> bool:
+    return scan_platforms(scan) == {"mac"}
+
+
+def row_spec(cfg, key, mac_only=False) -> dict:
+    """The row's label and 0/3 anchors, with the Mac variant laid over it on a Mac-only scan."""
+    spec = dict(cfg["rubric"]["rows"][key])
+    if mac_only:
+        spec.update(cfg["rubric"].get("mac_rows", {}).get(key, {}))
+    return spec
+
+
+def _row(cfg, key, score, source, reason, evidence=None, mac_only=False):
+    r = row_spec(cfg, key, mac_only)
     return {"key": key, "label": r["label"], "weight": r["weight"], "score": score,
             "source": source if score is not None else "missing", "reason": reason,
             "evidence": evidence or []}
@@ -152,39 +169,90 @@ def gate_free_competitor(scan, rel, cfg):
 
 # ---- card-derived suggestions -------------------------------------------
 
-def row_sensor(card, cfg):
+MODEL_ONLY = ["(model)"]
+
+
+def _trust_model(cfg) -> bool:
+    return bool(cfg["models"].get("model_claims_score", False))
+
+
+def _split(found: dict, cfg) -> tuple[dict, list]:
+    """(counted, unconfirmed): entries backed only by the model are unconfirmed unless trusted."""
+    if _trust_model(cfg):
+        return dict(found), []
+    counted = {k: v for k, v in found.items() if v != MODEL_ONLY}
+    return counted, [k for k in found if k not in counted]
+
+
+def _flag(card, key, cfg) -> tuple[bool, bool]:
+    """(counted, unconfirmed) for needs_background / needs_persistent_data."""
+    on = bool(card.get(key))
+    model_only = on and bool(card.get("model_only", {}).get(key)) and not _trust_model(cfg)
+    return on and not model_only, model_only
+
+
+def _unconfirmed_note(items: list) -> str:
+    return f"; model also suggested {', '.join(items)} (not counted: the idea text does not say so; confirm with --score)" if items else ""
+
+
+def row_sensor(card, cfg, mac_only=False):
+    """iOS: sensors. Mac-only scan: desktop context needs, same arithmetic and weight.
+    Model-only claims are reported but not counted (see [models] model_claims_score)."""
     s = cfg["sensor"]
-    caps = list(card["capabilities"])
-    score = min(s["max"], len(caps) * s["per_capability"] + (s["background_bonus"] if card["needs_background"] else 0))
-    bits = [f"{len(caps)} capability(ies): {', '.join(caps) or 'none'}"]
-    bits.append("background operation" if card["needs_background"] else "no background operation")
-    return _row(cfg, "sensor", score, "suggested", "; ".join(bits) + " (from the idea text; confirm)",
-                [f"{c}: {', '.join(t)}" for c, t in card["capabilities"].items()])
+    found = card.get("desktop_needs", {}) if mac_only else card["capabilities"]
+    caps, unconfirmed = _split(found, cfg)
+    bg, bg_unconfirmed = _flag(card, "needs_background", cfg)
+    what = "desktop need(s)" if mac_only else "capability(ies)"
+    score = min(s["max"], len(caps) * s["per_capability"] + (s["background_bonus"] if bg else 0))
+    bits = [f"{len(caps)} {what}: {', '.join(caps) or 'none'}"]
+    bits.append("background operation" if bg else "no background operation")
+    extra = unconfirmed + (["background operation"] if bg_unconfirmed else [])
+    return _row(cfg, "sensor", score, "suggested",
+                "; ".join(bits) + " (from the idea text; confirm)" + _unconfirmed_note(extra),
+                [f"{c}: {', '.join(t)}" for c, t in caps.items()], mac_only=mac_only)
 
 
 def row_privacy(card, cfg):
     p = cfg["privacy"]
     w = p["weights"]
-    topics = list(card["sensitive_topics"])
-    score = min(p["max"], sum(w.get(t, w.get("other", 1)) for t in topics))
+    found, unconfirmed = _split(card["sensitive_topics"], cfg)
+    score = min(p["max"], sum(w.get(t, w.get("other", 1)) for t in found))
     return _row(cfg, "privacy", score, "suggested",
-                f"sensitive topic(s): {', '.join(topics) or 'none'} (from the idea text; confirm)",
-                [f"{t}: {', '.join(m)}" for t, m in card["sensitive_topics"].items()])
+                f"sensitive topic(s): {', '.join(found) or 'none'} (from the idea text; confirm)"
+                + _unconfirmed_note(unconfirmed),
+                [f"{t}: {', '.join(m)}" for t, m in found.items()])
 
 
-def gate_chat(card, cfg):
-    needs = []
-    if card["capabilities"]:
-        needs.append("sensors (" + ", ".join(card["capabilities"]) + ")")
-    if card["needs_background"]:
-        needs.append("background operation")
-    if card["needs_persistent_data"]:
-        needs.append("a persistent data store")
+def gate_chat(card, cfg, platforms=frozenset({"ios"})):
+    """Passes when the idea needs something a chat assistant lacks. Sensors count when an
+    iPhone/iPad store is in the scan; desktop needs count when the Mac store is."""
+    needs, unconfirmed = [], []
+    mobile = bool(set(platforms) & {"ios", "ipad"})
+    if mobile:
+        caps, u = _split(card["capabilities"], cfg)
+        unconfirmed += u
+        if caps:
+            needs.append("sensors (" + ", ".join(caps) + ")")
+    if "mac" in platforms:
+        desk, u = _split(card.get("desktop_needs", {}), cfg)
+        unconfirmed += u
+        if desk:
+            needs.append("desktop access (" + ", ".join(desk) + ")")
+    for key, words in (("needs_background", "background operation"), ("needs_persistent_data", "a persistent data store")):
+        on, u = _flag(card, key, cfg)
+        if on:
+            needs.append(words)
+        elif u:
+            unconfirmed.append(words)
     if needs:
         return _gate(cfg, "chat_test", True, "suggested",
                      "needs " + ", ".join(needs) + ", which a chat assistant lacks (from the idea text; confirm)")
+    lacking = "/".join(w for w, on in (("sensor", mobile), ("desktop", "mac" in platforms)) if on)
+    note = (f"; the model suggested {', '.join(unconfirmed)} but the idea text does not say so "
+            "(--gate chat_test=pass:why if it is real)") if unconfirmed else ""
     return _gate(cfg, "chat_test", False, "suggested",
-                 "no sensor, background or persistent-data need found in the idea text: a chat assistant may do it (confirm)")
+                 f"no {lacking}, background or persistent-data need found in the idea text: "
+                 "a chat assistant may do it (confirm)" + note)
 
 
 # ---- assembly ------------------------------------------------------------
@@ -195,10 +263,11 @@ def auto_rows(card, scan, cfg, as_of):
     rows = {k: _row(cfg, k, None, "missing", "give it with --score or --ask") for k in row_keys(cfg)}
     rows["open_space"] = row_open_space(scan, rel, cfg, as_of)
     rows["pricing_fit"] = row_pricing_fit(scan, rel, cfg)
-    rows["sensor"] = row_sensor(card, cfg)
+    mac_only = is_mac_only(scan)
+    rows["sensor"] = row_sensor(card, cfg, mac_only)
     rows["privacy"] = row_privacy(card, cfg)
     gates = {k: _gate(cfg, k, None, "missing", "give it with --gate, --audience or --ask") for k in gate_keys(cfg)}
-    gates["chat_test"] = gate_chat(card, cfg)
+    gates["chat_test"] = gate_chat(card, cfg, scan_platforms(scan))
     gates["free_competitor"] = gate_free_competitor(scan, rel, cfg)
     return rows, gates, rel
 
@@ -214,7 +283,8 @@ def apply_human(rows, gates, human, cfg):
         reason = text or "entered by you"
         if key == "typical_user" and val > 2 and human.get("outsiders", 0) < need:
             val, reason = 2, f"capped at 2: a 3 needs {need} outsiders who say they would pay (--outsiders)"
-        rows[key] = _row(cfg, key, val, "human", reason)
+        label = rows[key]["label"]  # keeps the Mac variant's label on a Mac-only scan
+        rows[key] = {**_row(cfg, key, val, "human", reason), "label": label}
     for key, (val, text) in human.get("gates", {}).items():
         if key not in gates:
             raise ConfigError(f"unknown gate '{key}' (gates: {', '.join(gates)})")

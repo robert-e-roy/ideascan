@@ -51,6 +51,15 @@ purchase) is counted once and tagged `[ios+mac]`; the report adds a
 Apple-silicon Macs, since they compete there too. Set a default with
 `platform = "ios,mac"` under `[scan]` in `config.toml`.
 
+On a Mac-only scan (`--platform mac`) the "Sensor or context need" row becomes
+**Desktop context need**: watching files and folders, running from the menu
+bar, automating or working across other apps, handling files in bulk
+(`[vocab.desktop]` in `config.toml`). It keeps the same weight and sheet
+column, so the max (48) and the Build/Prototype bands are unchanged and Mac
+scores compare directly with iOS ones. The Chat test counts these desktop
+needs whenever the Mac store is in the scan. A mixed `ios,mac` scan keeps the
+iPhone sensor row.
+
 Progress (each stage, each model backend tried, each App Store search with
 its app count) goes to stderr, so stdout stays just the report; `--quiet`
 turns it off. A piped idea (`cat idea.txt | ideascan.py -`) is read whole and
@@ -65,7 +74,7 @@ object wins, and each failure is reported.
 
 | kind | works with |
 |---|---|
-| `ollama` | a local or remote Ollama (default `llama3.1:8b`) |
+| `ollama` | a local or remote Ollama (default `inkling-2-mini:latest`; `--model` picks another) |
 | `openai` | any OpenAI-compatible server: LM Studio, llama.cpp, `mlx_lm.server`, vLLM |
 | `anthropic` | the Anthropic API, key read from the Keychain |
 | `command` | any program that prints one JSON object, e.g. Apple Foundation Models via `fm` |
@@ -73,6 +82,15 @@ object wins, and each failure is reported.
 Credentials live in the Keychain only (`security add-generic-password -s NAME -a "$USER" -w`).
 The `afm` backend's `argv` in `config.toml` is a **placeholder**: run `fm --help`,
 fix it, then put `"afm"` first in `order`.
+
+Anything only the model claims (a sensor, desktop need, sensitive topic, or
+background/stored-data need the idea text does not mention) shows on the card
+as `(model)` but scores nothing and cannot pass the Chat test; confirm it with
+`--score` / `--gate` if it is real. `[models] model_claims_score = true` turns
+that off. In a 2026-11-27 comparison on the same idea, `inkling-2-mini` gave
+the most faithful card; `llama3.1:8b` was close; AFM (`--backend afm`, about
+12 s) ticked nearly every capability and chose one-word search phrases, so it
+is not yet a good card writer.
 
 ## Limits worth knowing
 
