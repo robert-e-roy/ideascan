@@ -67,6 +67,41 @@ cannot be combined with `--ask`; one typed at the prompt can.
 
 Exit codes: `2` config or input error, `3` the scan returned nothing usable, `130` cancelled at the prompt.
 
+## Saving, rerunning and refining
+
+Every run is saved as a run file: the full result plus the inputs (the idea,
+your refinements, options, your scores and gates, the as-of date). By default
+it goes to `~/.ideascan/runs/` (`[runs] dir`), which is outside this repo on
+purpose because run files hold unreleased ideas. `--json FILE` picks the file
+and `--no-save` skips saving.
+
+At a terminal, the report is followed by a `refine>` prompt:
+
+    any text                  add a feature or correction to the idea
+    score KEY=N[:why]         set a row, e.g. score repeat_use=3:every passage
+    gate KEY=pass|fail[:why]  set a gate
+    keywords a, b, c          replace the search phrases
+    platform ios,mac          change the store(s)
+    remodel                   ask the model for a fresh card (slow)
+    report                    print the full report again
+
+A blank line finishes. Each change is rescored in seconds. The saved model card
+is re-merged with the new text, so there is no model call, and only new search
+phrases go to the App Store. "What changed" then lists the card, gate, row and
+decision changes, and the run file is saved again. Refinements are added to the
+idea text itself, so a refinement such as "it uses the gyro" counts as evidence
+from your own words.
+
+Later:
+
+    python3 ideascan.py --resume ~/.ideascan/runs/2026-11-27-i-want-to-mount-my-iphone.json
+    python3 ideascan.py --resume RUN.json --refine "it also logs every encounter" --score leverage=2:sailor
+
+A resumed run keeps its saved as-of date unless you pass `--as-of`. There is no
+prompt when stdin is not a terminal (pipes, `!` in Claude Code), so
+`--refine` / `--score` are the scripted way in. A run file from a newer
+ideascan is refused.
+
 ## Models
 
 `[models] order` is a fallback chain; the first backend that returns a JSON

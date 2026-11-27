@@ -230,3 +230,11 @@ journal = ["journal", "diary", "mood", "therapy", "feelings"]
 finance = ["bank", "budget", "income", "debt", "salary", "tax", "taxes"]
 children = ["child", "children", "kid", "kids", "toddler", "baby"]
 identity = ["passport", "license", "ssn", "social security", "id card"]
+
+# --------------------------------------------------------------------------
+# Saved runs (--resume, the refine prompt). Each run is saved here unless
+# --json names a file or --no-save is given. Run files hold unreleased ideas,
+# so this is outside the repo on purpose; IDEASCAN_RUNS_DIR overrides it.
+# --------------------------------------------------------------------------
+[runs]
+dir = "~/.ideascan/runs"

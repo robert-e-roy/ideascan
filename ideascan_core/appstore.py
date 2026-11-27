@@ -144,8 +144,25 @@ def parse_platforms(spec) -> list[str]:
     return out
 
 
+def _saved_results(saved: dict | None, country: str) -> dict:
+    """{(platform, term): [apps]} for every search a saved scan completed in this country."""
+    if not saved or saved.get("country") != country:
+        return {}
+    default_plat = str(saved.get("platform") or "ios").split("+")[0]
+    out = {}
+    for q in saved.get("queries", []):
+        if q.get("error") is None:
+            out[(q.get("platform") or default_plat, q["term"])] = []
+    for a in saved.get("apps", []):
+        for plat in a.get("platforms") or [default_plat]:
+            for term in a.get("found_by", []):
+                if (plat, term) in out:
+                    out[(plat, term)].append({k: v for k, v in a.items() if k not in ("found_by", "platforms", "hits")})
+    return out
+
+
 def run_scan(card: dict, cfg: dict, client: Client, as_of, *, platform=None, country=None,
-             progress=None) -> dict:
+             progress=None, reuse: dict | None = None) -> dict:
     """Search each card keyword in each store; merge and dedupe. Stops early if rate limited.
 
     `platform` is one store or several ('ios,mac'). An app found in more than one
@@ -159,12 +176,25 @@ def run_scan(card: dict, cfg: dict, client: Client, as_of, *, platform=None, cou
     terms = card["keywords"][: s["max_terms"]]
     jobs = [(p, t) for p in platforms for t in terms]
     tag = len(platforms) > 1
+    saved = _saved_results(reuse, country)
     stopped = False
     for n, (plat, term) in enumerate(jobs, 1):
         if stopped:
             break
+        if (plat, term) in saved:
+            found = saved[(plat, term)]
+            queries.append({"term": term, "platform": plat, "count": len(found), "error": None, "reused": True})
+            for a in found:
+                app = apps.setdefault(a["id"], {**a, "found_by": [], "platforms": []})
+                if term not in app["found_by"]:
+                    app["found_by"].append(term)
+                if plat not in app["platforms"]:
+                    app["platforms"].append(plat)
+            continue
         if progress:
             progress(f"  [{n}/{len(jobs)}] {plat + ' ' if tag else ''}\"{term}\"…")
+        if client is None:
+            raise ScanError("internal: a live search was needed but no client was given")
         try:
             found = client.search(term, country, plat, s["results_per_term"])
         except ScanError as e:
@@ -182,6 +212,10 @@ def run_scan(card: dict, cfg: dict, client: Client, as_of, *, platform=None, cou
                 app["found_by"].append(term)
             if plat not in app["platforms"]:
                 app["platforms"].append(plat)
+    reused = sum(1 for q in queries if q.get("reused"))
+    if progress and reused:
+        progress(f"  {reused} of {len(jobs)} searches reused from the saved scan"
+                 + ("" if reused == len(jobs) else "; the rest searched live"))
     return {"as_of": as_of.isoformat(), "country": country, "platform": "+".join(platforms),
             "platforms": platforms, "queries": queries, "apps": list(apps.values()),
             "complete": all(q["error"] is None for q in queries) and len(queries) == len(jobs)}

@@ -133,7 +133,30 @@ def build_card(idea: str, cfg: dict, *, use_llm: bool = True, keywords=None,
         elif not err:
             notes.append("model returned nothing")
     card = _assemble(idea, cfg, model_card, source, notes)
+    # Kept so a refinement can be re-merged with new text without a model call
+    # (refresh_card). It is only ever read back through _assemble, which cleans it.
+    card["model_card"] = model_card
     if keywords:
         card["keywords"] = _clean_keywords(list(keywords), cfg) or card["keywords"]
+        card["notes"].append("keywords set on the command line")
+    return card
+
+
+def refresh_card(prev: dict, idea: str, cfg: dict, keywords=None) -> dict:
+    """Rebuild the card for a refined idea WITHOUT calling the model.
+
+    The previous model answer is re-merged with the new text, so anything the
+    refinement says (a sensor, a background need) is picked up by the vocabulary,
+    while the search phrases stay the same unless `keywords` replaces them.
+    """
+    model_card = prev.get("model_card") if isinstance(prev.get("model_card"), dict) else None
+    card = _assemble(idea, cfg, model_card, prev.get("source", "heuristic"), [])
+    card["model_card"] = model_card
+    kws = _clean_keywords(list(keywords), cfg) if keywords else list(prev.get("keywords") or [])
+    if kws:
+        card["keywords"] = kws
+    if keywords:
+        card["notes"].append("keywords set by you")
+    elif "keywords set on the command line" in prev.get("notes", []):
         card["notes"].append("keywords set on the command line")
     return card

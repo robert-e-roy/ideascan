@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 ledger.jsonl
+# run files hold unreleased ideas ([runs] dir is outside the repo; this is a backstop)
+runs/
+*.run.json

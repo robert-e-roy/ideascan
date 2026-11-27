@@ -11,7 +11,7 @@ Prototype risky part, Park) using the App Idea Scoring Rubric. Python prototype
 - `ideascan_core/`: one module per job (map in its `__init__`): `config`,
   `textutil`, `llm` (backends and fallback chain), `card`, `appstore` (client and
   scan), `rubric` (gates, rows, decision), `scout` (`prepare` then `finalize`),
-  `report`.
+  `report`, `session` (run files: inputs + result, `--resume`, versioned).
 - `config.toml`: every tunable value. Rubric weights, gates and bands mirror the
   Ideas/Rubric sheet; change both together.
 - `fixtures/scan_school_geofence_live.json`: REAL capture (2026-11-27); provenance
@@ -43,6 +43,10 @@ sheet column on purpose; `load_config` refuses a `mac_rows` weight.
 The free-competitor gate has a core-job check (`[free_gate] core_job_share`): a
 strong free app fails it only if it also mentions that share of the idea's
 text-backed capability types. Ideas with no capability keep the old gate.
+
+Run files (`ideascan_core/session.py`) are a persisted shape: bump `VERSION`
+and migrate on any change. They hold unreleased ideas, so `[runs] dir` stays
+outside the repo; tests point `IDEASCAN_RUNS_DIR` at a temp dir.
 
 ## Open items
 

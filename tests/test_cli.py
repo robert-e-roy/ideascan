@@ -11,6 +11,11 @@ from unittest import mock
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+import os  # noqa: E402
+
+# Run files hold unreleased ideas; never let a test write into the real [runs] dir.
+os.environ["IDEASCAN_RUNS_DIR"] = tempfile.mkdtemp(prefix="ideascan-test-runs-")
+
 import ideascan  # noqa: E402
 
 FIX = ROOT / "fixtures" / "scan_geofence.json"
@@ -331,3 +336,148 @@ class CoreJob(unittest.TestCase):
             g = json.loads(j.read_text())["gates"]["free_competitor"]
         self.assertFalse(g["value"])
         self.assertTrue(any("BusRight" in e and "location" in e for e in g["evidence"]))
+
+
+class Sessions(unittest.TestCase):
+    """Saved runs: --resume rescoring offline, --refine, the refine prompt's commands."""
+
+    SAIL = CoreJob.SAIL
+    SAIL_KW = CoreJob.SAIL_KW
+    FIXTURE = ROOT / "fixtures" / "scan_sailboat_live.json"
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.run_file = Path(self.tmp.name) / "sail.json"
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def _first(self, idea=None):
+        code, out, err = run("--no-llm", "--keywords", self.SAIL_KW, "--scan-json", str(self.FIXTURE),
+                             "--as-of", "2026-11-27", "--json", str(self.run_file), idea or self.SAIL)
+        self.assertEqual(code, 0, err)
+        return json.loads(self.run_file.read_text())
+
+    def _no_network(self):
+        def boom(url):
+            raise AssertionError(f"resume must not search the App Store: {url}")
+        return mock.patch.object(ideascan.Client, "_fetch_live", staticmethod(boom))
+
+    def test_run_file_carries_the_inputs(self):
+        data = self._first()
+        s = data["session"]
+        self.assertEqual(s["version"], 1)
+        self.assertEqual(s["idea"], self.SAIL.strip())
+        self.assertEqual(s["as_of"], "2026-11-27")
+        self.assertEqual(s["options"]["keywords"], self.SAIL_KW.split(", "))
+        self.assertIn("card", data)
+        self.assertIn("scan", data)
+
+    def test_resume_gives_the_same_result_without_network(self):
+        first = self._first()
+        with self._no_network():
+            code, _, err = run("--resume", str(self.run_file))
+        self.assertEqual(code, 0, err)
+        again = json.loads(self.run_file.read_text())
+        self.assertEqual({k: r["score"] for k, r in again["rows"].items()},
+                         {k: r["score"] for k, r in first["rows"].items()})
+        self.assertEqual(again["result"], first["result"])
+        self.assertIn("saved scan", err)
+
+    def test_refine_text_reaches_the_vocabulary(self):
+        # Start from a version that never says how it sees, then add the gyro and camera.
+        first = self._first("Warn me via my iWatch of any right of way issues on my sailboat")
+        self.assertLess(first["rows"]["sensor"]["score"], 3)
+        with self._no_network():
+            code, _, err = run("--resume", str(self.run_file), "--refine",
+                               "it uses the camera to spot nav lights and the gyro to compensate for rolling")
+        self.assertEqual(code, 0, err)
+        again = json.loads(self.run_file.read_text())
+        self.assertEqual(again["rows"]["sensor"]["score"], 3)
+        self.assertEqual(len(again["session"]["refinements"]), 1)
+        self.assertIn("gyro", again["card"]["idea"])
+
+    def test_prompt_commands(self):
+        from ideascan_core import load_config
+        cfg = load_config(ROOT / "config.toml")
+        session = json.loads(json.dumps(self._first()["session"]))
+        self.assertEqual(ideascan.apply_command("score repeat_use=3:every passage", session, cfg), "rerun")
+        self.assertEqual(session["human"]["scores"]["repeat_use"], [3, "every passage"])
+        self.assertEqual(ideascan.apply_command("gate paying_audience=pass:cruising forums", session, cfg), "rerun")
+        self.assertEqual(session["human"]["gates"]["paying_audience"], [True, "cruising forums"])
+        self.assertEqual(ideascan.apply_command("keywords collision alarm, night watch", session, cfg), "rerun")
+        self.assertEqual(session["options"]["keywords"], ["collision alarm", "night watch"])
+        self.assertEqual(ideascan.apply_command("platform ios,mac", session, cfg), "rerun")
+        self.assertEqual(ideascan.apply_command("also logs every encounter", session, cfg), "rerun")
+        self.assertEqual(session["refinements"][-1]["text"], "also logs every encounter")
+        for line, want in (("", "done"), ("done", "done"), ("report", "report"), ("help", "help"),
+                           ("remodel", "remodel")):
+            self.assertEqual(ideascan.apply_command(line, session, cfg), want)
+        with self.assertRaises(ideascan.ConfigError):
+            ideascan.apply_command("score bogus=2", session, cfg)
+        with self.assertRaises(ideascan.ConfigError):
+            ideascan.apply_command("platform android", session, cfg)
+
+    def test_refine_loop_rescans_only_new_phrases_and_reports_changes(self):
+        from ideascan_core import load_config
+        cfg = load_config(ROOT / "config.toml")
+        first = self._first()
+        session = first["session"]
+        prev = {"card": first["card"], "scan": first["scan"], "rows": first["rows"], "gates": first["gates"],
+                "result": first["result"]}
+        searched = []
+        def fake_search(self, term, country, platform, limit):
+            searched.append(term)
+            return []
+        lines = iter(["score repeat_use=3:every passage", "keywords sailing, collision alarm", ""])
+        err = io.StringIO()
+        with mock.patch.object(ideascan.Client, "search", fake_search):
+            out = ideascan.refine_loop(cfg, session, prev, save_to=self.run_file, refresh=False,
+                                       say=lambda m: None, input_fn=lambda p="": next(lines), err=err)
+        self.assertEqual(searched, ["collision alarm"])              # "sailing" came from the saved scan
+        self.assertEqual(out["rows"]["repeat_use"]["score"], 3)
+        self.assertIn("Repeat use", err.getvalue())
+        self.assertIn("-> 3 (human)", err.getvalue())
+        self.assertIn("search phrases: sailing, collision alarm", err.getvalue())
+        saved = json.loads(self.run_file.read_text())
+        self.assertEqual([h["change"] for h in saved["session"]["history"]][-2:],
+                         ["score repeat_use=3:every passage", "keywords sailing, collision alarm"])
+
+    def test_change_summary_shows_card_and_source_changes(self):
+        first = self._first()
+        before = {k: first[k] for k in ("card", "rows", "gates", "result")}
+        after = json.loads(json.dumps(before))
+        after["card"]["needs_persistent_data"] = True
+        after["gates"]["free_competitor"]["source"] = "human"
+        text = "\n".join(ideascan.summarize_change(before, after))
+        self.assertIn("card stored data: no -> yes", text)
+        self.assertIn("PASS (auto) -> PASS (human)", text)
+
+    def test_no_prompt_without_a_terminal(self):
+        def never(prompt=""):
+            raise AssertionError("must not prompt when stdin is not a terminal")
+        with mock.patch("builtins.input", never):
+            code, _, _ = run(*BASE, IDEA)          # test stdin is not a TTY
+        self.assertEqual(code, 0)
+
+    def test_newer_run_file_is_refused(self):
+        data = self._first()
+        data["session"]["version"] = 2
+        self.run_file.write_text(json.dumps(data))
+        code, _, err = run("--resume", str(self.run_file))
+        self.assertEqual(code, 2)
+        self.assertIn("newer ideascan", err)
+
+    def test_plain_result_json_is_not_a_run_file(self):
+        self.run_file.write_text(json.dumps({"card": {}, "scan": {}}))
+        code, _, err = run("--resume", str(self.run_file))
+        self.assertEqual(code, 2)
+        self.assertIn("not an ideascan run file", err)
+
+    def test_runs_are_saved_by_default_outside_the_repo(self):
+        code, _, err = run(*BASE, IDEA)
+        self.assertEqual(code, 0)
+        saved = [p for p in Path(os.environ["IDEASCAN_RUNS_DIR"]).glob("*.json")]
+        self.assertTrue(saved)
+        self.assertFalse(any(ROOT in p.parents for p in saved))
+        self.assertIn("--resume", err)
