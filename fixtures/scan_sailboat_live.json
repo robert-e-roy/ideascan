@@ -1,0 +1,2470 @@
+{
+  "as_of": "2026-11-27",
+  "country": "us",
+  "platform": "ios",
+  "platforms": [
+    "ios"
+  ],
+  "queries": [
+    {
+      "term": "sailing",
+      "platform": "ios",
+      "count": 24,
+      "error": null
+    },
+    {
+      "term": "boat navigation",
+      "platform": "ios",
+      "count": 24,
+      "error": null
+    },
+    {
+      "term": "nav lights",
+      "platform": "ios",
+      "count": 25,
+      "error": null
+    },
+    {
+      "term": "right of way",
+      "platform": "ios",
+      "count": 19,
+      "error": null
+    },
+    {
+      "term": "sailboat",
+      "platform": "ios",
+      "count": 23,
+      "error": null
+    },
+    {
+      "term": "marine safety",
+      "platform": "ios",
+      "count": 20,
+      "error": null
+    }
+  ],
+  "apps": [
+    {
+      "id": 1182301199,
+      "name": "Inshore by Virtual Regatta",
+      "seller": "Virtual Regatta",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.09471,
+      "ratings": 739,
+      "released": "2017-04-05",
+      "updated": "2026-08-31",
+      "url": "https://apps.apple.com/us/app/inshore-by-virtual-regatta/id1182301199?uo=4",
+      "description": "Your fleet of inshore yachts includes ultra-fast foiling catamarans, dinghies or cutting-edge monohulls. The short format of racing is identical to the one used for real life competitions, such as the America\u2019s Cup and the Star Sailors League, with a unique virtual umpire who applies the official rules of sailing.\n\nUpgrade your boats with the points earned in each regatta, and compete for the official virtual sailing world champion title, awarded by the World Sailing Association.\n\nVirtual Regatta Inshore: the best online sailing simulation since Virtual Skipper!\n\nTHE VIRTUAL REGATTA COMMUNITY\n",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6464166885,
+      "name": "SailSim - Sailing Simulator",
+      "seller": "Dimitris Rouslan Zavorotnitsienko",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 3.30435,
+      "ratings": 23,
+      "released": "2023-09-08",
+      "updated": "2026-10-05",
+      "url": "https://apps.apple.com/us/app/sailsim-sailing-simulator/id6464166885?uo=4",
+      "description": "As a Live-Aboard I wanted to create something anyone could use for learning, as well as for those rainy days when going out to sea is difficult but you still want to sail.\nThe sailing simulator was created to provide sailing knowledge in a fun and intuitive way. The main goal is to have fun and learn something along the way. Hopefully that goal is being achieved with every update i make to the simulator.\n\n* Play with others in a Multi-Player session\n* Collect Stats and share them with others\n* Test your self through Exams\n* Try out different sailing vessels\n* Learn different parts of a sailboa",
+      "found_by": [
+        "sailing",
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1109489005,
+      "name": "ASA's Sailing Challenge",
+      "seller": "American Sailing Association",
+      "genre": "Education",
+      "price": 3.99,
+      "rating": 4.80439,
+      "ratings": 2960,
+      "released": "2016-07-30",
+      "updated": "2023-01-09",
+      "url": "https://apps.apple.com/us/app/asas-sailing-challenge/id1109489005?uo=4",
+      "description": "ASA\u2019s Sailing Challenge (for iPhone/iPad) includes six fun, easy-to-use modules that unlock the mysteries of sailing. Learn Points of Sail, Apparent Wind, Sail Trim, Tacking and Jibing, Rules of the Road, and Docking. Then, put it all together when you sail around a course against the clock in the Sailing module.\n\nSailing Challenge combines the most innovative thinking in the digital education field with ASA\u2019s experience in teaching sailing to create a game that lets players climb aboard, take control of the tiller in one hand and the mainsheet in the other, and sail off on a virtual sea of fu",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1375493049,
+      "name": "Sailing Term",
+      "seller": "Orendasoft Ltd.",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.60494,
+      "ratings": 81,
+      "released": "2018-05-05",
+      "updated": "2026-11-16",
+      "url": "https://apps.apple.com/us/app/sailing-term/id1375493049?uo=4",
+      "description": "Welcome to Sailing Terms!\n\nExpand your nautical vocabulary and improve your sailing knowledge with an easy-to-use reference guide.\n\n\u2022 100+ sailing terms with detailed definitions\n\u2022 Daily Word of the Day to help you learn new terms\n\u2022 Powerful search and easy browsing\n\u2022 Interactive quizzes to test and reinforce your knowledge\n\nWhether you\u2019re a beginner sailor, a sailing enthusiast, or an experienced mariner, Sailing Terms helps you learn and remember essential nautical terminology.",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6824698300,
+      "name": "Tiller and Sheet: Sailing Game",
+      "seller": "DIMITRY BRAZNICHENKO",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-11-11",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/tiller-and-sheet-sailing-game/id6824698300?uo=4",
+      "description": "Sail a dinghy the way it's really sailed: one hand on the tiller, one on the mainsheet. Then earn your way up to keelboats, ten-crew racers and a foiling catamaran.\n\nYou steer with the tiller under your right thumb and trim with the sheet under your left. Ease too far and you're luffing, haul too hard and you stall. The boat answers like a boat, because underneath is a full sailing simulation.\n\nTHE WIND AND THE WATER ARE REAL\n\u2022 Puffs and lulls march down the course; dark patches on the water are pressure, so sail to them.\n\u2022 The breeze shifts, and the boats around you steal your wind.\n\u2022 The sea",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6828646894,
+      "name": "SailReady: Learn to Sail",
+      "seller": "rongpeng yang",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 1,
+      "released": "2026-11-10",
+      "updated": "2026-11-17",
+      "url": "https://apps.apple.com/us/app/sailready-learn-to-sail/id6828646894?uo=4",
+      "description": "Learn with Tilly the sea otter, your sailing companion, from your first day aboard to ocean passages, in Chinese and English.\n\n\u2022 A full sailing curriculum: 189 original lessons in 11 modules, from Keelboat Sailing and Coastal Cruising to Coastal and Celestial Navigation, Offshore Passagemaking, Cruising Catamarans and Docking.\n\u2022 Every lesson starts with a real-world scenario, explains the principle, walks through the steps, flags common mistakes and ends with five practice questions.\n\u2022 Original diagrams and worked examples for chartwork, tides, apparent wind, sight reduction and passage planni",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 997079492,
+      "name": "Windy.app \u2014 Wind, Tides, Radar",
+      "seller": "Windy Weather World Inc",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.68994,
+      "ratings": 73444,
+      "released": "2015-06-26",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/windy-app-wind-tides-radar/id997079492?uo=4",
+      "description": "Windy.app - wind, waves and weather forecast app for surfers, kitesurfers, windsurfers, sailors, fishermen and other wind sports. \n\nFEATURES:\n\u2022  Wind report, forecast and statistics: wind map, accurate wind compass, wind meter, wind gusts and wind directions. It\u2019s very useful for extreme wind sports.\n\u2022  Wind alert: Set up windalert and be aware of wind, storm and tornado warning via push-notifications\n\u2022  Weather history (archive) for 2012-2024: view wind data, temperature (day and night) and atmospheric pressure. Weather archive will help you to choose the best month for travel to the spot.\n\u2022 ",
+      "found_by": [
+        "sailing",
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 555309964,
+      "name": "SailFlow: Sailing Forecasts",
+      "seller": "WeatherFlow",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.74224,
+      "ratings": 5893,
+      "released": "2012-10-18",
+      "updated": "2026-11-17",
+      "url": "https://apps.apple.com/us/app/sailflow-sailing-forecasts/id555309964?uo=4",
+      "description": "Whether you\u2019re racing, cruising, day sailing, you need precise sailing forecasts and real-time wind. SailFlow delivers both.\n\nPowered by 90,000+ exclusive Tempest Weather Stations and 150,000+ total sources, SailFlow\u2019s weather and wind app delivers unmatched accuracy. With stations on buoys, piers, and key waterfront locations, you get real conditions exactly where you sail.\n\nPlan with confidence using our Tempest Rapid Refresh Model combined with government data to deliver industry-leading Nearcast AI predictions. Then go deeper with radar, high-resolution forecast maps, and fully customizabl",
+      "found_by": [
+        "sailing",
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6467118449,
+      "name": "Easy Sail Trim",
+      "seller": "AT-PT Korlatolt Felelossegu Tarsasag",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 2,
+      "released": "2023-11-22",
+      "updated": "2023-11-27",
+      "url": "https://apps.apple.com/us/app/easy-sail-trim/id6467118449?uo=4",
+      "description": "Optimize your on-water experience with our app designed to make sailing faster and safer. Master the art of sail trim to enhance speed and balance effortlessly!\n\n\nKey Features:\n\n1. Trimming:\nBoost your speed using our 3D tool, unraveling how different parts work together for optimal performance.\n\n\n2. Quick Fix:\nEncounter unexpected issues on the water? No worries. Use 'Quick Fix' to identify and address problems instantly, from luffing telltales to weather helm or excessive force on the tiller or wheel.\n\n\n3. Boat Parts:\nEasily navigate your boat's components with our user-friendly illustration",
+      "found_by": [
+        "sailing",
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6807619033,
+      "name": "Pocket Sail",
+      "seller": "Natsuki Matsuura",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-09-04",
+      "updated": "2026-10-23",
+      "url": "https://apps.apple.com/us/app/pocket-sail/id6807619033?uo=4",
+      "description": "Pocket Sail is a simulator that puts the experience of yacht sailing in the palm of your hand.\nIt's designed to help beginners learn the fundamentals\u2014and it works even better alongside a coach or an experienced sailor.\nWind direction and its relationship with the telltales, wind indicator, and sail; the heel of the boat; tacking and gybing\u2014practice the sensations of real dinghy sailing anytime, anywhere.\n\nFeatures\n- Realistic sailing physics with telltales and a wind indicator\n- Master boat handling by tacking and gybing again and again\n- Record your run as a \"ghost\" and race it on your next l",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1518463184,
+      "name": "Rules of Sailing Tips 2.0",
+      "seller": "Paul Gerbecks",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2020-06-15",
+      "updated": "2020-06-25",
+      "url": "https://apps.apple.com/us/app/rules-of-sailing-tips-2-0/id1518463184?uo=4",
+      "description": "Whether rookie or experienced regatta sailor, everyone interested in the sport of sailing can find a selection of the four most important tips needed to steer your boat with the \"Right of Way\" against other boats powered by the wind. It is always good to know the rules a little better than the boats around you, and these video clips will help give you that advantage. The animations are presented as video clips, and comments can be printed out (pdf) as an extension to the tips and their simulated scenes, which you should watch on your iPhone or iPad. After downloading them, you can use the tips",
+      "found_by": [
+        "sailing",
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1210410671,
+      "name": "BoatUS - Boat Weather & Tides",
+      "seller": "Boat America Corporation",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.78536,
+      "ratings": 58474,
+      "released": "2017-03-07",
+      "updated": "2026-11-13",
+      "url": "https://apps.apple.com/us/app/boatus-boat-weather-tides/id1210410671?uo=4",
+      "description": "Join over 600,000 satisfied boaters that don't leave shore without BoatUS every time they're on the water.\n\nThe FREE BoatUS app has more than 7000 four star reviews. Download today.\n\nFeatures include:\n\n# 24/7 towing assistance\n\u2022 TowBoatUS is the nation\u2019s largest network of on-water towers with more than 300 ports nationwide.\n\u2022 Just tap Request A Tow to connect to our dispatch center 24/7.\n\u2022 When you use the app to call for a tow on the water or road, we\u2019ll know your location - thanks to your phone\u2019s GPS \u2013 and dispatch assistance to you quickly.\n\n# Boating forecasts\n\u2022 Check the current tides, w",
+      "found_by": [
+        "sailing",
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1558329291,
+      "name": "Sailing Coach",
+      "seller": "Zebra Crossing Ltd",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 3.0,
+      "ratings": 2,
+      "released": "2021-03-15",
+      "updated": "2021-04-05",
+      "url": "https://apps.apple.com/us/app/sailing-coach/id1558329291?uo=4",
+      "description": "There are times when you just need a small yacht in your hand, whether you're trying to explain the America's Cup to a non-sailor, teaching your own young sailor, discussing the rules with your crew, or talking to your team about mark traps. Use the app on one phone to talk about port and starboard, tacking, gybing, and reaching. Use the app on two phones by setting the wind direction for both and you're all set to discuss right of way, proper course, and mark roundings. Use 6 phones and you can strategise for team sailing. Once you've set the wind direction the wind indicator will track it fo",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 477048487,
+      "name": "PredictWind \u2014 Marine Forecasts",
+      "seller": "PredictWind Limited",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.79645,
+      "ratings": 32921,
+      "released": "2012-01-03",
+      "updated": "2026-11-22",
+      "url": "https://apps.apple.com/us/app/predictwind-marine-forecasts/id477048487?uo=4",
+      "description": "Official weather supplier to the 37th America's Cup and The Ocean Race. Founded by Olympian and two-time America's Cup winner Jon Bilger, and used by over 2 million sailors, cruisers, fishers, boaters, paddlers, wingfoilers and kiters.\n\nFree wind, wave, tide, current and rain forecasts for anywhere on the water, from your home harbour to the middle of an ocean.\n\nFORECASTS YOU CAN CROSS-CHECK\nCompare the world's top-ranking models side by side: ECMWF, AIFS, ICON, UKMO and GFS, plus our own PWAi, PWG and PWE. Add high-resolution regional models such as HRRR, RRFS, AROME, ICON D2, UKMO 2K and our",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 387893495,
+      "name": "Virtual Regatta",
+      "seller": "Virtual Regatta",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.2618,
+      "ratings": 783,
+      "released": "2010-10-29",
+      "updated": "2026-09-28",
+      "url": "https://apps.apple.com/us/app/virtual-regatta/id387893495?uo=4",
+      "description": "WHAT IS VIRTUAL REGATTA ?\nVirtual Regatta is a free sailing game, an offshore racing simulation. Virtual Regatta is not like simple sailing games, by playing Virtual Regatta you become the skipper of your boat/sailboat against the \"winds of the globes\".\nRace against hundreds of thousands of rivals in real time and compete against Vend\u00e9e Globe skippers like J\u00e9r\u00e9mie Beyou, Sam Davies and Alex Thomson from your computer, smartphone or tablet.\n\n\nENDLESS POSSIBILITIES ON VIRTUAL REGATTA!\nAn incomparable fleet of sailing boats: you will have more choice than in a boat rental! Indeed Virtual Regatta ",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1552752200,
+      "name": "SailFreeGPS",
+      "seller": "Frederic BRO",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.25,
+      "ratings": 12,
+      "released": "2021-02-10",
+      "updated": "2026-10-20",
+      "url": "https://apps.apple.com/us/app/sailfreegps/id1552752200?uo=4",
+      "description": "Hello,\n\n* SailFreeGPS displays current location, course (COG), speed (SOG), max speed, Trip distance, speed average and magnetic compass.\n* SailFreeGPS displays COG and SOG history (6h) to help you to see trim effect on your sails.\n* SailFreeGPS filters GPS information for more accuracy (average of an amount of last measures you can set).\n* SailFreeGPS can share your position, COG, SOG to your friends.\n* SailFreeGPS helps you during Man OverBoard maneuver (MOB). It stores the location and lead you to it.\n* SailFreeGPS displays your track on google map (48h).\n* SailFreeGPS helps you during Rega",
+      "found_by": [
+        "sailing",
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6741688974,
+      "name": "Dinghy Sailing",
+      "seller": "Gordon Aspin",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 1,
+      "released": "2025-02-10",
+      "updated": "2025-11-19",
+      "url": "https://apps.apple.com/us/app/dinghy-sailing/id6741688974?uo=4",
+      "description": "Dinghy Sailing is a useful tool for sailors. It can replace expensive digital instruments. Mount your iPad or iPhone to your vessel in a vertical position (either landscape or portrait). Dinghy Sailing displays up to eight instruments. Use the tabs to select the race timer, flags and instrument editor. You can enable/disable each instrument and drag to rearrange the order of the instruments on display.",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6793903529,
+      "name": "Upwind - Sailing Tracker",
+      "seller": "Vincenzo Risi",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-08-06",
+      "updated": "2026-10-29",
+      "url": "https://apps.apple.com/us/app/upwind-sailing-tracker/id6793903529?uo=4",
+      "description": "Upwind is a sailing tracker for Apple Watch, iPhone and iPad: live speed, course and manoeuvres, and every outing recorded with a speed-colored track. Free, with no accounts and no ads.\n\nINSTRUMENTS\n- SOG (speed over ground) in knots, big and readable at a glance\n- COG (course over ground) written on a compass ribbon\n- Six live values: COG, distance, average, MAX 10s, manoeuvres and peak\n- MAX 10s: the best 10-second average, so a wave or a GPS glitch can't inflate it\n- Tacks and gybes counted while you sail\n- Speed chart of the whole outing, with time and speed axes\n- Instruments or Map view ",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1244722434,
+      "name": "Yacht Racing Game",
+      "seller": "Shota Utsumi",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.37113,
+      "ratings": 97,
+      "released": "2017-06-14",
+      "updated": "2026-10-22",
+      "url": "https://apps.apple.com/us/app/yacht-racing-game/id1244722434?uo=4",
+      "description": "I made this game for all sailors.\nEasy way to control. Tap to tack, long-press to change the direction to where you want to go. That's it.\n\nYou can change the setting of environment and boats as you need.\n\nThis game can be helpful for beginners who will start yacht racing.\n\n\u3010About Sailing\u3011\n-Sailing is a sport advances by wind power.\n-When a yacht is travelling upwind by 45 degrees, it is sailing \u201dclose-hauled\u201d.\n-When a yacht is travelling diagonally to the left towards upwind, it is sailing \u201dstarboard\u201d.\n-When a yacht is travelling diagonally to the right towards upwind, it is sailing \u201dport\u201d.\n-",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1122445520,
+      "name": "Dock your Boat 3D",
+      "seller": "Klaus P Kobald Gmbh",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 4.61428,
+      "ratings": 560,
+      "released": "2019-02-11",
+      "updated": "2026-07-27",
+      "url": "https://apps.apple.com/us/app/dock-your-boat-3d/id1122445520?uo=4",
+      "description": "This completely redesigned 3D Version of the famous App \"Dock Your Boat\" offers even greater enjoyment of training because of its advanced user-friendly functions and beautiful artwork. The developers are passionate skippers by themselves and bring their sailing experience into the game.  \n\nThe basic concept behind Dock your Boat 3D is the same as for the first 2D Version: The boat and harbour-simulator for docking and undocking under engine helps the skipper to improve her/his skills in safe manoeuvring of yachts in different environments. It also allows to handle lines, fenders and anchor. T",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6793696942,
+      "name": "SailStats",
+      "seller": "Internet Marketing Solutions Limited",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-08-21",
+      "updated": "2026-11-15",
+      "url": "https://apps.apple.com/us/app/sailstats/id6793696942?uo=4",
+      "description": "SailStats turns your iPhone into a customisable sailing instrument display, race start-line tool, session recorder and powerful sailing replay and analysis app.\n\nUse SailStats with nothing more than your iPhone\u2019s GPS, or connect it to your boat\u2019s instruments for a much richer picture of every sail.\n\nWith a compatible NMEA 0183 Wi-Fi source \u2014 including supported B&G, Simrad and Lowrance chartplotters, or an NMEA Wi-Fi gateway \u2014 SailStats can display and record wind, heading, boat speed, depth and other onboard data alongside your GPS track.\n\nRACE START\n\nGet the information you need to plan and ",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 488657001,
+      "name": "Sailing Quiz HD",
+      "seller": "Nautica SIA",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.54545,
+      "ratings": 11,
+      "released": "2011-12-16",
+      "updated": "2024-01-08",
+      "url": "https://apps.apple.com/us/app/sailing-quiz-hd/id488657001?uo=4",
+      "description": "Sailing Quiz HD by Nautica SIA is the perfect app for sailors, yachters, and boaters who want to brush up on their chartwork, safety, buoyage, light's and shapes, sound signals, meteorology, GMDSS, and anchoring skills. With interactive lessons and quizzes, this app is a great tool for sailing education, whether you're a beginner or an experienced sailor.\n\nWith more than 10 years of sailing education and a plethora of new captains, miles, and waves, Sailing Quiz HD has established itself as the go-to app for sailing education. It's an interactive learning tool for seamen, sailing, and motorboa",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1536827107,
+      "name": "US Sailing Racing Rules",
+      "seller": "US SAILING",
+      "genre": "Reference",
+      "price": 0.0,
+      "rating": 3.89655,
+      "ratings": 29,
+      "released": "2020-12-24",
+      "updated": "2025-04-29",
+      "url": "https://apps.apple.com/us/app/us-sailing-racing-rules/id1536827107?uo=4",
+      "description": "When it comes to The Racing Rules of Sailing, US Sailing makes the rules available whenever and wherever you want. Our premier product, the Racing Rules App, ensures that you have access to the rules at all times. US Sailing has expanded the menu of App features to streamline your overall experience. This NEW App provides you with optimized and searchable access to the rules and media resources to help you reference them in real-time. You can submit a protest or request redress right from your device, draw and submit animated protest diagrams with the Whiteboard feature, and much more using th",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1536527598,
+      "name": "2Sail Sailing Simulator",
+      "seller": "Pro People Pty Limited",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 4.2,
+      "ratings": 35,
+      "released": "2020-12-17",
+      "updated": "2026-10-02",
+      "url": "https://apps.apple.com/us/app/2sail-sailing-simulator/id1536527598?uo=4",
+      "description": "Sailing simulator you really sail, multiple controls to master.\nPowerful coaching SIM game for sailors and non-sailors.\n50 years of coaching squished into key lessons to learn & go faster\nPlay as a guest, no login required.\n\nOptional donation to support ongoing development of app, keeping it free for all and with no adverts.\nThe entire app, all controls and all levels are available at no cost, with no purchase or extra purchase.\n\nNow with multiple boats and sails\nTime Trials to test & build your skills\n\nModules include:\nLearn to Sail, points of sail, leaving and returning to shore, going faste",
+      "found_by": [
+        "sailing"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 919552329,
+      "name": "Aqua Map Boating",
+      "seller": "GEC s.r.l.",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.72203,
+      "ratings": 13919,
+      "released": "2014-10-15",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/aqua-map-boating/id919552329?uo=4",
+      "description": "Free 14-day trial for all subscriptions\n\u00a0\nAqua Map offers weekly updated OFFICIAL NAUTICAL CHARTS (NOAA) for marine navigation. Purchase a chart subscription for the area of your interest, download the map areas for offline use, and connect your onboard instruments for a complete experience.\n\n\u25cf BASIC FEATURES\n- Switch between manual and auto route planning modes\n- Record your GPS tracks\n- Store and share your navigation data (markers, routes, and recorded tracks)\n- Display tides and currents predictions and simulations\n- Increase your safety with Anchor Alarm\n- Enable Live Sharing to interact ",
+      "found_by": [
+        "boat navigation",
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 744920098,
+      "name": "Navionics\u00ae Boating",
+      "seller": "Garmin International",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 2.85654,
+      "ratings": 2363,
+      "released": "2014-01-02",
+      "updated": "2026-10-27",
+      "url": "https://apps.apple.com/us/app/navionics-boating/id744920098?uo=4",
+      "description": "Get up-to-date, detailed charts you can use offline plus a boatload of features on your mobile device, so they\u2019re on hand wherever you go. The Boating app is a must-have for cruising, fishing, sailing, diving and all your activities on the water. Try it free for a limited time. To continue using charts and advanced features, you can purchase a yearly auto-renewable subscription*.\n\nA COMPLETE PACKAGE\n\u2022 INTERNATIONALLY RENOWNED NAVIONICS\u00ae CHARTS: Use them offline along with multiple overlays, so you can be more aware of what\u2019s above and below the water. \n- NAUTICAL CHART: Use this premier marine",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1241140495,
+      "name": "Wavve Boating: GPS, Map, Chart",
+      "seller": "Wavve Boating Inc",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.74702,
+      "ratings": 6704,
+      "released": "2017-08-12",
+      "updated": "2026-11-18",
+      "url": "https://apps.apple.com/us/app/wavve-boating-gps-map-chart/id1241140495?uo=4",
+      "description": "Ever have a stressful day navigating on the water? Wanted to know more about the conditions you are about to head into? Are you looking for exciting places to explore, the best place to refuel, or just trying to meet up with a friend?\n\nWavve Boating takes a new spin on traditional boating navigation by bringing detailed nautical charts, tide predictions, weather forecasts, and more in one easy-to-use tool. Join a fast-growing community of boaters building a network of marine knowledge that everyone can enjoy.\n\nWith Wavve Boating you get:\n\n- Simple and Seamless Marine GPS Navigation -\nPut away ",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1479182650,
+      "name": "Savvy Navvy: Boat Navigation",
+      "seller": "SAVVY NAVVY LTD",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.6736,
+      "ratings": 8511,
+      "released": "2019-09-25",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/savvy-navvy-boat-navigation/id1479182650?uo=4",
+      "description": "Savvy Navvy: Your All-in-One Marine Navigation App\n\nSavvy Navvy is the ultimate marine navigation tool that simplifies charts, weather forecasts, tides, GPS tracking, and route planning\u2014right in the palm of your hand. Whether you're out sailing, fishing, or cruising, we take the stress out of navigation, so you can enjoy your time on the water.\n\nFrom smart routing to real-time GPS positioning and marine weather forecasts, savvy navvy helps you make safer, smarter decisions on the go. Navigate confidently, with up-to-date weather, tide information, and AIS data that keeps you clear of other ves",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1463869636,
+      "name": "Argo Navigation: Boat GPS, Map",
+      "seller": "ARGO TECHNOLOGIES, LLC",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.89804,
+      "ratings": 6218,
+      "released": "2019-09-09",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/argo-navigation-boat-gps-map/id1463869636?uo=4",
+      "description": "Argo is a boat navigation app you can actually use for free. Not a trial. You get NOAA charts and U.S. Army Corps of Engineers depth surveys for US waters, 500,000+ marinas, anchorages and fuel docks, hazards reported by other boaters, and routes you plot yourself, with ETA and fuel use.\n\nOn your first trip, open the map to see how deep it is and read what other boaters say about the anchorage before you drop the hook. A hundred trips in, you're checking how old the Army Corps survey is before you run a shoaling inlet, or laying out a few route options and picking one underway.\n\nThink of Argo ",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 994992062,
+      "name": "i-Boating: Marine Charts & Gps",
+      "seller": "Bist LLC",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.50676,
+      "ratings": 15005,
+      "released": "2015-05-30",
+      "updated": "2026-09-28",
+      "url": "https://apps.apple.com/us/app/i-boating-marine-charts-gps/id994992062?uo=4",
+      "description": "This App offers access to Marine Charts for USA,Canada,UK/Ireland,Germany,Netherlands/Holland &\nEurope Rivers (Danube,Drava,Rhein etc). Coverage includes NOAA marine vector\ncharts,freshwater lake maps,USACE inland river maps (HD/1ft/3ft bathymetry\nincluded where available),charts derived from UKHO & CHS data. First marine GPS app to have route assistance with Voice Prompts for marine navigation. You can create new boating routes or import existing GPX/KML routes. It supports Nautical Charts course up orientation. Includes Tide & Currents prediction.\n\n\u25baFEATURES\n\u221a  Beautiful & detailed Hardware/",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 286616280,
+      "name": "iNavX: Marine Navigation",
+      "seller": "NavX Studios LLC",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.75971,
+      "ratings": 21869,
+      "released": "2019-02-12",
+      "updated": "2026-08-18",
+      "url": "https://apps.apple.com/us/app/inavx-marine-navigation/id286616280?uo=4",
+      "description": "Marine navigation is made easy with iNavX - the world's #1 handheld Chartplotter. Access marine charts, maps, weather, AIS and more!\n\niNavX is the only app to give you complete worldwide chart coverage, from all your favorite charts providers, including the ALL NEW iNavX Professional+ Chart series! Fully enabled with one-touch access, iNavX gives users access to the broadest set of marine charts and maps from multiple providers including:\n\n\u2022 iNavX Professional+ Charts\n\u2022 Blue Latitude\n\u2022 CHS\n\u2022 Explorer \n\u2022 Theyr Weather \n\u2022 Waterway Guide\n\u2022 \u2026 and more\n\nHow does iNavX take handheld marine navigatio",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1463931486,
+      "name": "Lowrance: app for anglers",
+      "seller": "Navico Norway AS",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.55478,
+      "ratings": 2893,
+      "released": "2019-10-17",
+      "updated": "2026-06-17",
+      "url": "https://apps.apple.com/us/app/lowrance-app-for-anglers/id1463931486?uo=4",
+      "description": "THE PERFECT FISHING COMPANION\n \nWith all the latest and most detailed maps from C-MAP\u00ae, the Lowrance App gives you the most accurate charting direct to your mobile device. Now you can manage your favorite waypoints, discover new fishing spots, and plan your next trip with ease. Simply step on-board, sync your data with your Lowrance devices, and spend more time doing what you love \u2013 catching fish and logging your favorite spots for future trips.\n \nMANAGE YOUR WAYPOINTS\n- Create, store, edit and share your waypoints and fishing spots anytime, anywhere\n- Explore new waters and plan great fishing",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1576810092,
+      "name": "Boat Route",
+      "seller": "Manolescu Sebastian",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2021-07-18",
+      "updated": "2026-07-30",
+      "url": "https://apps.apple.com/us/app/boat-route/id1576810092?uo=4",
+      "description": "Navigate your adventure on the water.\nBoat Route is your on-board companion for exploring the sea with confidence. See your real-time location on a detailed satellite map, discover the best beaches and hidden spots nearby, and stay aware of reefs and danger zones before they become a problem.\nWhether you're renting a boat for the first time or you're a seasoned sailor, Boat Route keeps you informed, safe, and free to enjoy every moment on the water.",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 451093694,
+      "name": "PRO CHARTS - Marine Navigation",
+      "seller": "MiraTrex, Inc",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.52762,
+      "ratings": 8527,
+      "released": "2011-08-04",
+      "updated": "2026-06-17",
+      "url": "https://apps.apple.com/us/app/pro-charts-marine-navigation/id451093694?uo=4",
+      "description": "MiraTrex PRO CHARTS\u2122 is a powerful, yet easy-to-use marine navigation system. Whether you\u2019re a fisherman, weekend cruiser, sailor, diver, jet-skier, or an offshore captain needing to find an exact location hundreds of miles offshore, PRO CHARTS\u2122 will get you there and back home safely \u2013 with nothing more than your iPhone or iPad.\n\n\nKey Features:\n\n\n\u2022 High-resolution NOAA nautical chart coverage with depths for all U.S. coastal areas, the Great Lakes, major U.S. river systems, and Brazil plus global high-level nautical charts. Charts are automatically updated based on NOAA chart corrections.\n\n\u2022 ",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1116089313,
+      "name": "ActiveCaptain\u00ae",
+      "seller": "Garmin International",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 3.95939,
+      "ratings": 5270,
+      "released": "2017-11-07",
+      "updated": "2026-10-27",
+      "url": "https://apps.apple.com/us/app/activecaptain/id1116089313?uo=4",
+      "description": "The free ActiveCaptain app creates a powerful connection between your compatible mobile device and Garmin chartplotter, charts, maps and the boating community. Whether you use your Garmin products for cruising, fishing, sailing or diving, this all-in-one app will help you enjoy your time on the water.\n\nJust pair the app with your compatible chartplotter to wirelessly transfer and access charts and maps, software updates, routes, waypoints and helpful feedback from the ActiveCaptain Community. And, with the purchase of the OnDeck\u2122 hub(1), you can track and monitor your boat from virtually anywh",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 563910324,
+      "name": "MarineTraffic - Ship Tracking",
+      "seller": "MARINETRAFFIC APPLICATIONS LTD",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 4.74394,
+      "ratings": 65031,
+      "released": "2012-10-08",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/marinetraffic-ship-tracking/id563910324?uo=4",
+      "description": "Welcome to MarineTraffic. \n \nYou spoke, we listened. Based on feedback from our customers, the MarineTraffic app has been updated to deliver a faster, clearer, and more reliable way to track vessels and monitor maritime activity worldwide. \n\nMarineTraffic is used by maritime professionals, shipping companies, port authorities, and enthusiasts around the world. With MarineTraffic 2.0, the experience you rely on has been improved, while keeping the core tools you already know and trust. \n\nIf you\u2019ve used MarineTraffic before, you\u2019ll feel at home straight away. The main features remain familiar, n",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1590809148,
+      "name": "WaterWaze",
+      "seller": "WorksDelight",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 1,
+      "released": "2022-05-26",
+      "updated": "2022-05-27",
+      "url": "https://apps.apple.com/us/app/waterwaze/id1590809148?uo=4",
+      "description": "Join the largest social community of boaters and marine lovers in keeping the waterwaze safe together - see other boaters on the water in real time, connect with other Captain\u2019s in the forums, find places to dock for a bite, and more!",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 967289980,
+      "name": "C-MAP: Boating",
+      "seller": "Navico Norway AS",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.52453,
+      "ratings": 2446,
+      "released": "2015-04-28",
+      "updated": "2026-06-17",
+      "url": "https://apps.apple.com/us/app/c-map-boating/id967289980?uo=4",
+      "description": "The C-MAP\u00ae App is the perfect companion for recreational boaters and water-lovers. Available on Mobile, Tablet or PC, you\u2019ll always be able to access the most up to date C-MAP charts, wherever in the world you are.\n\nWith full features, allowing you to explore, plan and save Points of Interest and Routes from wherever you are, the C-MAP App is the perfect aid to navigation for savvy boaters.\n\nThe C-MAP App Includes: \n\n- FREE Chart Viewer \n- Autorouting\u2122 \u2013 find the best route to your favourite places  \n- Personal Waypoints\n- Track Recording \n- Thousands of pre-loaded Points of Interest \n- Marine",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1312769833,
+      "name": "TZ iBoat \u2013 Marine Navigation",
+      "seller": "Nobeltec, Inc.",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.64871,
+      "ratings": 891,
+      "released": "2018-01-02",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/tz-iboat-marine-navigation/id1312769833?uo=4",
+      "description": "Your next-generation chartplotter.\nNavigate with the world\u2019s #1 marine charts app for coastal boating, sailing, and fishing.\nMarine GPS, nautical charts, AIS Online, tides & tidal currents, anchoring, marine weather, radar, sounder, and NMEA data \u2014 everything you need for safer navigation at sea.\nBuilt for sailors, boaters, and fishermen who need reliable navigation anywhere, online or offline.\n\nTHE SMARTEST AND CLEAREST NAVIGATION INTERFACE AT SEA\nA cutting-edge interface makes navigation clearer and faster:\n\u2022 TZ Bar: quick access to key features\n\u2022 Dedicated screens: Weather, Fishing, NavData",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1476822749,
+      "name": "Simrad: Companion for Boaters",
+      "seller": "Navico Norway AS",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.6174,
+      "ratings": 2713,
+      "released": "2019-11-01",
+      "updated": "2026-06-17",
+      "url": "https://apps.apple.com/us/app/simrad-companion-for-boaters/id1476822749?uo=4",
+      "description": "With detailed charting powered by C-MAP\u00ae, weather and marine traffic information, route planning and GPS, it is the perfect aid to navigation for boaters, and is a must-have for water-lovers with Simrad on-board.\n\nThe Simrad App Includes: \n\n- Activation and Registration of your Simrad Chartplotter\n- FREE C-MAP Chart Viewer \n- Autorouting\u2122 \u2013 find the best route to your favourite places  \n- Personal Waypoints\n- Track Recording \n- Thousands of pre-loaded Points of Interest, including relevant information about marinas, harbours, beaches, shops and much more\n- Marine Weather Forecast \n- Weather Al",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 323229106,
+      "name": "Waze Navigation & Live Traffic",
+      "seller": "waze",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.8388,
+      "ratings": 3205376,
+      "released": "2009-08-01",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/waze-navigation-live-traffic/id323229106?uo=4",
+      "description": "Know what's ahead on the road with the help from other drivers. Waze is a live map that harnesses the local knowledge of tens of millions of drivers around the world. Drivers safely and confidently reach their everyday destinations thanks to Waze map\u2019s GPS navigation, live traffic updates, real-time safety alerts (including construction, accidents, crashes, police, potholes, and more), and accurate ETAs.\n\n\nMake your next drive more predictable and stress-free:\n\u2022 Get there faster with real-time directions, accurate ETAs, and automatic rerouting based on live traffic, incidents, and road closure",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6777805322,
+      "name": "Rivanaut: Boat Navigation",
+      "seller": "Dennis Donner",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 1.0,
+      "ratings": 1,
+      "released": "2026-06-18",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/rivanaut-boat-navigation/id6777805322?uo=4",
+      "description": "Rivanaut turns your iPhone, iPad and Apple Watch into a modern chartplotter for Europe's inland waterways. Plan a trip across rivers, canals and lakes, follow live navigation on the water, and find the marina, lock or fuel dock you need \u2014 all in one app.\n\nPLAN SMARTER ROUTES\n\u2022 Automatic waterway routing that follows real rivers, canals and the buoyed fairway \u2014 not straight lines across land.\n\u2022 Vessel-aware: enter your boat's draft, air draft, beam and length and Rivanaut avoids bridges, locks and shallows it can't pass (where data exists).\n\u2022 Multi-stop trips and a multi-day cruise planner with",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1497056662,
+      "name": "SeaDrive: Boat Navigation",
+      "seller": "SeaDrive LLC",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.52651,
+      "ratings": 264,
+      "released": "2020-08-19",
+      "updated": "2026-11-15",
+      "url": "https://apps.apple.com/us/app/seadrive-boat-navigation/id1497056662?uo=4",
+      "description": "* What is Sea Drive?\n\nSea Drive is a marine and boating navigation application focused on charting, navigation, route building, track recording, tides, currents, and more! Our goal is to provide the best user experience for boaters on and off the water. \nSea Drive provides FREE US charts! We believe that everyone should have the tools on the water to feel safe and know how to find their way home (or pull up to a restaurant).\n\n\n* Who is it for?\n\nSea Drive is for all of you who love the water! If you spend time on sailboats, fishing boats, bowriders, wakeboard boats, kayaks, or canoes this app w",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 688017646,
+      "name": "KnowWake",
+      "seller": "Application Generation, Inc",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.04762,
+      "ratings": 273,
+      "released": "2013-08-20",
+      "updated": "2023-09-25",
+      "url": "https://apps.apple.com/us/app/knowwake/id688017646?uo=4",
+      "description": "KnowWake is a FREE marine navigation platform packed with waterfront destinations in the United States, Canada, Caribbean, Mexico, South Africa, United Kingdom, parts of Europe, Arabian Peninsula and NOW all of Australia and New Zealand!!\n\nSalt and freshwater points of interest include 50,000+ VERIFIED: restaurants, marinas, fuel docks, yacht clubs, lodging, vessel services, dive shops, boat ramps, dive & snorkel areas, bridges, locks, popular spots, town docks, anchorages, inlets and more!\n\nKnowWake also uses real-time waterway reports from the community to see and share things like hazards, ",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1667064532,
+      "name": "Ditch: Boat Navigation",
+      "seller": "Ditch Technology Inc",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 3.95652,
+      "ratings": 23,
+      "released": "2023-10-17",
+      "updated": "2026-03-22",
+      "url": "https://apps.apple.com/us/app/ditch-boat-navigation/id1667064532?uo=4",
+      "description": "Ditch: Boat Navigation Reimagined. \nDitch empowers captains with smarter, safer routes and unparalleled confidence on the water.  Try it free for two weeks!\n\nSMART PATH\u2122\nOur unique routing algorithm analyzes billions of data points, including historical AIS data, to create the safest, most efficient path for your boat. It's like having years of local knowledge distilled into every journey.\n\nSMART ETA\nNo more guessing arrival times. Ditch factors in the slower no-wake zones, and your cruising speed, to provide more accurate ETAs, taking the guesswork out of your journey.\n\nDitch is not designed ",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1514423198,
+      "name": "Orca: Boat GPS, Charts, Routes",
+      "seller": "Orca Technologies AS",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.59427,
+      "ratings": 419,
+      "released": "2021-05-06",
+      "updated": "2026-11-24",
+      "url": "https://apps.apple.com/us/app/orca-boat-gps-charts-routes/id1514423198?uo=4",
+      "description": "Access accurate marine charts, intelligent routing, live AIS, and weather forecasts with Orca. Trusted by hundreds of thousands of sailors and powerboaters in the United States and across the world. \n\nNavigate confidently with clean charts\n- Modern and easy-to-read marine charts\n- Performant and responsive no matter how fast you zoom, pan, and rotate\n- Clear readability with both day and night modes\n\nPlan in seconds with smart routing\n- Sail routing powered by weather forecasts and your boat\u2019s polar diagram\n- Automatic route recalculation if wind or other conditions change\n- Engine routing tha",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1503396607,
+      "name": "BRP GO!: Maps & Navigation",
+      "seller": "Bombardier Produits Recreatifs Inc.",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.21173,
+      "ratings": 3273,
+      "released": "2020-11-16",
+      "updated": "2026-11-09",
+      "url": "https://apps.apple.com/us/app/brp-go-maps-navigation/id1503396607?uo=4",
+      "description": "YOUR ALL-IN-ONE SOURCE FOR A CONNECTED EXPERIENCE\n\nWhether you\u2019re carving through snow, making waves, tearing up trails, or cruising on the open road, BRP GO! is there. Utilize advanced navigation features, group riding capabilities, and instant access to key vehicle info for your Ski-Doo, Lynx, Sea-Doo, Can-Am Off-Road or On-Road vehicle. Plus, supercharge your journey with exclusive features for your Vibe or Vibe Universal communication system.\n\nNAVIGATION FEATURES\n\u2022 Access thousands of snowmobile and off-road vehicles (SxS and ATV) trails*\n\u2022 Navigate with detailed nautical charts from Navio",
+      "found_by": [
+        "boat navigation"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 829207340,
+      "name": "NAVLIGHTS for Boats",
+      "seller": "Willard Tuten",
+      "genre": "Lifestyle",
+      "price": 0.99,
+      "rating": 3.0,
+      "ratings": 2,
+      "released": "2014-03-07",
+      "updated": "2021-08-06",
+      "url": "https://apps.apple.com/us/app/navlights-for-boats/id829207340?uo=4",
+      "description": "Navigation lights are used to prevent collisions at night or in times of reduced visibility, and are essential tool in keeping you and your vessel safe. Nav lights allow you to see other nearby vessels, and allow other vessels to see you. They also provide information about the size, activity, and direction of travel. By understanding the characteristics of nav lights, you can determine an appropriate course of action as you approach another vessel. \n\nNAVLIGHTS allows you to display a properly colored, properly positioned bow light while underway on the device you have with you - iPhone, iPod ",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6747762523,
+      "name": "Maritime Master - Nav Lights",
+      "seller": "MARITIME MASTER LIMITED",
+      "genre": "Reference",
+      "price": 1.99,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2025-12-03",
+      "updated": "2026-08-13",
+      "url": "https://apps.apple.com/us/app/maritime-master-nav-lights/id6747762523?uo=4",
+      "description": "Master COLREGS navigation lights at night with interactive 3D views and a focused quiz mode.\n\nMaritime Master \u2013 Nav Lights lets you explore realistic navigation light patterns in 3D and then test yourself on vessel type and aspect recognition. Rotate around the ship, see how the lights change with your bearing, and connect what you see to the COLREG rules that define each pattern.\n\nExplore COLREGS light patterns\nBrowse a full set of navigation light configurations for power-driven vessels, vessels at anchor and aground, NUC, RAM, mine-clearance, dredgers, tugs and tows, fishing vessels, pilot ",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 485271634,
+      "name": "ColRegs: Nav Lights & Shapes",
+      "seller": "The Other Hat",
+      "genre": "Education",
+      "price": 3.99,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2011-12-21",
+      "updated": "2026-08-11",
+      "url": "https://apps.apple.com/us/app/colregs-nav-lights-shapes/id485271634?uo=4",
+      "description": "ColRegs: Nav Lights & Shapes helps sailors, powerboaters, anglers, skippers, crew and maritime professionals recognise vessels and understand what they are doing, as specified by the International Regulations for Preventing Collisions at Sea (IRPCS/ColRegs).\n\nLearn to identify vessels, understand their activities and interpret navigation lights and day shapes with this essential ColRegs reference and revision app.\n\nQUICK, PRACTICAL REFERENCE\nWhether you are on the water or ashore, studying in daylight or identifying a vessel in darkness or poor visibility, the app helps you find the relevant i",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1602390396,
+      "name": "Master-Nav",
+      "seller": "Peterjohn Chisholm",
+      "genre": "Education",
+      "price": 1.99,
+      "rating": 4.75,
+      "ratings": 100,
+      "released": "2022-01-08",
+      "updated": "2026-06-15",
+      "url": "https://apps.apple.com/us/app/master-nav/id1602390396?uo=4",
+      "description": "Master-Nav is a progressive COLREGS learning system developed by a Master Mariner. The COLREGS are notoriously difficult to learn and retain \u2014 Master-Nav makes it significantly easier through an interactive system built around how your brain actually works.\n\nInstead of guessing through random question banks, Master-Nav guides you step by step through every rule from start to finish. Wrong answers are revisited until the rules stick \u2014 properly.\n\nComplex regulations are broken down into learnable chunks \u2014 bite-sized sections supported by mnemonics, memory aids and interactive visuals designed ar",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1440789618,
+      "name": "Marine Vessel Nav Lights",
+      "seller": "Edmund Broadbent",
+      "genre": "Navigation",
+      "price": 1.99,
+      "rating": 1.0,
+      "ratings": 4,
+      "released": "2018-11-22",
+      "updated": "2022-10-25",
+      "url": "https://apps.apple.com/us/app/marine-vessel-nav-lights/id1440789618?uo=4",
+      "description": "Match the right image to the title description. Points are scored for correct answers and lost for mistakes.\nAnyone who can score 50 points or more will have mastered recognising and memorising the main lights displayed by shipping at night or in poor visibility.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6757606955,
+      "name": "Marine Nav Lights Trainer",
+      "seller": "Kai Mattern",
+      "genre": "Education",
+      "price": 4.99,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-01-27",
+      "updated": "2026-03-07",
+      "url": "https://apps.apple.com/us/app/marine-nav-lights-trainer/id6757606955?uo=4",
+      "description": "Master COLREGs navigation lights and day shapes with a professional spaced-repetition trainer designed for both real exams and real-world navigation.\n\nThis app is a focused educational and revision tool for sailors, skippers, and maritime students who want an efficient way to learn, retain, and periodically refresh their understanding of the International Regulations for Preventing Collisions at Sea (COLREGs).\n\nIt is designed for serious learners \u2014 including professional and advanced recreational mariners \u2014 who want a clear, distraction-free way to revisit complex rules, lights, shapes, and sc",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1171730983,
+      "name": "ColRegs: Nav Light Quiz",
+      "seller": "Advenio Software SRL",
+      "genre": "Education",
+      "price": 3.99,
+      "rating": 3.0,
+      "ratings": 2,
+      "released": "2016-12-09",
+      "updated": "2017-03-31",
+      "url": "https://apps.apple.com/us/app/colregs-nav-light-quiz/id1171730983?uo=4",
+      "description": "One of the issues of greater complexity when sailing is to navigate in high traffic places, along with vessels of different types, of different lengths, that performs different activities (fishing, tow, dredges), etc. At night or with reduced visibility, lights of different color, scope, visibility arcs and relative position of installation are used, in order to identify the type of vessel and its activity / situation.\n\nThe marine lights and day shapes are installed on vessels in order to alert other vessels of their presence, to inform maneuvering capacities, direction of travel and certain s",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 992127700,
+      "name": "Sygic Truck & RV Navigation",
+      "seller": "Sygic a. s.",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.38459,
+      "ratings": 3037,
+      "released": "2016-01-14",
+      "updated": "2026-10-08",
+      "url": "https://apps.apple.com/us/app/sygic-truck-rv-navigation/id992127700?uo=4",
+      "description": "High-quality GPS navigation designed for professional drivers & their large vehicles. Trusted by 5+ million drivers & many of the world's leading delivery fleets. Smart route planning and navigation, 3D offline maps, realtime traffic and precise ETA, speed cameras warnings and an easy-to-use interface provide an effective sat nav experience. \n\nApple CarPlay Compatible\n\nThe app offers navigation specially tailored to specifications of: truck / HGV / RV / caravan / motorhome / camper / van / bus / car/ or car with trailer.\n\n1. Customized routes for vehicle type, size & weight\nEnter your vehicle ",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1543351744,
+      "name": "Keepsmile",
+      "seller": "Shenzhen Youzhida Technology Co., Ltd.",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 2.53223,
+      "ratings": 4885,
+      "released": "2020-12-10",
+      "updated": "2025-12-02",
+      "url": "https://apps.apple.com/us/app/keepsmile/id1543351744?uo=4",
+      "description": "Keepsmile  app makes it easy to take full advantage of Keepsmile products: Strip lights,Led bulb,Floor lamp,Wake light, Stars Light, Car light,Ceiling light(RGBCW),Flood light,Magic Ball light,Ceiling light(CCT),Ceiling light(RGB+CW),Pool lamp",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 474500851,
+      "name": "Yandex Navi \u2013 navigation, maps",
+      "seller": "DIRECT CURSUS COMPUTER SYSTEMS TRADING LLC",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.68194,
+      "ratings": 31340,
+      "released": "2011-12-20",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/yandex-navi-navigation-maps/id474500851?uo=4",
+      "description": "Yandex Navigator is the perfect companion for drivers.\nIt helps you find your way around the city with fast, convenient directions that avoid traffic jams and road closures. If road conditions change, Yandex Navigator adjusts your route on the fly.\n\nNo surprises on the road\nGet detailed directions as you drive and find out about road conditions ahead of time. The app warns you about traffic, speed limits, cameras, and road closures. \nIt also lets you know when there\u2019s an upcoming turn or complex intersection. And since it does that using voice notifications, you can keep your eyes on the road.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6837507147,
+      "name": "Colregs Trainer: Nav Lights",
+      "seller": "GREGORY PORTAILLER",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-11-21",
+      "updated": "2026-11-21",
+      "url": "https://apps.apple.com/us/app/colregs-trainer-nav-lights/id6837507147?uo=4",
+      "description": "IMPORTANT: on iPhone, all of Colregs Trainer is open for 21 days from first launch, with no sign-up and no payment details; nothing is charged when it ends. After that, the free version keeps the first 20 navigation-light cards with their review schedule; the other decks, the mock exam and progress by deck require the full-access subscription, monthly or yearly, at the price shown in the app before any purchase.\n\nMost navigation-light apps show you a picture and a quiz. Colregs Trainer makes you remember. Every card comes back just before you would forget it, and the ones you miss come back so",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1479587050,
+      "name": "Magic-Lantern",
+      "seller": "shenzhen ELK Technology Co., Ltd.",
+      "genre": "Entertainment",
+      "price": 0.0,
+      "rating": 2.2814,
+      "ratings": 860,
+      "released": "2019-09-11",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/magic-lantern/id1479587050?uo=4",
+      "description": "MagicLantern is an App that can be used to control color RGBIC LED strip(s).\nYou can use it to do some controls and settings , such as dimming and grading, setting various dynamic modes and scenes, music rhythms of several sound sources and optional rhythm styles, timer setting for lights on/off, pixel setting, line sequence setting, etc.\nMagicLantern App is designed to be fun and easy to use, with a certain degree of professionalism and ease of use.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1519136508,
+      "name": "Apollo Lighting",
+      "seller": "Shenzhen Wanshun Zhilian Technology Co. LTD",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 3.1979,
+      "ratings": 6660,
+      "released": "2020-06-19",
+      "updated": "2021-04-07",
+      "url": "https://apps.apple.com/us/app/apollo-lighting/id1519136508?uo=4",
+      "description": "1) Lights can recognize your usual color choices as you operate;\n2) Lights can change color with beautiful music rhythm;\n3) With timers switch, can be setting lights turn on off on time;\n4) Selection of scenario modes with multiple colors;\n5) A shake of the mobile phone can change the color of the light;\n6) The color change of light can be controlled by sound;\n7) The distance of remote control without direction limitation can reach more than 15 meters;\n8) Lights can be changed from the photo on the mobile.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 493794012,
+      "name": "Flashlight - Night Light Clock",
+      "seller": "Tim O's Studios, LLC",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.86862,
+      "ratings": 98901,
+      "released": "2012-03-24",
+      "updated": "2026-11-24",
+      "url": "https://apps.apple.com/us/app/flashlight-night-light-clock/id493794012?uo=4",
+      "description": "Doesn't get much better than this app! Easy-to-use and convenient flashlight that turns on immediately upon launching the app.\n\nWith an all black background and large clock, this app makes the perfect addition to your nightstand.\n\nThe best, fastest, and brightest flashlight available!  Turn you iPhone into a handy light in the darkness!\n\nFeatures:\n+ Remote control your phone's LED from your watch\n+ Simple and tasteful controls\n+ Uses the LED for powerful illumination\n+ Launches with light on for the fastest light turn on possible\n+ Conveniently displays local time\n+ Large Clock, perfect for ni",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 404181268,
+      "name": "Flashlight \u220e",
+      "seller": "Apptures Inc.",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.52099,
+      "ratings": 10265,
+      "released": "2010-11-19",
+      "updated": "2023-11-22",
+      "url": "https://apps.apple.com/us/app/flashlight/id404181268?uo=4",
+      "description": "Flashlight \u220e is the best flashlight app for your iPhone or iPod.  Simple and functional award-winning design!\n\nFeatures include:\n-Control brightness - adjustable 4 levels of brightness.\n-Strobe with simple touch and slide adjustment.\n-SOS emergency mode - send an SOS distress signal.\n-Lock screen mode - prevents accidental touches.\n\n\u25c6Disclaimer: Continuous use your device's flash may decrease battery life - watch your battery indicator.\n\u25c6Disclaimer: Strobe function can cause epileptic seizures in people who are sensitive to flashing lights.  Do NOT point flashing light at anyones face.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 370836315,
+      "name": "Magic Lights ES",
+      "seller": "Johannes Fieres",
+      "genre": "Entertainment",
+      "price": 0.0,
+      "rating": 2.47297,
+      "ratings": 74,
+      "released": "2010-05-11",
+      "updated": "2017-09-21",
+      "url": "https://apps.apple.com/us/app/magic-lights-es/id370836315?uo=4",
+      "description": "Magic Lights is the all-in-one light machine for your iPhone. It delivers flashlight, disco-style colors, soft ambient illumination \u2014 you name it. Magic Lights provides full control over the display colors and the LED photo light (if your device has one). \n\nFeatures: \n* Disco lights \n* Smooth ambient color changes \n* Flashlight (uses LED photo light if present) \n* SOS light (uses LED photo light if present)\n* Create your own light shows in a range of great colors and transition styles. \n\nTIPS: \n- Best effect in a darkened room \n- Turn your display brightness to the maximum in the iPhone's sett",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1612868160,
+      "name": "JellyFish Designer Cloud",
+      "seller": "Big Fish Automation, LLC",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 4.62012,
+      "ratings": 5444,
+      "released": "2022-08-30",
+      "updated": "2026-10-22",
+      "url": "https://apps.apple.com/us/app/jellyfish-designer-cloud/id1612868160?uo=4",
+      "description": "Introducing JellyFish Designer Cloud, the latest generation of the JellyFish Lighting app that brings your exterior accent and holiday lights to life with cloud connectivity, giving you the power to transform your home's ambiance with a simple touch on your mobile device.\n\n-Allows control and design of JellyFish Exterior Accent and Holiday Lights.\n-Includes programs for Christmas, Easter, Fall, Spring, Halloween, and Fourth of July.  \n-Create your own programs with sequences such as Chase, Paint, Color, Stacker, Multi Paint, and Fireworks.\n-Add lightning and twinkle effect.\n-Easily modify patt",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6444007185,
+      "name": "Vessel Lights",
+      "seller": "Edmund Broadbent",
+      "genre": "Education",
+      "price": 2.99,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2022-11-23",
+      "updated": "2024-08-14",
+      "url": "https://apps.apple.com/us/app/vessel-lights/id6444007185?uo=4",
+      "description": "Match the right image to the title description. Points are scored for correct answers and lost for mistakes.An explanation of the mistake is made thus helping with the learning.\nAnyone who can consistently score 75% or more will have mastered recognising and memorising the main lights displayed by shipping at night or in poor visibility.The app shows a running total of points scored.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 958525286,
+      "name": "TYPE S LED",
+      "seller": "ADC Solutions USA LLC",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 2.75478,
+      "ratings": 314,
+      "released": "2015-02-13",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/type-s-led/id958525286?uo=4",
+      "description": "The TYPE S LED App allows you to control and customize your TYPE S Smart Lighting products for automotive and home personalization. Select from 49 colors and unique lighting modes including strobe, music, fade and more. Create and save up to 10 presets for special occasions, set brightness and light effect speed to your preference. TYPE S LED requires Bluetooth 4.0 and up.\n\nEASY INSTALLATION!\n\n\u2022 Power by using 12V plug or Hardwire\n\u2022 Flexible/bendable light strip with 3M\u2122 self-adhesive tape\n\u2022 Light strips are water resistant\n\u2022 LED strips can be cut to fit \n\nHere are the TYPE S Smart Plug & Glow",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1581552792,
+      "name": "LotusLamp X",
+      "seller": "shenzhen ELK Technology Co., Ltd.",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 2.86335,
+      "ratings": 483,
+      "released": "2021-08-17",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/lotuslamp-x/id1581552792?uo=4",
+      "description": "LotusLamp X is the professional version of LotusLanternX App. User can use one App to control rgb strip, rgbic strip, bulb, in-vehicle rgb lights, to control lights' rgb color, lightness, dynamic mode, rhythm style, etc,.\nIt's has 3-way to rhythm, playing local music (file) of smartphone, picking-up sound by the phone's MIC or the MIC on device.",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1477962111,
+      "name": "My smartLED",
+      "seller": "\u5149\u5947 \u674e",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 2.30452,
+      "ratings": 509,
+      "released": "2019-08-28",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/my-smartled/id1477962111?uo=4",
+      "description": "Give your space the light you want. MySmartLED puts compatible Bluetooth lights in one place so you can adjust their colours, brightness and effects from your iPhone or iPad.\n\n\u2022 Organise your lights by room, make groups and control several lights together.\n\u2022 Choose a colour, fine-tune the brightness and save favourite colours for later.\n\u2022 Set the mood with lighting effects, including fades, breathing and colour jumps.\n\u2022 Play local tracks or use your phone\u2019s microphone to make the lights respond to sound.\n\u2022 Tell the AI assistant how you\u2019d like the lights to look, using text or voice. Review pro",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 311613693,
+      "name": "Flashlight | Night Light",
+      "seller": "Sebastian Bub",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 4.46803,
+      "ratings": 3363,
+      "released": "2009-04-14",
+      "updated": "2025-10-12",
+      "url": "https://apps.apple.com/us/app/flashlight-night-light/id311613693?uo=4",
+      "description": "The ultimate Flashlight, Night Light or Reading Lamp. It is free! It glows your Screen And Flashlight. It has a brightness control and a sleep timer!\n\nHow many times do you have the situation that you need a flashlight on a dark way, something falls down or you just need a dimmed light to see and read?\n\nThe flashlight App solves all these problems and is free of charge!\n\nYou can use the flashlight and nApp in 3 different ways:\n\n\u25c9 BRIGHT FLASHLIGHT:\nUses the flashlight of your iPhone.\nSimple activation through the flashlight symbol in the upper navigation bar.\nChange the brightness with the con",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1212705026,
+      "name": "Car-lights",
+      "seller": "\u7eaf \u80e1",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 1.63566,
+      "ratings": 129,
+      "released": "2017-05-31",
+      "updated": "2025-09-25",
+      "url": "https://apps.apple.com/us/app/car-lights/id1212705026?uo=4",
+      "description": "This is an LED Bluetooth lighting control software. Connect to our wireless devices. You can adjust the color of the lights as needed, such as red, green, blue, yellow, purple, cyan, white, etc.\nIt can also adjust the brightness. You can also adjust the light change mode, such as jump, fade, strobe, etc. You can set the light voice mode, twinkle mode,\nMeteor mode and so on.\nThis software is relatively simple to use, first open our Bluetooth light fixtures, make sure that the mobile phone Bluetooth is turned on, open our software, our software automatically links to our\nBluetooth light fixtures",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6829744210,
+      "name": "Nav Lights - SailVoyager",
+      "seller": "Alberto Da Silva",
+      "genre": "Education",
+      "price": 1.99,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-11-06",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/nav-lights-sailvoyager/id6829744210?uo=4",
+      "description": "At night at sea you see lights, not boats. Nav Lights tells you what they are and what to do.\n\nWHICH VESSEL IS IT?\nAdd the lights you see, one above the other, and whether you can see her red, her green or both sidelights. The app tells you what vessel it is, which side you are looking at, where she is heading and who must give way, with the COLREGs rule and her day shape.\n\u2022 Power-driven vessels of every length, sailing vessels and vessels under oars\n\u2022 Towing, being towed and pushing\n\u2022 Trawlers and other fishing vessels\n\u2022 Not under command, restricted in ability to manoeuvre, dredgers and mine",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 384365348,
+      "name": "Flashlight \u25cb",
+      "seller": "Pixelinlove Ltd",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.63549,
+      "ratings": 31780,
+      "released": "2010-08-05",
+      "updated": "2026-05-09",
+      "url": "https://apps.apple.com/us/app/flashlight/id384365348?uo=4",
+      "description": "Fast, bright, easy to use and FREE. The coolest Flashlight app ever for your iPhone. Enhance the standard flashlight with new advanced functionalities: adjust the led brightness, use it as a strobe light or flash an sos signal.\n\nBest unique features:\n- Instant ON, fastest start time to help out quickly\n- Intuitive and elegant design with seasonal skins\n- Built-in BRIGHTNESS control \n- Built-in STROBE mode with adjustable frequencies\n- Built-in SOS signal\n\nThe most downloaded Flashlight around the world.\n\nHere is what people have to say:\n\"No joking it's the fastest I've tried! Really snappy :-)",
+      "found_by": [
+        "nav lights"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6828150338,
+      "name": "Right of Way - DMV Permit Test",
+      "seller": "LASHA GOGSADZE",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 9,
+      "released": "2026-11-05",
+      "updated": "2026-11-14",
+      "url": "https://apps.apple.com/us/app/right-of-way-dmv-permit-test/id6828150338?uo=4",
+      "description": "Pass your New York DMV permit test with confidence!\n\nStudy in Georgian, learn the English driving terms, and get ready for the New York State learner permit knowledge test.\n\nRight of Way is a bilingual study app designed for Georgian speakers. Every question, answer, and explanation is available in both Georgian and English, helping you understand traffic rules while preparing for the English-language DMV exam.\n\nWHAT\u2019S INSIDE\n\n\u2022 446 practice questions across 10 topics, based on the official NY Driver\u2019s Manual and updated for 2026\n\u2022 Realistic practice exams with 20 questions, including road sig",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 310633997,
+      "name": "WhatsApp",
+      "seller": "WhatsApp Inc.",
+      "genre": "Social Networking",
+      "price": 0.0,
+      "rating": 4.68232,
+      "ratings": 19035790,
+      "released": "2009-05-04",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/whatsapp/id310633997?uo=4",
+      "description": "Bring your group together on WhatsApp.\nWhatsApp from Meta is a free messaging and calling app for the people and groups in your life. Bring your best friends, parent group, study group, or neighborhood together to chat, make plans, and share moments.\n\nGet everyone into the conversation\nInvite people with a link or QR code. Names and profile photos help you know who's who, and shared message history helps new members catch up.\n\nMake plans together\nCreate events and track RSVPs. Use polls to choose a date or make a decision. Share your live location to find each other, and send documents up to 2",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1018432794,
+      "name": "Sailing Right of Way",
+      "seller": "Nicholas Braun",
+      "genre": "Sports",
+      "price": 0.99,
+      "rating": 2.0,
+      "ratings": 1,
+      "released": "2015-09-23",
+      "updated": "2025-09-21",
+      "url": "https://apps.apple.com/us/app/sailing-right-of-way/id1018432794?uo=4",
+      "description": "A 3D sim to help you master the two basic rules for avoiding collisions between sailboats\n\nRule A. Approach on different tacks - Port tack shall give way\nRule B. Approach on the same tack - Windward shall give way\n\nThe other boat is obliged to 'stand on', meaning that it should maintain  constant course and speed as far as possible. This more specific terminology generally supplants 'right of way' in boating colregs.\n\n--\n\nNB In regatta competitions (i.e. fleet- and match racing) these correspond to ISAF rules 10 and 11",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 585193266,
+      "name": "Sygic: GPS Navigation, 3D Maps",
+      "seller": "Sygic a. s.",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.54947,
+      "ratings": 56951,
+      "released": "2013-04-24",
+      "updated": "2026-11-17",
+      "url": "https://apps.apple.com/us/app/sygic-gps-navigation-3d-maps/id585193266?uo=4",
+      "description": "Sygic GPS Navigation & Maps is innovative  GPS navigation app with monthly-updated offline maps and with precise live traffic & speed camera alerts, both updated in real-time. It\u2018s trusted by more than 200 million drivers worldwide. Offline 3D maps are stored on your phone for GPS navigation without an internet connection. We update the maps multiple times per year for free, so that you can always rely on Sygic GPS Navigation.\n\nNAVIGATE ANYWHERE, EVEN WITHOUT AN INTERNET CONNECTION\n\u2022 3D Offline maps of all countries in the world, from TomTom and other providers\n\u2022 Free map updates multiple time",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1007331679,
+      "name": "Magic Earth Navigation & Maps",
+      "seller": "Magic Lane International B.V.",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 3.93043,
+      "ratings": 575,
+      "released": "2015-07-21",
+      "updated": "2026-11-19",
+      "url": "https://apps.apple.com/us/app/magic-earth-navigation-maps/id1007331679?uo=4",
+      "description": "As we celebrate the 10-year anniversary of Magic Earth on the App Store in 2025, our commitment to privacy and innovation has never been stronger.\n\nMagic Earth is now freemium, giving everyone free access to core features like map browsing, search, favorites, and turn-by-turn navigation.\n\nFor even more powerful features, Magic Earth Premium subscription unlocks:\n\u2022 Traffic-aware navigation\n\u2022 Activity recording\n\u2022 Offline maps\n\u2022 Elevation map style for clearer terrain visualization\n\nTo all our active subscribers: Thank you! Your continued support empowers us to build a better, more private Magic ",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1548093238,
+      "name": "GPS Navigation & Map Direction",
+      "seller": "Zia Ur Rahman",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.28652,
+      "ratings": 890,
+      "released": "2021-01-13",
+      "updated": "2026-09-24",
+      "url": "https://apps.apple.com/us/app/gps-navigation-map-direction/id1548093238?uo=4",
+      "description": "GPS Navigation & Rout Finder- Map Directer\nRouts finder and GPS navigation is a smart app which let the user find all the routs, exact direction, current location, and nearby places. \nThe app will get user location and show the user all nearby places, \nThis navigator app will help your find the accurate rout from your existing location, and will guide you turn to turn and will reach you your accurate destination. This app will now only show your route, but it will guide your turn by turn via voice. \nNext you can find all your nearby places in around 1000 meter, including filling station, coffe",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 588013838,
+      "name": "VSCO: Photo & Video Editor",
+      "seller": "Visual Supply Company",
+      "genre": "Photo & Video",
+      "price": 0.0,
+      "rating": 4.69433,
+      "ratings": 278785,
+      "released": "2013-06-06",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/vsco-photo-video-editor/id588013838?uo=4",
+      "description": "Welcome to VSCO \u2014 your complete photography platform solution for unmatched photo filters, AI photo editing, video editing, portfolio sites, client workflows, and community. VSCO is where photographers turn pro.\n\nGet access to a premium AI photo editor that provides precision and quality. From editing with our photo presets that match your style to delivering stunning client photo galleries, the VSCO photo and video editing app is a seamless way to run your photography business in one place. Download the VSCO app today.\n\nVSCO APP FEATURES:\n\n200+ PHOTO PRESETS AND FILTERS\n- Use professional-gra",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6830821452,
+      "name": "Fencing Referee: Right of Way",
+      "seller": "Ruifeng Zhang",
+      "genre": "Sports",
+      "price": 3.99,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-11-06",
+      "updated": "2026-11-09",
+      "url": "https://apps.apple.com/us/app/fencing-referee-right-of-way/id6830821452?uo=4",
+      "description": "Two lights go on. Who gets the touch, and why? Fencing Referee helps fencers, coaches, and spectators read a fencing phrase and understand the referee\u2019s call.\n\n\u2022 Call a touch step by step. Choose a weapon and the scoring lights, then answer questions about what happened on the piste. See the decision, the reason behind it, and the path you took.\n\u2022 Explore decision trees for foil, sabre, and \u00e9p\u00e9e. Follow right-of-way decisions in foil and sabre, and compare how touch timing works in \u00e9p\u00e9e.\n\u2022 Practice with bout scenarios. Choose who scores, get immediate feedback, and revisit missed questions by ",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1217865434,
+      "name": "Traffie Navigation & Traffic",
+      "seller": "Appie s.r.o",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.2679,
+      "ratings": 1508,
+      "released": "2018-03-11",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/traffie-navigation-traffic/id1217865434?uo=4",
+      "description": "Drive smarter. Plan bigger. Explore with Traffie.\n\nFrom daily commutes to road trips, Traffie brings together navigation, live traffic, weather, and trip planning. No sign-in required.\n\nCOLLISION DETECTION\nA heads-up when it matters. With the AR camera open, Traffie can warn you if you\u2019re following too closely, closing in quickly, or a pedestrian or cyclist moves into your path. Choose from three sensitivity levels.\n\nEV PLANNER\nKnow where to charge. Compare routes, find compatible charging stops, and estimate your battery level along the way. Estimates account for weather and elevation.\n\nAR NA",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 401626263,
+      "name": "Airbnb",
+      "seller": "Airbnb, Inc.",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 4.7534,
+      "ratings": 703580,
+      "released": "2010-11-10",
+      "updated": "2026-11-24",
+      "url": "https://apps.apple.com/us/app/airbnb/id401626263?uo=4",
+      "description": "THE APP THAT TRAVELS WITH YOU\nExploring the world is easier than ever. With the Airbnb app, your trip is at your fingertips, from planning, to booking, to traveling. Book homes and hotels all over the world, find one-of-a-kind experiences, and services that make the trip easier. And now, with travel recommendations from friends you\u2019ve connected with, it\u2019s simpler than ever to find and book a trip you\u2019ll love.\n\nCHECK IN TO HOMES OR HOTELS\nThere\u2019s a place on Airbnb for every trip\u2014a cabin for the whole family, a boutique hotel for a solo weekend, or a luxe villa for a special getaway. Explore 8+ ",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6811765383,
+      "name": "Balady+",
+      "seller": "Naver Innovation Company",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 3.5,
+      "ratings": 12,
+      "released": "2026-10-29",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/balady/id6811765383?uo=4",
+      "description": "Nobody knows balady like balady. See more of the Kingdom as it is today, with the places, roads, and destinations that matter to you. Balady+ helps you get around, discover more, and make more of every day.\n\n1. Find the best way there.\nChoose the route that works for you, whether you\u2019re driving or taking public transport. Smooth every drive with timely updates on road incidents, lane guidance, junction views, speed cameras, and speed bumps.\n\n2. Discover more around you.\nFind what you need, discover places worth trying, see reviews from people who\u2019ve been there, and save the places you love.\n\n3",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6810800576,
+      "name": "Wayza - Smart Routes",
+      "seller": "MAHESHKUMAR MORE",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.0,
+      "ratings": 1,
+      "released": "2026-09-14",
+      "updated": "2026-09-29",
+      "url": "https://apps.apple.com/us/app/wayza-smart-routes/id6810800576?uo=4",
+      "description": "Wayza \u2014 Smart Routes & Navigation\n\nKnow what\u2019s happening on the road before you get there. Wayza combines smart GPS navigation, live traffic information, safety alerts, and community reports to make every journey easier and more predictable.\n\nEnjoy a smarter drive:\n\n\u2022\u2060  \u2060Follow real-time routes with accurate arrival estimates\n\u2022\u2060  \u2060Automatically avoid traffic, accidents, construction, and road closures\n\u2022\u2060  \u2060Receive alerts about cameras, hazards, potholes, speed bumps, and bad weather\n\u2022\u2060  \u2060Report incidents and help other drivers\n\u2022\u2060  \u2060See speed limits and monitor your current speed\n\u2022\u2060  \u2060Choose th",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 878783582,
+      "name": "Lightroom Photo Editor & Video",
+      "seller": "Adobe Inc.",
+      "genre": "Photo & Video",
+      "price": 0.0,
+      "rating": 4.77454,
+      "ratings": 340323,
+      "released": "2014-06-22",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/lightroom-photo-editor-video/id878783582?uo=4",
+      "description": "Adobe Lightroom is a free AI photo and video editor that helps your content show what makes a moment feel special. From your dog\u2019s goofy grin to that sunset that took your breath away, Adobe Lightroom makes it simple to bring those moments to life, just the way you see them.\n\nWhether you\u2019re snapping pics on the go or curating your social feed, Lightroom puts powerful AI photo editor tools in your pocket to help you create photos you\u2019re proud to share.\n\nNow introducing Generative Expand. Never lose a shot due to the wrong framing. As AI expands, the results are always authentic, meant to enhanc",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 367003839,
+      "name": "Booking.com: Hotels & Travel",
+      "seller": "Booking.com B.V.",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 4.84619,
+      "ratings": 2245734,
+      "released": "2010-04-14",
+      "updated": "2026-11-26",
+      "url": "https://apps.apple.com/us/app/booking-com-hotels-travel/id367003839?uo=4",
+      "description": "Save on your next trip with the Booking.com app! Find great hotel or apartment deals and book in just a few minutes. You can also book flights, rental cars, and more through the app.\n\n- Book your whole trip in one app (accommodations, flights, car rentals, taxis and attractions)\n- Stay flexible with free cancellation (available at most properties)\n- 24/7 customer service in more than 40 languages\n- No booking or credit card fees\n- Chat directly with your property in the app\n- Enjoy mobile-only discounts by booking in the app\n- Use filters to easily find the perfect place out of millions of ava",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 282614216,
+      "name": "eBay online shopping & selling",
+      "seller": "eBay Inc.",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 4.81615,
+      "ratings": 4969484,
+      "released": "2019-01-31",
+      "updated": "2026-11-21",
+      "url": "https://apps.apple.com/us/app/ebay-online-shopping-selling/id282614216?uo=4",
+      "description": "It's all here\nFor over 30 years, eBay has been a leading online shopping destination and the trusted marketplace where millions of buyers and sellers connect every day. Whether you're looking to buy vintage fashion, electronics, shoes, clothes, rare, or hard-to-find items, you can get them on the eBay shopping app.\n\nDiscover collectibles, luxury handbags, jewelry, watches, trading cards, home goods, auto parts, refurbished tech, and everyday essentials. Whether you're shopping for vintage, pre-loved, or brand-new finds, millions of listings from trusted sellers make it easy to find exactly wha",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 878577184,
+      "name": "SHEIN - Shopping Online",
+      "seller": "ROADGET BUSINESS PTE. LTD.",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 4.73681,
+      "ratings": 4271078,
+      "released": "2014-05-20",
+      "updated": "2026-11-19",
+      "url": "https://apps.apple.com/us/app/shein-shopping-online/id878577184?uo=4",
+      "description": "Everything you love, now at your fingertips!\n\nSHEIN is a fun and ultra-affordable online shopping platform. From fashion apparel to home, beauty, accessories, shoes and pets, plus electronics, tools, office and more, SHEIN is dedicated to meeting all your needs in life. We'll keep you in the loop with push notifications about new drops and more. You can also engage with other SHEIN lovers in real time. With free shippings and free returns policy, hope you have a pleasant journey with SHEIN!\n\nInspire yourself with SHEIN right now!\n\nSave more\n- Get an extra 30% off on your first order\u00a0\n- Free sh",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1641486558,
+      "name": "Temu: Shop Like a Billionaire",
+      "seller": "Whaleco Inc.",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 4.65588,
+      "ratings": 2271150,
+      "released": "2022-08-31",
+      "updated": "2026-11-27",
+      "url": "https://apps.apple.com/us/app/temu-shop-like-a-billionaire/id1641486558?uo=4",
+      "description": "Shop on Temu for exclusive offers. \n\nNo matter what you're looking for, Temu has you covered, including fashion, home decor, handmade crafts, beauty & cosmetics, clothing, shoes, and more.\n\nDownload Temu today and enjoy incredible deals daily.\n\nWIDE SELECTION\nDiscover thousands of new products and shops.\n\nCONVENIENCE\nFast and secure checkout.\nFree shipping & returns within 90 days.\n*Other conditions may apply\n\nVisit temu.com or follow us on:\nInstagram: https://www.instagram.com/temu/\nTikTok: https://www.tiktok.com/@temu \nFacebook: https://www.facebook.com/shoptemu\nYoutube: https://www.youtube.",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6447248602,
+      "name": "Find My Way: Hospital Maps",
+      "seller": "Centrak Inc",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2023-06-01",
+      "updated": "2023-10-30",
+      "url": "https://apps.apple.com/us/app/find-my-way-hospital-maps/id6447248602?uo=4",
+      "description": "Developed by CenTrak, Find My Way is a navigation application built for healthcare. Avoid late or missed appointments and minimize the stress associated with the complexities of navigating a sprawling healthcare campus. Proactively prepare for appointments by finding the nearest parking location, fastest route to your destination, the duration of the walk, and more.\nFeatures include:\n\t\u2022\tReal-time location updates as you navigate\n\t\u2022\tInteractive directory with points of interest (POIs)\n\t\u2022\tSearch POIs by categories or keywords and view helpful details such as images, contact information, and hour",
+      "found_by": [
+        "right of way"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1203379752,
+      "name": "The Yachting Channel",
+      "seller": "Cross Media Corporation",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2017-02-08",
+      "updated": "2026-10-24",
+      "url": "https://apps.apple.com/us/app/the-yachting-channel/id1203379752?uo=4",
+      "description": "Developed & serviced by Lightcast.com\n\nThe Yachting Channel features mind-blowing yachts, shipyards, naval designers and architects, builders, projects and inspiring video logs of passionate sailors documenting their journeys.",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1457089220,
+      "name": "YachtWorld: Boats for Sale",
+      "seller": "Boats Group LLC",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 4.73381,
+      "ratings": 47926,
+      "released": "2019-08-19",
+      "updated": "2026-11-23",
+      "url": "https://apps.apple.com/us/app/yachtworld-boats-for-sale/id1457089220?uo=4",
+      "description": "Find boats for sale with YachtWorld, the global marketplace for new and used yachts, sailboats, powerboats and motor yachts. Search thousands of boat listings from professional brokers and private sellers around the world.\n\nFind Boats & Yachts for Sale\nSearch new and used boats for sale, including motor yachts, sailing yachts, powerboats, sailboats and catamarans.\n\nSearch Thousands of Boat Listings\nFilter boats by make, model, price, length, year, location and more to find the right boat.\n\nSave Your Favorite Boats\nCreate an account to save boats and searches and receive alerts when listings ch",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1403420067,
+      "name": "Boat Trader: Boats for Sale",
+      "seller": "Boats Group LLC",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 4.81748,
+      "ratings": 178055,
+      "released": "2018-08-16",
+      "updated": "2026-11-20",
+      "url": "https://apps.apple.com/us/app/boat-trader-boats-for-sale/id1403420067?uo=4",
+      "description": "Find your next boat with Boat Trader, one of America\u2019s leading marketplaces for buying and selling boats.\n\nSearch thousands of new and used boats for sale across the U.S. Whether you're looking for a fishing boat, pontoon boat, center console, bass boat, wake boat, sailboat, yacht or another type of watercraft, Boat Trader makes it easy to find boats that match what you're looking for.\n\nFIND BOATS FOR SALE\nBrowse new and used boats from dealers and private sellers. Search by location and explore boats for sale near you or across the country.\n\nSEARCH AND FILTER\nNarrow your search by price, loca",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1545197438,
+      "name": "SailboatData",
+      "seller": "VMG Media, LLC",
+      "genre": "Utilities",
+      "price": 0.0,
+      "rating": 4.81063,
+      "ratings": 301,
+      "released": "2021-05-04",
+      "updated": "2026-09-29",
+      "url": "https://apps.apple.com/us/app/sailboatdata/id1545197438?uo=4",
+      "description": "The world\u2019s most recognized database for production sailboat specifications.\n\nThis is the must-have app for those looking to purchase a sailboat as well as for DIYers, sailmakers, yacht brokers, marinas, riggers, and all other marine professionals.\n\nUnlike our website, the app allows access to our database without the need for an internet connection.\n\nAfter downloading, you can experience the full app functionality for the first 2 hours. After that, continue on with the free basic version or subscribe to keep full access. This costs as little as a good coffee (for a yearly subscription, our ch",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 593278491,
+      "name": "CleverSailing Lite - Sailboat Racing Game",
+      "seller": "Christoph Gogolin",
+      "genre": "Games",
+      "price": 0.0,
+      "rating": 2.5,
+      "ratings": 4,
+      "released": "2013-01-20",
+      "updated": "2016-02-04",
+      "url": "https://apps.apple.com/us/app/cleversailing-lite-sailboat-racing-game/id593278491?uo=4",
+      "description": "Car races are history \u2013 discover a new game world with CleverSailing! This is the ultimate game and real sailing simulator for iphone. Play, have fun and learn something new all at the same time! Even professionals appreciate it! Get now the most innovative game app of the year. \n\n\nFEATURES: \n\n\u2022 Easy handling, tough racing. \n\u2022 Seven different boat classes, all with realistic behaviour. \n\u2022 Sail trim manual or auto. \n\u2022 Nice sailing spots with true wind pattern -> San Francisco, Virgin Islands, Palma, Cannes, Kiel, Warnemuende, Valencia, Lake Garda, Perth \n\u2022 Up-to-date racing courses. \n\u2022 Perfect ",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 364580591,
+      "name": "Sailboat Championship",
+      "seller": "Infinite Dreams",
+      "genre": "Games",
+      "price": 4.99,
+      "rating": 4.25,
+      "ratings": 28,
+      "released": "2010-04-02",
+      "updated": "2018-01-27",
+      "url": "https://apps.apple.com/us/app/sailboat-championship/id364580591?uo=4",
+      "description": "We have the pleasure to invite you to participate in a sea racing experience like never before! It does not matter if you are a novice or adept sailor - Sailboat Championship  is the best sailing game you can find! Participate in thrilling regattas and fast paced races against computer-controlled opponents, compete online with players from all over the world, upgrade and unlock new boats, complete amazing and action-filled courses and collect all in-game trophies and gold awards! Become the ultimate master of Sailboat Championship - the only true and addicting sailing simulation with unique ga",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6777285185,
+      "name": "SailboatRacer",
+      "seller": "BleuTech Ventures, LLC",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 2,
+      "released": "2026-06-16",
+      "updated": "2026-11-10",
+      "url": "https://apps.apple.com/us/app/sailboatracer/id6777285185?uo=4",
+      "description": "SailboatRacer is your complete sailing companion \u2014 for racing, cruising, training, and tuning your boat. Whether you're chasing the fleet on Wednesday night or heading out for a day sail, it works from just your phone's GPS, and unlocks even more when connected to your boat's instruments.\n\nSAIL LIVE \u2014 YOUR ON-WATER COMPANION\nA single live screen with a real map, a two-needle polar speedometer (your speed vs. your boat's target), your key instruments, and one-tap record & share. Record any sail, then replay it with a real-time-accurate track.\n\nRACE, THEN REVIEW\nTrack every race by GPS. Afterwar",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6474488492,
+      "name": "Sailboat Racing Signals",
+      "seller": "Allytech LLC",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 2,
+      "released": "2023-12-19",
+      "updated": "2023-12-21",
+      "url": "https://apps.apple.com/us/app/sailboat-racing-signals/id6474488492?uo=4",
+      "description": "Demystify the complex sailboat racing signals! Fingertip access to all of the 2021-2024 Sailboat Racing signals and their rule based definitions.",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6466507022,
+      "name": "Sunfish Sailboat Basic Rigging",
+      "seller": "Allytech LLC",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 1,
+      "released": "2023-09-20",
+      "updated": "2023-09-21",
+      "url": "https://apps.apple.com/us/app/sunfish-sailboat-basic-rigging/id6466507022?uo=4",
+      "description": "This app provides a basic Sunfish Sailboat rigging guide and also has graphics outlining the name of the key parts of the boat.",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 957143504,
+      "name": "Tide Charts",
+      "seller": "7th Gear",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.77853,
+      "ratings": 115517,
+      "released": "2015-02-22",
+      "updated": "2026-11-15",
+      "url": "https://apps.apple.com/us/app/tide-charts/id957143504?uo=4",
+      "description": "Finally a beautiful and simple way to view tides on your mobile device!  In addition to worldwide tidal estimates at  tide stations, you can see the lunar data, weather forecast, and current radar making your next outdoor adventure as easy to plan as possible.\nBy default, the application will pick the closest tide station to you, but picking a different tide or weather station is as easy as viewing a map of your current location.  You can also setup and quickly switch between many stored favorite stations if you need to.\n\nNo internet access while outdoors? No problem. This app has been designe",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1335787224,
+      "name": "Sailboat Tracker",
+      "seller": "William Fetter",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 4.0,
+      "ratings": 1,
+      "released": "2018-01-31",
+      "updated": "2022-05-22",
+      "url": "https://apps.apple.com/us/app/sailboat-tracker/id1335787224?uo=4",
+      "description": "The Boat Tracker application allows you to track all information about your boat(s):\n\n- Multiple Boats\n- All information linked to a boat\n- Track Equipment\n- Track Maintenance\n- Track Expenses\n- Export/Import your data to/from your iCloud Documents folder.\n- Attach equipment manuals to your Equipment for easy access.\n\nThe Boat log application will even allow you to track and log your trips in real time as well as recall your trips on the map.\n\nPlease note: This app requires access to your External Storage and Location in order to be fully functional.",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1246091778,
+      "name": "NOAA Marine Weather & Forecast",
+      "seller": "Zipo Apps Ltd.",
+      "genre": "Weather",
+      "price": 0.0,
+      "rating": 4.54378,
+      "ratings": 5048,
+      "released": "2017-06-19",
+      "updated": "2026-08-18",
+      "url": "https://apps.apple.com/us/app/noaa-marine-weather-forecast/id1246091778?uo=4",
+      "description": "- Welcome to Marine Weather \u2013 Your Ultimate Maritime Companion -\n\nMarine Weather is the essential app for everyone heading out to the water. Whether you\u2019re a sailor navigating the open sea, a fisherman seeking the perfect catch, a surfer chasing the best waves, or a kiteboarder looking for optimal wind conditions, this app provides the tools and information you need to stay informed and safe.\n\nWith accurate and real-time wind, wave, and weather predictions, Marine Weather ensures you are always prepared for your maritime adventures. Designed with a professional and intuitive user interface, th",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 881103205,
+      "name": "Navily",
+      "seller": "The Navigation Family",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 4.76841,
+      "ratings": 842,
+      "released": "2014-05-29",
+      "updated": "2026-10-22",
+      "url": "https://apps.apple.com/us/app/navily/id881103205?uo=4",
+      "description": "With over 1.2 million boaters worldwide, Navily is the all-in-one boating and sailing app to discover safe anchorages, book marinas with ease, and cruise with confidence.  Whether you're planning a day trip, a sailing holiday, a coastal cruise, or an offshore adventure, Navily gives you everything you need in one place.\n\nTrusted by sailors, cruisers, and recreational boaters around the world, Navily helps you plan routes, discover the best marinas and anchorages, and make every journey easier.\nExplore more than 35,000 marinas and anchorages backed by 500,000+ trusted reviews and photos from th",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1449873080,
+      "name": "Boatsetter - Boat Rentals",
+      "seller": "Collaborative Boating, Inc.",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 4.80811,
+      "ratings": 19292,
+      "released": "2019-08-19",
+      "updated": "2026-08-11",
+      "url": "https://apps.apple.com/us/app/boatsetter-boat-rentals/id1449873080?uo=4",
+      "description": "Boatsetter - The #1 peer-to-peer boat rental community is now available at your fingertips. Boatsetter\u2019s mission is to provide boating and on-the-water experiences for everyone, everywhere! Boatsetter offers it all; boat rentals, fishing charters, yacht rentals, yacht charters, bachelorette parties, and more - we have you covered!\n\nCustomize your day on the water by booking a boat rental. Our boat rentals are perfect for fishing, watersports, sailing, celebrating, partying, or cruising. \n\nBook your on-the-water adventure today:\n\n- Begin your search anywhere in the world\n- Boat rentals start at",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 462701411,
+      "name": "Boat24 - Boats for Sale",
+      "seller": "Marine Classified Media AG",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 4.25,
+      "ratings": 52,
+      "released": "2011-09-16",
+      "updated": "2026-10-27",
+      "url": "https://apps.apple.com/us/app/boat24-boats-for-sale/id462701411?uo=4",
+      "description": "The new Boat24 app is different because it was designed for ease of use. Rather than trying to impress with a (usually confusing) plethora of features, the app offers an uncomplicated, easy search for the essentials \u2013 of your dream yacht! \n\nBuyers take a more targeted approach. They are looking for quick results from an app with a search function that is both as intuitive and detailed as possible. Whether between meetings, on the underground or just after work before going out with friends.\nThis kind of search on a mobile phone or tablet has been a rather complicated and often frustrating affa",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6762089009,
+      "name": "SailScan: Sail Shape & Trim",
+      "seller": "Sail Scan LLC",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 3,
+      "released": "2026-07-15",
+      "updated": "2026-11-03",
+      "url": "https://apps.apple.com/us/app/sailscan-sail-shape-trim/id6762089009?uo=4",
+      "description": "SailScan measures sail shape from a photo. Point your phone at the sail and it finds the draft stripes and gives you camber, draft position, entry, exit and twist for every stripe. The stripes are traced on the image so you can see exactly what was measured.\n\nBuilt on a vision model trained on real racing sails, with the most accurate stripe reading we have ever shipped. Log wind speed, wind angle, boat speed, heel and GPS with each scan. Save scans, compare tack to tack and day to day, share a report, export the CSV, or post to the SailScan feed.\n\nMainsails and jibs. RC boats to super maxis a",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6759815199,
+      "name": "DF95 & DF65 Sailboat Tuner",
+      "seller": "Philippe Herve",
+      "genre": "Sports",
+      "price": 9.99,
+      "rating": 5.0,
+      "ratings": 2,
+      "released": "2026-03-11",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/df95-df65-sailboat-tuner/id6759815199?uo=4",
+      "description": "The Ultimate DF95 and DF65 Tuning Diary\nStop relying on memory or messy paper notes. The tuning Tool is a precision logbook designed specifically for the DF95 and DF65 restricted classes. Whether you are tuning for light-air A-Rig conditions or survival B/C-Rig breezes, this app helps you replicate your \"fastest\" boat setup every time.\n\nKey Features:\nRig-Specific Logging: Store separate data for A, B, C, and D rigs.\nPrecision Tuning: Record Mast Rake, Forestay Tension, Backstay settings, and Sheet Bowsie positions.\nSail Trim Notes: Log your foot depth, twist, and slot measurements.\nCondition T",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 933102632,
+      "name": "Click&Boat - Yacht Charters",
+      "seller": "Clickandboat",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 4.62279,
+      "ratings": 509,
+      "released": "2014-12-12",
+      "updated": "2026-08-25",
+      "url": "https://apps.apple.com/us/app/click-boat-yacht-charters/id933102632?uo=4",
+      "description": "The Click&Boat app makes boat rental fast and easy wherever you are.\n\nBrowse and book from over 55,000 boats in more than 100 countries, including sailboats, catamarans, motorboats, and more. No license? No problem. You can rent a boat with a skipper and enjoy the experience worry free.\n\nWith the app, you can search, compare, and book in just a few taps. Manage bookings, chat with owners, and get out on the water all from your phone.\n\nPerfect for weekend plans, holidays, or last minute getaways.\n\nDownload the app and start your boating adventure today.",
+      "found_by": [
+        "sailboat"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1481323309,
+      "name": "TOKIO MARINE SafetyInformation",
+      "seller": "Tokio Marine & Nichido Fire Insurance Co., Ltd.",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2019-10-16",
+      "updated": "2026-02-16",
+      "url": "https://apps.apple.com/us/app/tokio-marine-safetyinformation/id1481323309?uo=4",
+      "description": "This app gives you support for safe and worry-free travel in Japan.\n\u25a0DISASTER HANDBOOK\nIt provides easy to understand explanations of the situation when a disaster occurs, as well as actions you should take, and the locations of evacuation points, etc.\n\u25a0SAFETY INFO\nWhen a disaster occurs, it delivers notifications released by national and local government authorities.\nYou can also search for routes to the nearest evacuation site, etc.\n*The safety of routes is not guaranteed.\u3002\n\u25a0MEDIC\nIf you are injured or sick, it can connect you to a consultation service with a single tap.\n\u25a0TRAVEL GUIDE\nIt als",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1477987097,
+      "name": "OLAS: Wireless Marine Safety",
+      "seller": "Ultimate Sports Engineering Ltd",
+      "genre": "Sports",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2020-10-13",
+      "updated": "2026-06-26",
+      "url": "https://apps.apple.com/us/app/olas-wireless-marine-safety/id1477987097?uo=4",
+      "description": "Exposure OLAS Mobile App \u2013 Smart Safety at Sea\nThe Exposure OLAS mobile app is your essential onboard safety companion, designed to track OLAS transmitters (OLAS Tag, OLAS T2, or OLAS Float-On) and ensure all crew, family members, kids, and pets remain safely onboard.\n\nIf the virtual tether between your mobile device and a transmitter is broken, OLAS immediately triggers a high-volume alarm and logs the GPS location to assist in rapid recovery. In the event of a prolonged rescue situation, OLAS provides a clear and concise location reference for emergency services.\n\nFor solo sailors, SOLO MODE",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 639556470,
+      "name": "Safe Skipper: Marine Safety",
+      "seller": "The Other Hat",
+      "genre": "Navigation",
+      "price": 1.99,
+      "rating": 3.0,
+      "ratings": 5,
+      "released": "2013-04-30",
+      "updated": "2026-07-16",
+      "url": "https://apps.apple.com/us/app/safe-skipper-marine-safety/id639556470?uo=4",
+      "description": "A practical boating safety app with emergency guidance, MAYDAY support, location tools, crew details, and quick-access to favorites. Safe Skipper is a practical boating safety companion designed to help skippers and crew stay prepared, organized, and ready to act when it matters most!\n\nThe app brings together essential onboard safety information in one easy-to-use place. Whether you are planning a trip, refreshing your knowledge, or responding in a stressful moment, Safe Skipper helps you reach the right information quickly.\n\nSave key vessel details in advance, including vessel name, call sign",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1536951805,
+      "name": "MCAS Beaufort Safety 2.0",
+      "seller": "United States Marine Corps MCAS Beaufort Safety Office",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 3.5,
+      "ratings": 2,
+      "released": "2020-11-10",
+      "updated": "2020-11-10",
+      "url": "https://apps.apple.com/us/app/mcas-beaufort-safety-2-0/id1536951805?uo=4",
+      "description": "App designed to be a simple to use and easy to navigate.  Its a tool to be used at our Installation for reporting safety issues and quick to find safety information.",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1588702111,
+      "name": "Best Marine : Online Shopping",
+      "seller": "BEST MARINE PRIVATE LIMITED",
+      "genre": "Shopping",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2021-10-04",
+      "updated": "2026-08-27",
+      "url": "https://apps.apple.com/us/app/best-marine-online-shopping/id1588702111?uo=4",
+      "description": "Best Marine - Your Safety Gear Partner \n\nWho We Are?\n\nWe are a brand committed to safeguarding people in their workplace. With over 3 decades of experience in the field of Personal Protective Equipment (PPE), we continuously strive to improve our products to keep workplace hazards at bay. In keeping with international standards, our products bespeak of innovation and quality.\n\nOur range of PPE includes Safety Helmets, Boiler Suits, Jackets, Gloves, Safety Goggles, Safety Shoes etc. That feature Superior Shock Absorption, Ratchet Suspension, 100% Cotton Fine Twill, 3M Reflective Tapes, 2 Way Zi",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1560556658,
+      "name": "Shiparc.AI",
+      "seller": "GREENFIELD MARINE TECHNOLOGIES CONSULTANCIES L.L.C.",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 4.5,
+      "ratings": 8,
+      "released": "2021-08-27",
+      "updated": "2026-11-06",
+      "url": "https://apps.apple.com/us/app/shiparc-ai/id1560556658?uo=4",
+      "description": "Shiparc.AI provides an interactive data analytics and training platform designed to reduce risk to seafarers and enhance the fleet\u2019s HSE performance.\n\nFrom increasing crew HSE involvement to delivering insightful analytics, Shiparc.AI offers a seamless multi-device experience that promotes the overall safety of your crew, assets, and the marine environment. \n\nThe latest version now includes a new Audit Module, enabling improved monitoring, compliance, and operational oversight.",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6745220321,
+      "name": "Harken Safety and Rescue",
+      "seller": "Cyclops Marine Ltd",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 1.0,
+      "ratings": 1,
+      "released": "2025-05-30",
+      "updated": "2026-04-07",
+      "url": "https://apps.apple.com/us/app/harken-safety-and-rescue/id6745220321?uo=4",
+      "description": "Provides monitoring and logging of loading information from Radix load monitors",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 669023760,
+      "name": "Boat Watch - Ship Tracking",
+      "seller": "Pocket Mariner Ltd.",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 4.58092,
+      "ratings": 3868,
+      "released": "2013-07-29",
+      "updated": "2026-10-20",
+      "url": "https://apps.apple.com/us/app/boat-watch-ship-tracking/id669023760?uo=4",
+      "description": "Ever wanted to know more about ships and boats, or track a vessel around the globe? Boat Watch lets you spot and identify boats and ships in an instant.\n\nThe Pro In-App purchase even sends you alerts when a boat you track sets sail or arrives - perfect for people with loved ones at sea, for tracking ferries and rescue vessels - or following cargo across the world!\n\nBoat Watch is free to use for 1 month and offers...\n\n* Spot any boat or ship via real-time AIS network\n* See the name, type and destination of each vessel\n* Set any boat as a favorite, and track it on the map\n* Search and find boats",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6455062702,
+      "name": "Infiniti Fleet Safety Training",
+      "seller": "Randy Mitchell",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.87629,
+      "ratings": 97,
+      "released": "2023-08-29",
+      "updated": "2026-09-16",
+      "url": "https://apps.apple.com/us/app/infiniti-fleet-safety-training/id6455062702?uo=4",
+      "description": "Welcome to the Infiniti Fleet Safety Training app. \n\nInfiniti training content items are an average of three to seven minutes long, which helps improve your ability to comprehend and remember the material.\n\nThe Infiniti Fleet Safety Training app allows anyone to create an account, view Infiniti training content, complete training, pass a quiz on the training, and view the Infiniti training content as a resource once the assignment has been completed. When training is complete, you will receive a certificate for each training content item you have completed, these certificates are always availa",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1418626848,
+      "name": "OSHA Safety Regulations Guide",
+      "seller": "Volodymyr Oliennikov",
+      "genre": "Reference",
+      "price": 0.0,
+      "rating": 4.71574,
+      "ratings": 1773,
+      "released": "2018-08-03",
+      "updated": "2026-08-21",
+      "url": "https://apps.apple.com/us/app/osha-safety-regulations-guide/id1418626848?uo=4",
+      "description": "Stay OSHA Compliant with the OSHA Safety Regulations Guide!\n\nAccess critical OSHA standards offline, anytime, anywhere.  No internet connection required!  Perfect for remote locations or quick on-the-job reference.\n\nThis app covers key regulations across multiple industries, including:\n\n* General Industry (1910):  Manufacturing, service industries, warehousing, distribution, and medical/dental fields.\n* Construction (1926):  Safety and health standards, environmental controls, personal protective equipment (PPE), and more.\n* Recordkeeping (1904):  Stay on top of required documentation and repo",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 989994255,
+      "name": "United States Coast Guard",
+      "seller": "U.S. Coast Guard",
+      "genre": "Lifestyle",
+      "price": 0.0,
+      "rating": 2.79365,
+      "ratings": 63,
+      "released": "2015-05-23",
+      "updated": "2018-10-26",
+      "url": "https://apps.apple.com/us/app/united-states-coast-guard/id989994255?uo=4",
+      "description": "The official U.S. Coast Guard app gives you 24/7 access to the most commonly requested information and resources for the recreational boating public. http://www.uscg.mil/mobile\n\nWith the U.S. Coast Guard app, you can:\u00a0\u2028- Identify the boating safety laws, requirements and resources available in your home state, the state where you keep your vessel or the state where you are planning to operate.\u2028- Request a vessel safety check from the U.S. Coast Guard Auxiliary.\u00a0\u2028- Determine what safety equipment you are required to carry by law based on the size and type of vessel you are operating. The app al",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 839632065,
+      "name": "Airbus Safety first",
+      "seller": "Airbus SAS",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 4.91202,
+      "ratings": 557,
+      "released": "2014-03-21",
+      "updated": "2026-03-26",
+      "url": "https://apps.apple.com/us/app/airbus-safety-first/id839632065?uo=4",
+      "description": "The Airbus magazine contributing to the enhancement of the safety of aircraft operations by increasing knowledge and communication on safety related topics.",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6773100614,
+      "name": "SeaMate: Marine Navigation",
+      "seller": "The Rislee Tree Company LLC",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 0.0,
+      "ratings": 0,
+      "released": "2026-08-14",
+      "updated": "2026-11-25",
+      "url": "https://apps.apple.com/us/app/seamate-marine-navigation/id6773100614?uo=4",
+      "description": "Tap where you want to go. SeaMate finds the way.\n\nPick a spot on the chart and SeaMate plots a route through marked channels, with enough water under your keel at dead low tide. No dragging lines across a chart. No guessing which side of the marker. A route you can trust, in seconds, on every U.S. coast and the Great Lakes.\n\nThen it helps you get home safe.\n\n\nAUTO-ROUTING FOR THE WHOLE U.S. COAST\n\u2022 Routes in all 18 chart regions: New England, New York, the Chesapeake, the Carolinas, Georgia, Florida and the Keys, the Gulf, California, the Pacific Northwest, Alaska's Inside Passage, Hawaii and ",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 866246915,
+      "name": "Toolbox Talks",
+      "seller": "Renton Technical College",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.85,
+      "ratings": 20,
+      "released": "2014-05-26",
+      "updated": "2026-04-13",
+      "url": "https://apps.apple.com/us/app/toolbox-talks/id866246915?uo=4",
+      "description": "Discover, discuss, and document over 100 Toolbox Talks! This app makes it simple to find safety talks for both construction and marine industries in English and Spanish. Find a talk to review, then document your safety briefing with a signature capture form that generates a PDF of the meeting details that you can email or save to your device.\n\nDocument your required safety meetings with a tap\nYou\u2019ll appreciate how quickly you can find, share, and document a toolbox talk with workers on the jobsite. When you\u2019re finished, click \u201cDocument Toolbox Talk\u201d to collect names and signatures of attendees",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6801562152,
+      "name": "DockTalk: Marine Radio",
+      "seller": "Ridge Labs LLC",
+      "genre": "Travel",
+      "price": 0.0,
+      "rating": 5.0,
+      "ratings": 3,
+      "released": "2026-11-06",
+      "updated": "2026-11-17",
+      "url": "https://apps.apple.com/us/app/docktalk-marine-radio/id6801562152?uo=4",
+      "description": "The Coast Guard, ships and boaters, live. Hear it as it happens.\n\nSomewhere off the coast right now, a boat is calling mayday, a tanker is threading a narrow channel and a whale just surfaced next to a ferry. It's all on marine radio, and DockTalk puts it in your pocket.\n\nWe listen to the VHF radio in America's busiest harbors around the clock and turn the chatter into stories you can follow, captioned and on your feed within minutes.\n\nHEAR MAYDAYS AS THEY HAPPEN\nReal distress calls, pan-pans and Coast Guard broadcasts, transcribed and posted fast. Rescues, groundings, boats taking on water, p",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1405771438,
+      "name": "Safety Training App | SR",
+      "seller": "Safety-Reports.com, Inc.",
+      "genre": "Business",
+      "price": 0.0,
+      "rating": 4.38889,
+      "ratings": 18,
+      "released": "2018-08-01",
+      "updated": "2026-08-21",
+      "url": "https://apps.apple.com/us/app/safety-training-app-sr/id1405771438?uo=4",
+      "description": "The Safety Training application will greatly streamline your training process.  Supervisors (Foremen, Superintendents, Managers, Leads, etc.) can easily open the app, select a topic (for all industry groups) and complete their required training.  \n\n\n\nEmployees can sign off showing they attended or the instructor may also choose to take a photo of the attendees as documentation that they were present.  A report is sent in real-time via email from the field.  No more scanning rosters and emailing them to the office. \n\n\n\nToolBox Talks Categories \n\u2022Aerial lifts\n\u2022Confined spaces\n\u2022Crane Safety\n\u2022Elec",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1432153055,
+      "name": "ilearntoboat",
+      "seller": "Kalkomey",
+      "genre": "Education",
+      "price": 0.0,
+      "rating": 2.3449,
+      "ratings": 490,
+      "released": "2018-09-28",
+      "updated": "2025-10-14",
+      "url": "https://apps.apple.com/us/app/ilearntoboat/id1432153055?uo=4",
+      "description": "Developed to support students enrolled in ilearntoboat's Official Interactive Boating Safety Course, this app is the mobile companion to the web-based course.\u2028\u2028\n\nThe ilearntoboat interactive course is built around a branching-narrative story called \u201cThe Mystery of Kalkomey Island\u201d where you'll complete your boating safety education requirements by joining four friends as they embark on a boating adventure encountering storms, boat thieves, and a mysterious island.\u2028\u2028\n\nWhile completing the course, you'll make real-world boating decisions as you unlock a series of immersive, role player\u2013learning ",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 6467128040,
+      "name": "Siren Connected Boat",
+      "seller": "Yamaha Motor Co. Ltd.",
+      "genre": "Productivity",
+      "price": 0.0,
+      "rating": 4.2651,
+      "ratings": 1275,
+      "released": "2024-02-14",
+      "updated": "2026-09-10",
+      "url": "https://apps.apple.com/us/app/siren-connected-boat/id6467128040?uo=4",
+      "description": "The Siren Connected Boat app is our new, innovative solution to help you keep your boat safe, secure, and ready for boating adventures whenever you are! No matter what kind of boat you have--from sailboats to stern drives, inboards to outboards, the Siren Connected Boat app is for you.  Whether you're looking to get real-time information about your boat or wanting to keep track your outboard maintenance, we have you covered. Registered Yamaha outboard owners have access to enhanced features.\n\nWith Siren on board, you can see real-time information about your boat at anytime from anywhere, so yo",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": 1402262696,
+      "name": "DECKEE: Boating Maps & Weather",
+      "seller": "Deckee PTY LTD",
+      "genre": "Navigation",
+      "price": 0.0,
+      "rating": 3.21053,
+      "ratings": 19,
+      "released": "2018-08-04",
+      "updated": "2026-11-11",
+      "url": "https://apps.apple.com/us/app/deckee-boating-maps-weather/id1402262696?uo=4",
+      "description": "Whether you love to boat, fish, sail or paddle, DECKEE is the app that helps you plan and enjoy your day on the water safely. Trusted by over 1 million people worldwide, DECKEE is suitable for all experience levels. Explore, prepare and get out there!\n\nSEE HOW YOUR BOAT WILL HANDLE IT\nDrop a pin on the map and watch your boat ride the actual forecast conditions. Set your boat type and length, and DECKEE animates the forecast for motorboats, sailboats, jet skis and paddlecraft.\n\nHOURLY GO OR NO-GO FORECAST\nWhat does 15 knots of wind mean for your boat? The DECKEE forecast combines wind and wave",
+      "found_by": [
+        "marine safety"
+      ],
+      "platforms": [
+        "ios"
+      ]
+    }
+  ],
+  "complete": true
+}

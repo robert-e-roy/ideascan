@@ -40,6 +40,10 @@ Mac-only scans swap the sensor row's label and anchors for `[rubric.mac_rows.sen
 ("Desktop context need", scored from `[vocab.desktop]`). Same key, weight and
 sheet column on purpose; `load_config` refuses a `mac_rows` weight.
 
+The free-competitor gate has a core-job check (`[free_gate] core_job_share`): a
+strong free app fails it only if it also mentions that share of the idea's
+text-backed capability types. Ideas with no capability keep the old gate.
+
 ## Open items
 
 1. Live App Store path verified 2026-11-27 (with Ollama `llama3.1:8b`); one real

@@ -82,6 +82,12 @@ free_wall = 5                   # relevant free apps, with no paid ones, means t
 min_rating = 4.3                # a relevant free app this good, with this many ratings, fails the gate
 min_ratings = 200
 fail_at = 1
+# Core-job check: a strong free app only fails the gate if it also mentions at
+# least this share of the idea's capability types (text-backed ones; on a
+# Mac-only scan, desktop needs), read from [vocab.capabilities]/[vocab.desktop].
+# Stops topic neighbours (a chart app for a camera lookout idea) from parking
+# the idea. 0 turns the check off. An idea with no capabilities skips it.
+core_job_share = 0.5
 
 [sensor]
 per_capability = 1

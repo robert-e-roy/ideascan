@@ -12,11 +12,12 @@ A row's score is 0-3 or None ("the input says nothing"). Open space and pricing
 fit come from the scan; sensor and privacy are suggestions from the card; the
 other four are yours to give.
 """
+import math
 from datetime import date
 from statistics import median
 
 from .config import ConfigError
-from .textutil import has_phrase, norm
+from .textutil import find_terms, has_phrase, norm
 
 
 def days_since(iso, as_of: date):
@@ -152,19 +153,51 @@ def row_pricing_fit(scan, rel, cfg):
                 f"median paid price ${med:.2f}" + note, [_fmt_app(a) for a in anchors])
 
 
-def gate_free_competitor(scan, rel, cfg):
+def core_job_types(card, cfg, mac_only=False) -> dict:
+    """The idea's capability types the core-job check looks for: {type: vocab phrases}."""
+    found = card.get("desktop_needs", {}) if mac_only else card.get("capabilities", {})
+    counted, _ = _split(found, cfg)
+    vocab = cfg["vocab"].get("desktop", {}) if mac_only else cfg["vocab"]["capabilities"]
+    return {t: vocab[t] for t in counted if t in vocab}
+
+
+def core_job_match(app, types: dict) -> list[str]:
+    """Which of the idea's capability types an app's name and description mention."""
+    text = norm(app.get("name", "") + " " + app.get("description", ""))
+    return [t for t, words in types.items() if find_terms(text, words)]
+
+
+def gate_free_competitor(scan, rel, cfg, card=None):
     g = cfg["free_gate"]
     if not scan.get("apps"):
         return _gate(cfg, "free_competitor", None, "auto", "no scan data")
     free = [a for a in rel if not a.get("price")]
     strong = [a for a in free if a.get("rating", 0) >= g["min_rating"] and a.get("ratings", 0) >= g["min_ratings"]]
+    bar = f"rated {g['min_rating']}+ with {g['min_ratings']}+ ratings"
+    share = float(g.get("core_job_share", 0))
+    types = core_job_types(card, cfg, is_mac_only(scan)) if card and share > 0 else {}
+    if types:
+        need = max(1, math.ceil(share * len(types)))
+        doing = [(a, m) for a in strong if len(m := core_job_match(a, types)) >= need]
+        topic_only = [a for a in strong if a not in [d for d, _ in doing]]
+        core = f"mention {need}+ of {', '.join(types)}"
+        if len(doing) >= g["fail_at"]:
+            return _gate(cfg, "free_competitor", False, "auto",
+                         f"{len(doing)} relevant free app(s) {bar} that also do the core job ({core})",
+                         [f"{a['name']} ({a['rating']:.1f} stars, {a['ratings']} ratings; mentions {', '.join(m)})"
+                          for a, m in doing])
+        reason = f"no relevant free app {bar} does the core job ({core})"
+        if topic_only:
+            reason += f"; {len(topic_only)} strong free app(s) share the topic only (confirm they don't do the job)"
+        return _gate(cfg, "free_competitor", True, "auto", reason,
+                     [f"topic only: {a['name']} ({a['rating']:.1f} stars, {a['ratings']} ratings)" for a in topic_only])
     if len(strong) >= g["fail_at"]:
         return _gate(cfg, "free_competitor", False, "auto",
-                     f"{len(strong)} relevant free app(s) rated {g['min_rating']}+ with {g['min_ratings']}+ ratings",
+                     f"{len(strong)} relevant free app(s) {bar}"
+                     + ("; the idea names no capability, so the core-job check could not run" if share > 0 else ""),
                      [f"{a['name']} ({a['rating']:.1f} stars, {a['ratings']} ratings)" for a in strong])
     return _gate(cfg, "free_competitor", True, "auto",
-                 f"no relevant free app rated {g['min_rating']}+ with {g['min_ratings']}+ ratings "
-                 f"({len(free)} relevant free app(s) seen)")
+                 f"no relevant free app {bar} ({len(free)} relevant free app(s) seen)")
 
 
 # ---- card-derived suggestions -------------------------------------------
@@ -268,7 +301,7 @@ def auto_rows(card, scan, cfg, as_of):
     rows["privacy"] = row_privacy(card, cfg)
     gates = {k: _gate(cfg, k, None, "missing", "give it with --gate, --audience or --ask") for k in gate_keys(cfg)}
     gates["chat_test"] = gate_chat(card, cfg, scan_platforms(scan))
-    gates["free_competitor"] = gate_free_competitor(scan, rel, cfg)
+    gates["free_competitor"] = gate_free_competitor(scan, rel, cfg, card)
     return rows, gates, rel
 
 

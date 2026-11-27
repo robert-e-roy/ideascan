@@ -281,3 +281,53 @@ class Platforms(unittest.TestCase):
                                "an app for a b and c d")
         self.assertEqual(code, 0)
         self.assertIn("us/ios+mac", out)
+
+
+class CoreJob(unittest.TestCase):
+    """The free-competitor gate fails only on strong free apps that also do the core job."""
+
+    SAIL = ("I want to mount my iphone on the mast of my sailboat, and compenste for rolling , watchout for any "
+            "nav lights and warn me via my iWatch of any ROW issues")
+    SAIL_KW = "sailing, boat navigation, nav lights, right of way, sailboat, marine safety"
+
+    def _run(self, *extra):
+        with tempfile.TemporaryDirectory() as tmp:
+            j = Path(tmp) / "out.json"
+            code, out, _ = run("--no-llm", "--keywords", self.SAIL_KW, "--scan-json",
+                               str(ROOT / "fixtures" / "scan_sailboat_live.json"), "--as-of", "2026-11-27",
+                               "--json", str(j), *extra, self.SAIL)
+            return code, out, json.loads(j.read_text())
+
+    def test_topic_neighbours_do_not_fail_the_gate(self):
+        code, out, res = self._run()
+        g = res["gates"]["free_competitor"]
+        self.assertEqual(code, 0)
+        self.assertTrue(g["value"])
+        self.assertIn("core job", g["reason"])
+        self.assertIn("share the topic only", g["reason"])
+        names = " ".join(g["evidence"])
+        for app in ("Savvy Navvy", "SailFlow"):
+            self.assertIn(app, names)                    # listed so you can check them yourself
+
+    def test_check_off_restores_topic_only_gate(self):
+        import copy
+        from ideascan_core import load_config
+        from ideascan_core.rubric import auto_rows
+        from ideascan_core.card import build_card
+        cfg = copy.deepcopy(load_config(ROOT / "config.toml"))
+        cfg["free_gate"]["core_job_share"] = 0
+        card = build_card(self.SAIL, cfg, use_llm=False, keywords=self.SAIL_KW.split(", "))
+        scan = json.loads((ROOT / "fixtures" / "scan_sailboat_live.json").read_text())
+        _, gates, _ = auto_rows(card, scan, cfg, __import__("datetime").date(2026, 11, 27))
+        self.assertFalse(gates["free_competitor"]["value"])
+
+    def test_geofence_still_fails_on_an_app_that_does_the_job(self):
+        live = ROOT / "fixtures" / "scan_school_geofence_live.json"
+        idea = "An app that alerts parents when a kid's iPhone leaves the school geofence\nParents would pay monthly."
+        kw = "school monitoring, kid tracking, parental alert, geofence alert, child safety, school safety"
+        with tempfile.TemporaryDirectory() as tmp:
+            j = Path(tmp) / "out.json"
+            run("--no-llm", "--keywords", kw, "--scan-json", str(live), "--as-of", "2026-11-27", "--json", str(j), idea)
+            g = json.loads(j.read_text())["gates"]["free_competitor"]
+        self.assertFalse(g["value"])
+        self.assertTrue(any("BusRight" in e and "location" in e for e in g["evidence"]))
