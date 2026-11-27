@@ -7,7 +7,7 @@ overlays what you entered and decides.
 import copy
 from datetime import date
 
-from .appstore import Client, run_scan
+from .appstore import Client, parse_platforms, run_scan
 from .card import build_card
 from .rubric import apply_human, auto_rows, decide
 
@@ -22,7 +22,8 @@ def prepare(idea: str, cfg: dict, *, use_llm=True, keywords=None, scan=None, cli
     card = build_card(idea, cfg, use_llm=use_llm, keywords=keywords, order=order, model=model, progress=progress)
     say(f"  card from {card['source']}; search phrases: {', '.join(card['keywords']) or '(none)'}")
     if scan is None:
-        say("Searching the App Store…")
+        stores = parse_platforms(platform or cfg["scan"].get("platform", "ios"))
+        say(f"Searching the App Store ({', '.join(stores)})…")
         scan = run_scan(card, cfg, client or Client(cfg), as_of, platform=platform, country=country,
                         progress=progress)
         say(f"  {len(scan['apps'])} distinct apps found")

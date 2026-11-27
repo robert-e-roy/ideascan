@@ -225,3 +225,59 @@ class Interactive(unittest.TestCase):
         msgs = []
         run_scan({"keywords": ["a b", "c d"]}, cfg, Fake(), date(2026, 11, 27), progress=msgs.append)
         self.assertTrue(any("[1/2]" in m for m in msgs) and any("[2/2]" in m for m in msgs))
+
+
+class Platforms(unittest.TestCase):
+    """--platform ios,mac searches both stores, merges apps, tags each with its store(s)."""
+
+    def _scan(self, platform):
+        from ideascan_core import load_config
+        from ideascan_core.appstore import run_scan
+        from datetime import date
+        cfg = load_config(ROOT / "config.toml")
+        calls = []
+        def app(i, name):
+            return {"id": i, "name": name, "seller": "", "genre": "Utilities", "price": 0.0, "rating": 4.0,
+                    "ratings": 10, "released": "2025-01-01", "updated": "", "url": "", "description": ""}
+        class Fake:
+            def search(self, term, country, plat, limit):
+                calls.append((plat, term))
+                # app 1 is universal (both stores), 2 is iPhone only, 3 is Mac only
+                return [app(1, "Both")] + ([app(2, "Phone")] if plat == "ios" else [app(3, "Mac")])
+        msgs = []
+        scan = run_scan({"keywords": ["a b", "c d"]}, cfg, Fake(), date(2026, 11, 27),
+                        platform=platform, progress=msgs.append)
+        return scan, calls, msgs
+
+    def test_both_stores_are_searched_and_merged(self):
+        scan, calls, msgs = self._scan("ios,mac")
+        self.assertEqual(calls, [("ios", "a b"), ("ios", "c d"), ("mac", "a b"), ("mac", "c d")])
+        self.assertEqual(scan["platform"], "ios+mac")
+        self.assertTrue(scan["complete"])
+        by_id = {a["id"]: a for a in scan["apps"]}
+        self.assertEqual(by_id[1]["platforms"], ["ios", "mac"])
+        self.assertEqual(by_id[1]["found_by"], ["a b", "c d"])   # no duplicates across stores
+        self.assertEqual(by_id[2]["platforms"], ["ios"])
+        self.assertEqual(by_id[3]["platforms"], ["mac"])
+        self.assertTrue(any("[4/4] mac" in m for m in msgs))
+
+    def test_single_store_is_unchanged(self):
+        scan, calls, msgs = self._scan(None)
+        self.assertEqual({p for p, _ in calls}, {"ios"})
+        self.assertEqual(scan["platform"], "ios")
+        self.assertTrue(any(m.strip().startswith('[1/2] "a b"') for m in msgs))
+
+    def test_unknown_platform_is_exit_2_before_any_work(self):
+        code, _, err = run(*BASE, "--platform", "ios,android", IDEA)
+        self.assertEqual(code, 2)
+        self.assertIn("unknown platform 'android'", err)
+
+    def test_report_tags_competitors_by_store(self):
+        scan, _, _ = self._scan("ios,mac")
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "scan.json"
+            p.write_text(json.dumps(scan))
+            code, out, _ = run("--no-llm", "--keywords", "a b, c d", "--scan-json", str(p), "--as-of", "2026-11-27",
+                               "an app for a b and c d")
+        self.assertEqual(code, 0)
+        self.assertIn("us/ios+mac", out)

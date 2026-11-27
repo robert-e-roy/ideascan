@@ -28,8 +28,13 @@ def render(out: dict, cfg: dict) -> str:
     lines += ["", f"scan  {scan.get('country')}/{scan.get('platform')}, as of {scan.get('as_of')}: "
                   f"{len(scan.get('queries', []))} queries ({len(failed_q)} failed), "
                   f"{len(scan.get('apps', []))} apps seen, {len(rel)} relevant ({len(paid)} paid)"]
+    multi = len(scan.get("platforms", [])) > 1
+    if multi:
+        per = {p: sum(1 for a in rel if p in a.get("platforms", [])) for p in scan["platforms"]}
+        lines.append("  relevant by store: " + ", ".join(f"{p} {n}" for p, n in per.items()))
     for q in failed_q:
-        lines.append(f"  ! {q['term']}: {q['error']}")
+        where = f"{q['platform']} " if multi and q.get("platform") else ""
+        lines.append(f"  ! {where}{q['term']}: {q['error']}")
     lines += ["", "GATES (one fail parks the idea)"]
     for g in gates.values():
         lines.append(f"  {g['label']:<22} {GATE_WORD[g['value']]:<5} {g['source']:<9} {_clip(g['reason'], 90)}")
@@ -51,8 +56,9 @@ def render(out: dict, cfg: dict) -> str:
         lines += ["", "COMPETITORS (relevant, most ratings first)"]
         for a in sorted(rel, key=lambda a: -a.get("ratings", 0))[:10]:
             price = "free" if not a.get("price") else f"${a['price']:.2f}"
+            stores = f"  [{'+'.join(a.get('platforms', []))}]" if multi else ""
             lines.append(f"  {_clip(a['name'], 34):<34} {price:>7}  {a.get('ratings', 0):>6} ratings  "
-                         f"{a.get('rating', 0):.1f}*  released {a.get('released') or '?'}")
+                         f"{a.get('rating', 0):.1f}*  released {a.get('released') or '?'}{stores}")
             if a.get("url"):
                 lines.append(f"      {a['url']}")
     return "\n".join(lines) + "\n"

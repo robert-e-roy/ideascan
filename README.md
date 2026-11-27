@@ -33,6 +33,7 @@ Python 3.11+, standard library only.
     python3 ideascan.py --card-only "..."          # check the parse first, no scan
     python3 ideascan.py --ask "..."                # prompts for the rows only you can score
     python3 ideascan.py --ask -                    # type the idea at a prompt; a blank line (or Ctrl-D) finishes
+    python3 ideascan.py --platform ios,mac "..."   # search the iPhone and Mac stores together (also ipad)
     python3 ideascan.py --no-llm --keywords "geofence alert, family locator" "..."
     python3 ideascan.py "..." --score repeat_use=3:weekly --score leverage=2:iOS+location --audience "parents, on forums" --tsv --ledger ledger.jsonl
     make test                                      # offline; no network, no model
@@ -42,6 +43,13 @@ Python 3.11+, standard library only.
 the network, so you can tune `config.toml` against a real capture.
 `--tsv` prints columns D:O of the Ideas sheet (paste after typing the name in A).
 `--ledger` appends one JSON line per run; the later App Store Connect loop reads it.
+
+With more than one store, each search runs once per store (twice the calls, so
+about twice the time at Apple's rate limit). An app in both stores (a universal
+purchase) is counted once and tagged `[ios+mac]`; the report adds a
+"relevant by store" line. The Mac search also returns iPhone apps that run on
+Apple-silicon Macs, since they compete there too. Set a default with
+`platform = "ios,mac"` under `[scan]` in `config.toml`.
 
 Progress (each stage, each model backend tried, each App Store search with
 its app count) goes to stderr, so stdout stays just the report; `--quiet`

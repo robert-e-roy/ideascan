@@ -128,32 +128,60 @@ class Client:
         return [a for a in (normalize(r) for r in results) if a]
 
 
+def parse_platforms(spec) -> list[str]:
+    """'ios', 'ios,mac' or ['ios', 'mac'] -> ['ios', 'mac']. Raises ValueError on an unknown store."""
+    items = spec if isinstance(spec, (list, tuple)) else str(spec).split(",")
+    out = []
+    for p in (str(i).strip().lower() for i in items):
+        if not p:
+            continue
+        if p not in ENTITY:
+            raise ValueError(f"unknown platform '{p}' (choose from {', '.join(ENTITY)})")
+        if p not in out:
+            out.append(p)
+    if not out:
+        raise ValueError("no platform given")
+    return out
+
+
 def run_scan(card: dict, cfg: dict, client: Client, as_of, *, platform=None, country=None,
              progress=None) -> dict:
-    """Search each card keyword; merge and dedupe. Stops early if rate limited."""
+    """Search each card keyword in each store; merge and dedupe. Stops early if rate limited.
+
+    `platform` is one store or several ('ios,mac'). An app found in more than one
+    store (a universal purchase shares its trackId) is kept once, tagged with each.
+    """
     s = cfg["scan"]
-    platform = platform or s.get("platform", "ios")
+    platforms = parse_platforms(platform or s.get("platform", "ios"))
     country = country or s.get("country", "us")
     apps: dict = {}
     queries = []
     terms = card["keywords"][: s["max_terms"]]
-    for n, term in enumerate(terms, 1):
+    jobs = [(p, t) for p in platforms for t in terms]
+    tag = len(platforms) > 1
+    stopped = False
+    for n, (plat, term) in enumerate(jobs, 1):
+        if stopped:
+            break
         if progress:
-            progress(f"  [{n}/{len(terms)}] \"{term}\"…")
+            progress(f"  [{n}/{len(jobs)}] {plat + ' ' if tag else ''}\"{term}\"…")
         try:
-            found = client.search(term, country, platform, s["results_per_term"])
+            found = client.search(term, country, plat, s["results_per_term"])
         except ScanError as e:
             if progress:
                 progress(f"        failed: {e}")
-            queries.append({"term": term, "count": 0, "error": str(e)})
-            if "rate limited" in str(e):
-                break  # the rest would fail the same way
+            queries.append({"term": term, "platform": plat, "count": 0, "error": str(e)})
+            stopped = "rate limited" in str(e)  # the rest would fail the same way
             continue
         if progress:
             progress(f"        {len(found)} apps")
-        queries.append({"term": term, "count": len(found), "error": None})
+        queries.append({"term": term, "platform": plat, "count": len(found), "error": None})
         for a in found:
-            apps.setdefault(a["id"], {**a, "found_by": []})["found_by"].append(term)
-    return {"as_of": as_of.isoformat(), "country": country, "platform": platform,
-            "queries": queries, "apps": list(apps.values()),
-            "complete": all(q["error"] is None for q in queries) and len(queries) == len(card["keywords"][: s["max_terms"]])}
+            app = apps.setdefault(a["id"], {**a, "found_by": [], "platforms": []})
+            if term not in app["found_by"]:
+                app["found_by"].append(term)
+            if plat not in app["platforms"]:
+                app["platforms"].append(plat)
+    return {"as_of": as_of.isoformat(), "country": country, "platform": "+".join(platforms),
+            "platforms": platforms, "queries": queries, "apps": list(apps.values()),
+            "complete": all(q["error"] is None for q in queries) and len(queries) == len(jobs)}

@@ -46,7 +46,7 @@ api_key_keychain = "ideascan-anthropic"
 # --------------------------------------------------------------------------
 [scan]
 country = "us"
-platform = "ios"                # ios | ipad | mac
+platform = "ios"                # ios | ipad | mac, or several: "ios,mac"
 max_terms = 6                   # search phrases per idea
 results_per_term = 25
 min_interval_s = 3.2            # spacing between live calls

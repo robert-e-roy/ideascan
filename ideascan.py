@@ -5,6 +5,7 @@
     ideascan.py --no-llm --keywords "geofence alert, family locator" idea.txt
     ideascan.py --ask "..."            # asks for the rows only you can score
     ideascan.py -                      # type the idea at a prompt; blank line finishes
+    ideascan.py --platform ios,mac "..."   # research the iPhone and Mac stores together
 
 Exit codes: 2 config or input error, 3 the scan produced nothing usable, 130 cancelled.
 """
@@ -15,6 +16,7 @@ from datetime import date
 from pathlib import Path
 
 from ideascan_core import Client, ConfigError, finalize, load_config, prepare
+from ideascan_core.appstore import parse_platforms
 from ideascan_core.report import ledger_line, render, to_json, tsv_row
 
 HERE = Path(__file__).resolve().parent
@@ -126,7 +128,7 @@ def main(argv=None) -> int:
     ap.add_argument("--model", help="model name for the first backend")
     ap.add_argument("--keywords", help="comma-separated search phrases (override the card's)")
     ap.add_argument("--card-only", action="store_true", help="print the card and stop (no scan)")
-    ap.add_argument("--platform", choices=["ios", "ipad", "mac"])
+    ap.add_argument("--platform", help="store(s) to search: ios, ipad, mac, or several, e.g. ios,mac")
     ap.add_argument("--country")
     ap.add_argument("--as-of", help="YYYY-MM-DD clock for date signals (default today)")
     ap.add_argument("--refresh", action="store_true", help="ignore the on-disk cache")
@@ -190,6 +192,10 @@ def main(argv=None) -> int:
             except (OSError, ValueError) as e:
                 raise ConfigError(f"cannot read --scan-json {args.scan_json}: {e}")
         keywords = [k.strip() for k in args.keywords.split(",") if k.strip()] if args.keywords else None
+        try:
+            parse_platforms(args.platform or cfg["scan"].get("platform", "ios"))
+        except ValueError as e:
+            raise ConfigError(f"{'--platform' if args.platform else '[scan] platform'}: {e}")
         words = len(idea.split())
         say(f"Got the idea ({words} word{'s' if words != 1 else ''}): {_preview(idea)}")
         if args.card_only:
